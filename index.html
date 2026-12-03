@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Innomed Батуми</title>
+<meta name="description" content="Innomed — аппаратная косметология в Батуми. Endospheres Evolution All: компрессионная микровибрация для лица и тела.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;700&display=swap">
+<style>
+/* VOICE  calm, precise aesthetic studio; few hues, air, fine detail
+   IDEA   the Endospheres roller itself: rows of spheres turning against skin, the page reads like its treatment card
+   PICTURE a large rotating roller of gel spheres pressing a soft skin line, drawn in SVG, full-bleed in the wine hero band
+   COLOUR deep wine ground (device colour "Diva"), blush support, champagne accent; white body bands with wine ink
+   TYPE   Cormorant Garamond 600 display + Manrope text
+   LAYOUT laptop: title in the upper-left quiet corner, roller across the right two thirds; phone: title, roller, buttons */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#1a0b12);
+--ink:light-dark(#2a0f1b,#f6e9ea);
+--soft:light-dark(#6d4a57,#cfb3bb);
+--wine:#3a1324;--wine2:#4f1a31;
+--blush:light-dark(#f7e4e4,#2a1219);
+--line:light-dark(#ead3d6,#43222f);
+--gold:#e3c39a;--rose:#e9a7a9;
+--card:light-dark(#fff,#22101a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,48px)}
+h3{font-size:26px}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(44px,6vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+[data-l="en"] .ru,[data-l="ru"] .en{display:none!important}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:var(--wine);color:#f6e9ea;padding:12px max(5vw,16px);border-bottom:1px solid #ffffff1a}
+.nav .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.logo{font-family:"Cormorant Garamond",serif;font-size:27px;font-weight:600;letter-spacing:.06em;text-decoration:none;margin-right:auto}
+.logo small{font:500 12px Manrope,sans-serif;letter-spacing:0;color:var(--gold);margin-left:8px}
+.links{display:flex;gap:18px;flex-wrap:wrap}
+.links a{text-decoration:none;font-size:14px;color:#ead6da;padding:8px 0}
+.links a:hover{color:#fff}
+.lang{display:flex;border:1px solid #ffffff40;border-radius:20px;overflow:hidden}
+.lang button{background:none;border:0;color:#ead6da;font:600 13px Manrope;padding:8px 12px;min-height:36px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--gold);color:var(--wine)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:30px;background:var(--gold);color:var(--wine);font:700 15px Manrope;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:#f0d6b3}
+.btn.ghost{background:none;color:#f6e9ea;border:1px solid #ffffff55}
+.btn.ghost:hover{border-color:#fff}
+.btn:focus-visible,.lang button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.nav .btn{min-height:40px;padding:0 18px;font-size:14px}
+@media(max-width:900px){.links{display:none}}
+/* hero */
+.hero{background:var(--wine);color:#f6e9ea;position:relative;overflow:hidden;padding-bottom:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:center;min-height:min(78svh,700px)}
+.hero h1{font-size:clamp(42px,6vw,76px);margin-bottom:22px}
+.hero .lead{font-size:18px;color:#e7cfd4;max-width:30em;margin-bottom:30px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:34px}
+.facts{display:flex;gap:28px;flex-wrap:wrap;border-top:1px solid #ffffff26;padding-top:20px;font-size:14px;color:#dcc0c6;padding-bottom:40px}
+.facts b{display:block;font:600 24px "Cormorant Garamond",serif;color:var(--gold)}
+.pic{position:relative;align-self:stretch;min-height:420px}
+.pic svg{position:absolute;inset:0;width:100%;height:100%}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;min-height:0}.pic{min-height:300px;order:2;margin-inline:-16px}.htext{order:1}.facts{order:3}}
+/* tech */
+.tech .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.tech p+p{margin-top:14px}
+.tech .intro p{color:var(--soft);font-size:17px}
+.tech h2{margin-bottom:22px}
+.hp{display:grid;gap:16px}
+.hpc{border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:center;background:var(--card)}
+.hpc svg{width:96px;height:96px}
+.hpc h3{font-size:24px;margin-bottom:6px}
+.hpc p{font-size:15px;color:var(--soft)}
+.spec{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.spec span{font-size:13px;background:var(--blush);border-radius:14px;padding:4px 10px;white-space:nowrap}
+.phases{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-radius:18px;overflow:hidden;margin-top:8px}
+.ph{padding:24px;color:var(--wine)}
+.ph:nth-child(1){background:#f8e8e7}.ph:nth-child(2){background:#f1d3d4}.ph:nth-child(3){background:#e7bcc0}
+.ph b{display:block;font:600 22px "Cormorant Garamond",serif;margin-bottom:4px}
+.ph p{font-size:14px;color:#5b2c3d}
+@media(max-width:760px){.tech .wrap{grid-template-columns:1fr}.phases{grid-template-columns:1fr}}
+/* treatments */
+.treat{background:var(--blush)}
+.treat h2{margin-bottom:10px}
+.sub{color:var(--soft);font-size:17px;max-width:44em;margin-bottom:34px}
+.tg{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.tc{background:var(--card);border-radius:20px;padding:26px;grid-column:span 2;display:flex;flex-direction:column;gap:10px}
+.tc:nth-child(1),.tc:nth-child(2){grid-column:span 3}
+.tc svg{width:56px;height:56px}
+.tc h3{font-size:25px}
+.tc p{font-size:15px;color:var(--soft)}
+.tc ul{margin:4px 0 0;padding-left:18px;font-size:15px}
+.tc .for{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+@media(max-width:900px){.tg{grid-template-columns:repeat(2,minmax(0,1fr))}.tc,.tc:nth-child(1),.tc:nth-child(2){grid-column:span 1}.tc:last-child{grid-column:1/-1}}
+@media(max-width:560px){.tg{grid-template-columns:1fr}.tc:last-child{grid-column:auto}}
+/* visit */
+.visit .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,5vw,72px)}
+.visit .note{margin-top:22px;background:var(--blush);border-radius:16px;padding:18px 20px;font-size:15px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.steps li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;padding:22px 0;border-top:1px solid var(--line)}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.num{width:52px;height:52px;border-radius:50%;background:var(--wine);color:var(--gold);display:grid;place-items:center;font:600 24px "Cormorant Garamond",serif}
+.steps h3{font-size:23px;margin-bottom:4px}
+.steps p{color:var(--soft);font-size:15px}
+@media(max-width:760px){.visit .wrap{grid-template-columns:1fr}}
+/* contraindications */
+.ci{background:var(--wine);color:#f6e9ea}
+.ci .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+.ci h2{grid-column:1/-1;margin-bottom:4px}
+.ci h3{font-size:24px;color:var(--gold);margin-bottom:12px}
+.ci ul{margin:0;padding-left:18px;color:#ead6da}
+.ci li{margin-bottom:8px}
+.ci .small{grid-column:1/-1;font-size:14px;color:#cfaeb6;border-top:1px solid #ffffff26;padding-top:16px}
+@media(max-width:760px){.ci .wrap{grid-template-columns:1fr}}
+/* faq */
+.faq .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,5vw,72px)}
+details{border-top:1px solid var(--line);padding:4px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:16px 36px 16px 0;font:600 22px "Cormorant Garamond",serif;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:12px;font:400 26px Manrope;color:var(--soft)}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 18px;color:var(--soft);max-width:60em}
+@media(max-width:760px){.faq .wrap{grid-template-columns:1fr}}
+/* contact */
+.contact{background:var(--blush)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:start}
+.cl{display:grid;gap:18px;margin-top:26px}
+.cl div{display:grid;gap:2px}
+.cl span{font-size:13px;color:var(--soft)}
+.cl a,.cl b{font-size:18px;font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+.cl a:hover{text-decoration:underline}
+form{background:var(--card);border-radius:22px;padding:clamp(20px,3vw,34px);display:grid;gap:16px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+form h3{grid-column:1/-1;font-size:28px}
+label{display:grid;gap:6px;font-size:14px;font-weight:500}
+.full{grid-column:1/-1}
+input,select,textarea{font:16px Manrope,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:90px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--rose);border-color:transparent}
+.fb{grid-column:1/-1;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.fb .btn{background:var(--wine);color:#f6e9ea}
+.fb .btn:hover{background:var(--wine2)}
+.fb .btn.alt{background:none;color:var(--ink);border:1px solid var(--line)}
+.msg{font-size:14px;color:var(--soft)}
+@media(max-width:760px){.contact .wrap{grid-template-columns:1fr}}
+@media(max-width:520px){form{grid-template-columns:1fr}}
+footer{background:var(--wine);color:#cfaeb6;font-size:14px}
+footer .wrap{display:flex;gap:16px 40px;flex-wrap:wrap;justify-content:space-between}
+footer .logo{color:#f6e9ea;font-size:24px}
+footer p{max-width:46em}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body data-l="ru">
+
+<header class="nav">
+ <div class="wrap">
+  <a class="logo" href="#top">INNOMED<small><span class="ru">Батуми</span><span class="en">Batumi</span></small></a>
+  <nav class="links" aria-label="Разделы">
+   <a href="#tech"><span class="ru">Технология</span><span class="en">Technology</span></a>
+   <a href="#treat"><span class="ru">Процедуры</span><span class="en">Treatments</span></a>
+   <a href="#visit"><span class="ru">Визит</span><span class="en">Your visit</span></a>
+   <a href="#ci"><span class="ru">Противопоказания</span><span class="en">Contraindications</span></a>
+   <a href="#contact"><span class="ru">Контакты</span><span class="en">Contact</span></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+   <button type="button" id="l-ru" aria-pressed="true">RU</button>
+   <button type="button" id="l-en" aria-pressed="false">EN</button>
+  </div>
+  <a class="btn" href="#contact"><span class="ru">Записаться</span><span class="en">Book</span></a>
+ </div>
+</header>
+
+<section class="band hero" id="top">
+ <div class="wrap">
+  <div class="htext">
+   <h1><span class="ru">Аппаратная косметология для лица и тела</span><span class="en">Aesthetic device treatments for face and body</span></h1>
+   <p class="lead"><span class="ru">Innomed работает на Endospheres Evolution All — итальянской системе компрессионной микровибрации. Мягкое ритмичное воздействие сфер помогает вывести лишнюю жидкость, вернуть коже упругость и ощущение лёгкости.</span><span class="en">Innomed works with Endospheres Evolution All, the Italian Compressive Microvibration system. A soft, rhythmic action of rotating spheres helps drain excess fluid and leaves skin firmer and lighter.</span></p>
+   <div class="cta">
+    <a class="btn" href="#contact"><span class="ru">Записаться на консультацию</span><span class="en">Book a consultation</span></a>
+    <a class="btn ghost" href="#treat"><span class="ru">Процедуры</span><span class="en">Treatments</span></a>
+   </div>
+  </div>
+  <div class="pic" aria-hidden="true"><svg id="roller"></svg></div>
+  <div class="facts">
+   <div><b>100% Made in Italy</b><span class="ru">технология Fenix Group</span><span class="en">Fenix Group technology</span></div>
+   <div><b><span class="ru">Лицо и тело</span><span class="en">Face and body</span></b><span class="ru">две насадки, разные частоты</span><span class="en">two handpieces, two frequency ranges</span></div>
+   <div><b><span class="ru">Без инъекций</span><span class="en">Non-invasive</span></b><span class="ru">механический массаж</span><span class="en">mechanical massage</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="band tech" id="tech">
+ <div class="wrap">
+  <div class="intro">
+   <h2><span class="ru">Компрессионная микровибрация</span><span class="en">Compressive Microvibration</span></h2>
+   <p><span class="ru">Валик из гелевых или силиконовых сфер вращается с заданной частотой и одновременно давит на ткани. Возникает пульсирующее ритмичное воздействие: оно активирует венозный и лимфатический отток, расслабляет ткани и поддерживает естественную выработку коллагена.</span><span class="en">A roller of gel or silicone spheres rotates at a set frequency while pressing on the tissue. The result is a pulsed, rhythmic action that activates venous and lymphatic flow, relaxes the tissue and supports natural collagen production.</span></p>
+   <p><span class="ru">Датчик в насадке показывает фактическое давление рядом с рекомендованным, а процедура идёт по протоколу научного комитета производителя. Каждый сеанс выполняется одинаково точно.</span><span class="en">A sensor in the handpiece shows actual pressure next to the recommended value, and every session follows the manufacturer's scientific protocol, so treatments stay consistent.</span></p>
+  </div>
+  <div class="hp">
+   <div class="hpc">
+    <svg viewBox="0 0 96 96"><rect x="8" y="22" width="80" height="52" rx="14" fill="#3a1324"/><g fill="#e9a7a9"><circle cx="22" cy="36" r="6"/><circle cx="36" cy="36" r="6"/><circle cx="50" cy="36" r="6"/><circle cx="64" cy="36" r="6"/><circle cx="78" cy="36" r="5"/><circle cx="22" cy="50" r="6"/><circle cx="36" cy="50" r="6"/><circle cx="50" cy="50" r="6"/><circle cx="64" cy="50" r="6"/><circle cx="78" cy="50" r="5"/><circle cx="22" cy="63" r="5"/><circle cx="36" cy="63" r="5"/><circle cx="50" cy="63" r="5"/><circle cx="64" cy="63" r="5"/></g></svg>
+    <div><h3><span class="ru">Насадка для тела</span><span class="en">Body handpiece</span></h3>
+    <p><span class="ru">Низкие частоты, большие зоны: ноги, ягодицы, живот, спина, руки.</span><span class="en">Low frequency for large areas: legs, buttocks, abdomen, back, arms.</span></p>
+    <div class="spec"><span><span class="ru">50 сфер</span><span class="en">50 spheres</span></span><span>95 × 90 mm</span><span><span class="ru">гель 15 Shore</span><span class="en">gel 15 Shore</span></span><span><span class="ru">силикон 35 Shore</span><span class="en">silicone 35 Shore</span></span></div></div>
+   </div>
+   <div class="hpc">
+    <svg viewBox="0 0 96 96"><rect x="26" y="14" width="44" height="68" rx="16" fill="#3a1324"/><g fill="#e3c39a"><circle cx="38" cy="28" r="4"/><circle cx="48" cy="28" r="4"/><circle cx="58" cy="28" r="4"/><circle cx="38" cy="38" r="4"/><circle cx="48" cy="38" r="4"/><circle cx="58" cy="38" r="4"/><circle cx="38" cy="48" r="4"/><circle cx="48" cy="48" r="4"/><circle cx="58" cy="48" r="4"/><circle cx="38" cy="58" r="4"/><circle cx="48" cy="58" r="4"/><circle cx="58" cy="58" r="4"/><circle cx="38" cy="68" r="4"/><circle cx="48" cy="68" r="4"/><circle cx="58" cy="68" r="4"/></g></svg>
+    <div><h3><span class="ru">Насадка для лица</span><span class="en">Face handpiece</span></h3>
+    <p><span class="ru">Высокие частоты для деликатных зон: лицо, шея, декольте.</span><span class="en">High frequency for delicate areas: face, neck, décolleté.</span></p>
+    <div class="spec"><span><span class="ru">60 гелевых сфер</span><span class="en">60 gel spheres</span></span><span>38 × 58 mm</span></div></div>
+   </div>
+  </div>
+  <div class="phases">
+   <div class="ph"><b><span class="ru">Гель · мягкая фаза</span><span class="en">Gel · gentle phase</span></b><p><span class="ru">Начало курса. Снимает напряжение и чувствительность тканей.</span><span class="en">Start of the course. Eases tension and tissue sensitivity.</span></p></div>
+   <div class="ph"><b><span class="ru">Силикон · рабочая фаза</span><span class="en">Silicone · functional phase</span></b><p><span class="ru">Основная часть курса: дренаж, тонус, текстура кожи.</span><span class="en">Core of the course: drainage, tone, skin texture.</span></p></div>
+   <div class="ph"><b><span class="ru">VD-Tech · локальная фаза</span><span class="en">VD-Tech · local phase</span></b><p><span class="ru">Валик с жёсткими сферами разной плотности для проблемных зон.</span><span class="en">Roller with variable-density spheres for targeted areas.</span></p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band treat" id="treat">
+ <div class="wrap">
+  <h2><span class="ru">Процедуры</span><span class="en">Treatments</span></h2>
+  <p class="sub"><span class="ru">Курс подбирается после консультации: программа учитывает анкету, индекс массы тела и цель. Стоимость курса называем на консультации.</span><span class="en">Your course is set after a consultation, based on your questionnaire, body mass index and goal. Course pricing is given at the consultation.</span></p>
+  <div class="tg">
+   <article class="tc">
+    <svg viewBox="0 0 56 56"><path d="M20 6c-2 14 2 22 2 30s-2 12-2 14M36 6c2 14-2 22-2 30s2 12 2 14" fill="none" stroke="#3a1324" stroke-width="3" stroke-linecap="round"/><path d="M12 30h6M38 30h6M12 22h6M38 22h6" stroke="#e9a7a9" stroke-width="3" stroke-linecap="round"/></svg>
+    <h3><span class="ru">Тело: дренаж и лёгкость</span><span class="en">Body: drainage and lightness</span></h3>
+    <p><span class="ru">Ритмичная микровибрация уменьшает локальные отёки и задержку жидкости. Ощущение лёгкости в ногах появляется уже после процедуры.</span><span class="en">Rhythmic microvibration reduces local swelling and water retention. Legs feel lighter straight after the session.</span></p>
+    <p class="for"><span class="ru">Ноги, живот, ягодицы</span><span class="en">Legs, abdomen, buttocks</span></p>
+   </article>
+   <article class="tc">
+    <svg viewBox="0 0 56 56"><path d="M6 36c8-10 14-10 22 0s14 10 22 0" fill="none" stroke="#3a1324" stroke-width="3" stroke-linecap="round"/><path d="M6 24c8-6 14-6 22 0s14 6 22 0" fill="none" stroke="#e9a7a9" stroke-width="3" stroke-linecap="round"/></svg>
+    <h3><span class="ru">Текстура кожи и тонус</span><span class="en">Skin texture and tone</span></h3>
+    <p><span class="ru">Дополняет программы по качеству кожи: поддерживает естественный коллаген и эластичность, кожа становится ровнее и плотнее на ощупь.</span><span class="en">Complements skin-quality programmes: supports natural collagen and elasticity, leaving skin smoother and firmer to the touch.</span></p>
+    <p class="for"><span class="ru">Всё тело, по зонам</span><span class="en">Whole body, by zone</span></p>
+   </article>
+   <article class="tc">
+    <svg viewBox="0 0 56 56"><rect x="8" y="18" width="40" height="20" rx="8" fill="none" stroke="#3a1324" stroke-width="3"/><path d="M20 28h4l2-5 3 10 2-5h5" fill="none" stroke="#e9a7a9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <h3><span class="ru">AFT: живот</span><span class="en">AFT: abdomen</span></h3>
+    <p><span class="ru">Пояс на живот, электроактивация мышц и валик VD-Tech. Мышца даёт активное сопротивление, это усиливает работу с локальными жировыми отложениями.</span><span class="en">Abdominal band, muscle electro-activation and the VD-Tech roller. The muscle provides active resistance, focusing the work on local fat deposits.</span></p>
+    <p class="for"><span class="ru">Живот, талия</span><span class="en">Abdomen, waist</span></p>
+   </article>
+   <article class="tc">
+    <svg viewBox="0 0 56 56"><ellipse cx="28" cy="27" rx="15" ry="19" fill="none" stroke="#3a1324" stroke-width="3"/><path d="M21 34c4 3 10 3 14 0" fill="none" stroke="#e9a7a9" stroke-width="3" stroke-linecap="round"/></svg>
+    <h3><span class="ru">Лицо</span><span class="en">Face</span></h3>
+    <p><span class="ru">Высокочастотная насадка мягко работает с овалом, шеей и декольте: меньше отёчности, свежий вид, тонус тканей.</span><span class="en">The high-frequency handpiece works gently on the facial contour, neck and décolleté: less puffiness, a fresher look, better tone.</span></p>
+    <p class="for"><span class="ru">Лицо, шея, декольте</span><span class="en">Face, neck, décolleté</span></p>
+   </article>
+   <article class="tc">
+    <svg viewBox="0 0 56 56"><rect x="8" y="14" width="40" height="30" rx="6" fill="none" stroke="#3a1324" stroke-width="3"/><circle cx="28" cy="29" r="8" fill="#e9a7a9"/><circle cx="28" cy="29" r="3" fill="#3a1324"/></svg>
+    <h3><span class="ru">Диагностика и контроль</span><span class="en">Analysis and tracking</span></h3>
+    <p><span class="ru">Термокамера и фотостанция фиксируют исходное состояние. Повторные снимки показывают, как меняются зоны по ходу курса.</span><span class="en">A thermal camera and photo station record your starting point. Follow-up images show how each area changes during the course.</span></p>
+    <p class="for"><span class="ru">На первом и контрольных визитах</span><span class="en">First and check-up visits</span></p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="band visit" id="visit">
+ <div class="wrap">
+  <div>
+   <h2><span class="ru">Как проходит визит</span><span class="en">Your visit</span></h2>
+   <div class="note"><b><span class="ru">Перед процедурой</span><span class="en">Before the session</span></b><br><span class="ru">Последний приём пищи — не позже чем за 2 часа. Процедуры проводим с 18 лет.</span><span class="en">Last meal at least 2 hours before. Treatments are for clients aged 18 and over.</span></div>
+  </div>
+  <ol class="steps">
+   <li><span class="num">1</span><div><h3><span class="ru">Консультация и анкета</span><span class="en">Consultation and questionnaire</span></h3><p><span class="ru">Обсуждаем цель, проверяем противопоказания, заполняем анамнез. Система рассчитывает индекс массы тела и рекомендуемое число сеансов.</span><span class="en">We discuss your goal, check contraindications and take your history. The system calculates BMI and the recommended number of sessions.</span></p></div></li>
+   <li><span class="num">2</span><div><h3><span class="ru">Фото и термодиагностика</span><span class="en">Photo and thermal analysis</span></h3><p><span class="ru">Снимки зон на фотостанции и термокамерой: точка отсчёта для оценки результата.</span><span class="en">Images of each area from the photo station and thermal camera set the baseline.</span></p></div></li>
+   <li><span class="num">3</span><div><h3><span class="ru">Процедура по протоколу</span><span class="en">Protocol-based session</span></h3><p><span class="ru">Подбираем валик, частоту и направление вращения под фазу курса. Давление контролирует датчик насадки.</span><span class="en">Roller, frequency and direction are set for your course phase; the handpiece sensor monitors pressure.</span></p></div></li>
+   <li><span class="num">4</span><div><h3><span class="ru">Контроль результата</span><span class="en">Progress check</span></h3><p><span class="ru">На контрольных визитах повторяем снимки и при необходимости корректируем программу.</span><span class="en">At check-up visits we repeat the images and adjust the programme if needed.</span></p></div></li>
+  </ol>
+ </div>
+</section>
+
+<section class="band ci" id="ci">
+ <div class="wrap">
+  <h2><span class="ru">Противопоказания</span><span class="en">Contraindications</span></h2>
+  <div><h3><span class="ru">Не проводим</span><span class="en">Not performed</span></h3><ul>
+   <li><span class="ru">Ломкость капилляров, выраженные отёки, гематомы</span><span class="en">Capillary fragility, visible oedema, haematomas</span></li>
+   <li><span class="ru">Травмы и повреждения кожи в зоне</span><span class="en">Injuries or broken skin in the area</span></li>
+   <li><span class="ru">Выступающая подкожная вена</span><span class="en">Exposed saphenous vein</span></li>
+   <li><span class="ru">Приём антикоагулянтов</span><span class="en">Anticoagulant medication</span></li></ul></div>
+  <div><h3><span class="ru">Только с разрешения врача</span><span class="en">Only with medical clearance</span></h3><ul>
+   <li><span class="ru">Онкология: не ранее 5 лет после химиотерапии</span><span class="en">Cancer: not within 5 years after chemotherapy</span></li>
+   <li><span class="ru">Беременность и грудное вскармливание: по особому протоколу, без воздействия на живот</span><span class="en">Pregnancy and breastfeeding: special protocol, no abdominal work</span></li>
+   <li><span class="ru">Любые сомнения о состоянии здоровья</span><span class="en">Any doubt about your health</span></li></ul></div>
+  <div><h3><span class="ru">Что можно почувствовать</span><span class="en">What you may feel</span></h3><ul>
+   <li><span class="ru">Повышенная чувствительность в воспалённых зонах</span><span class="en">More sensitivity in inflamed areas</span></li>
+   <li><span class="ru">Редко: болезненность или отёк через несколько часов — обычно при отступлении от протокола</span><span class="en">Rarely: soreness or swelling a few hours later, usually when the protocol is not followed</span></li></ul></div>
+  <p class="small"><span class="ru">Endospheres — неинвазивная эстетическая процедура, не медицинское лечение. При заболеваниях подписываем информированное согласие и согласовываем курс с вашим врачом.</span><span class="en">Endospheres is a non-invasive aesthetic treatment, not medical therapy. With any health condition we ask for signed informed consent and your physician's approval.</span></p>
+ </div>
+</section>
+
+<section class="band faq" id="faq">
+ <div class="wrap">
+  <h2><span class="ru">Вопросы</span><span class="en">Questions</span></h2>
+  <div>
+   <details><summary><span class="ru">Это больно?</span><span class="en">Does it hurt?</span></summary><p><span class="ru">Нет. Ощущается как плотный ритмичный массаж. Курс начинается мягким гелевым валиком, интенсивность растёт постепенно.</span><span class="en">No. It feels like a firm, rhythmic massage. The course starts with the soft gel roller and builds gradually.</span></p></details>
+   <details><summary><span class="ru">Сколько нужно сеансов?</span><span class="en">How many sessions do I need?</span></summary><p><span class="ru">Зависит от цели и зоны. Рекомендуемое количество рассчитываем на консультации по анкете и индексу массы тела.</span><span class="en">It depends on your goal and the area. We calculate the recommended number at the consultation from your questionnaire and BMI.</span></p></details>
+   <details><summary><span class="ru">Как подготовиться?</span><span class="en">How should I prepare?</span></summary><p><span class="ru">Поешьте не позже чем за 2 часа до процедуры. Сообщите о лекарствах, которые принимаете, особенно о препаратах, разжижающих кровь.</span><span class="en">Eat no later than 2 hours before. Tell us about any medication, especially blood thinners.</span></p></details>
+   <details><summary><span class="ru">Можно ли во время беременности?</span><span class="en">Is it possible during pregnancy?</span></summary><p><span class="ru">При физиологической беременности — только по особому протоколу, без воздействия на живот и с согласия вашего гинеколога. При осложнённой беременности процедуру не проводим.</span><span class="en">With an uncomplicated pregnancy, only under a special protocol, without abdominal work and with your gynaecologist's consent. Not performed in a complicated pregnancy.</span></p></details>
+   <details><summary><span class="ru">Чем отличается от обычного массажа?</span><span class="en">How is it different from massage?</span></summary><p><span class="ru">Частота, давление и направление вращения задаются аппаратом и контролируются датчиком. Каждый сеанс воспроизводим и идёт по единому протоколу.</span><span class="en">Frequency, pressure and direction are set by the device and monitored by a sensor, so every session is repeatable and follows one protocol.</span></p></details>
+  </div>
+ </div>
+</section>
+
+<section class="band contact" id="contact">
+ <div class="wrap">
+  <div>
+   <h2><span class="ru">Запись</span><span class="en">Booking</span></h2>
+   <p class="sub" style="margin:14px 0 0"><span class="ru">Заполните форму — она откроет WhatsApp с готовым сообщением. Ответим и подберём время.</span><span class="en">Fill in the form and it opens WhatsApp with your message ready. We will reply and find a time.</span></p>
+   <div class="cl">
+    <div><span>WhatsApp</span><a href="https://wa.me/436608173307">+43 660 8173307</a></div>
+    <div><span>E-mail</span><a href="mailto:hahutaisvilikristina@gmail.com">hahutaisvilikristina@gmail.com</a></div>
+    <div><span><span class="ru">Адрес</span><span class="en">Address</span></span><a href="https://www.google.com/maps/search/?api=1&query=Lech+and+Maria+Kaczynski+St+25,+Batumi"><span class="ru">ул. Леха и Марии Качиньских, 25, Батуми, Грузия</span><span class="en">25 Lech and Maria Kaczynski St, Batumi, Georgia</span></a></div>
+   </div>
+  </div>
+  <form id="f" novalidate>
+   <h3><span class="ru">Заявка</span><span class="en">Request</span></h3>
+   <label for="f-name"><span class="ru">Имя</span><span class="en">Name</span><input id="f-name" autocomplete="name"></label>
+   <label for="f-phone"><span class="ru">Телефон</span><span class="en">Phone</span><input id="f-phone" type="tel" autocomplete="tel" inputmode="tel"></label>
+   <label class="full" for="f-proc"><span class="ru">Процедура</span><span class="en">Treatment</span>
+    <select id="f-proc">
+     <option value="c">Консультация / Consultation</option>
+     <option value="b">Тело: дренаж / Body: drainage</option>
+     <option value="t">Текстура и тонус / Texture and tone</option>
+     <option value="a">AFT: живот / AFT: abdomen</option>
+     <option value="f">Лицо / Face</option>
+    </select></label>
+   <label class="full" for="f-time"><span class="ru">Удобные дни и время</span><span class="en">Preferred days and time</span><input id="f-time"></label>
+   <label class="full" for="f-note"><span class="ru">Комментарий</span><span class="en">Comment</span><textarea id="f-note"></textarea></label>
+   <div class="fb">
+    <a class="btn" id="f-wa" href="https://wa.me/436608173307"><span class="ru">Отправить в WhatsApp</span><span class="en">Send via WhatsApp</span></a>
+    <button class="btn alt" type="button" id="f-copy"><span class="ru">Скопировать текст</span><span class="en">Copy text</span></button>
+    <span class="msg" id="f-msg" aria-live="polite"></span>
+   </div>
+  </form>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <div><span class="logo">INNOMED</span><p style="margin-top:8px"><span class="ru">Аппаратная косметология · Батуми, Грузия</span><span class="en">Aesthetic device treatments · Batumi, Georgia</span></p></div>
+  <p><span class="ru">Endospheres®, Compressive Microvibration® и Evolution — товарные знаки Fenix Group S.r.l. Неинвазивная эстетическая процедура, не является медицинским лечением.</span><span class="en">Endospheres®, Compressive Microvibration® and Evolution are trademarks of Fenix Group S.r.l. A non-invasive aesthetic treatment, not medical therapy.</span></p>
+ </div>
+</footer>
+
+<script>
+{
+const body=document.body;
+const setL=l=>{body.dataset.l=l;document.documentElement.lang=l;document.getElementById('l-ru').setAttribute('aria-pressed',l==='ru');document.getElementById('l-en').setAttribute('aria-pressed',l==='en');try{localStorage.setItem('innomed-l',l)}catch(e){}upd()};
+document.getElementById('l-ru').addEventListener('click',()=>setL('ru'));
+document.getElementById('l-en').addEventListener('click',()=>setL('en'));
+
+/* roller picture */
+const s=document.getElementById('roller');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let off=0,raf=0;
+const draw=()=>{
+ const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+ const cx=W*0.5,cy=H*0.46,rw=Math.min(W*0.86,620),rh=Math.min(H*0.52,260);
+ const x0=cx-rw/2,y0=cy-rh/2,cols=Math.max(7,Math.round(rw/62)),rows=5;
+ const gx=rw/cols;
+ let sp='';
+ for(let r=0;r<rows;r++){
+  for(let c=0;c<=cols;c++){
+   const ph=((r/rows)+off)%1; const a=(ph-.5)*Math.PI;
+   const y=cy+Math.sin(a)*rh*0.42, k=Math.cos(a);
+   const x=x0+gx*(c+.5)+(r%2?gx/2:0);
+   if(x<x0+10||x>x0+rw-10)continue;
+   const rad=gx*0.36*(0.55+0.45*k);
+   sp+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${rad.toFixed(1)}" fill="url(#sph)" opacity="${(0.35+0.65*k).toFixed(2)}"/>`;
+  }
+ }
+ const sk=cy+rh*0.5+18;
+ s.innerHTML=`<defs>
+ <radialGradient id="sph" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#fff4ee"/><stop offset=".45" stop-color="#e9a7a9"/><stop offset="1" stop-color="#8a3b52"/></radialGradient>
+ <linearGradient id="cyl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a2038"/><stop offset=".5" stop-color="#2a0c19"/><stop offset="1" stop-color="#1c0711"/></linearGradient>
+ <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1cdbf"/><stop offset="1" stop-color="#d9a596"/></linearGradient>
+ <linearGradient id="cap" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e3c39a"/><stop offset="1" stop-color="#a7835c"/></linearGradient>
+ <clipPath id="cc"><rect x="${x0}" y="${y0}" width="${rw}" height="${rh}" rx="${rh/2}"/></clipPath></defs>
+ <path d="M0 ${sk+30} C ${W*.25} ${sk+10}, ${W*.35} ${sk-4}, ${cx} ${sk-6} S ${W*.8} ${sk+14}, ${W} ${sk+34} V ${H} H 0 Z" fill="url(#skin)" opacity=".92"/>
+ <path d="M0 ${sk+56} C ${W*.3} ${sk+40}, ${W*.6} ${sk+40}, ${W} ${sk+62} V ${H} H 0 Z" fill="#c98f84" opacity=".55"/>
+ ${[1,2,3].map(i=>`<ellipse cx="${cx}" cy="${sk}" rx="${rw*0.3+i*rw*0.12}" ry="${8+i*5}" fill="none" stroke="#fff" stroke-opacity="${(0.32-i*0.08).toFixed(2)}" stroke-width="1.5"/>`).join('')}
+ <ellipse cx="${cx}" cy="${sk+4}" rx="${rw*0.44}" ry="12" fill="#1c0711" opacity=".28"/>
+ <rect x="${x0}" y="${y0}" width="${rw}" height="${rh}" rx="${rh/2}" fill="url(#cyl)"/>
+ <g clip-path="url(#cc)">${sp}<rect x="${x0}" y="${y0}" width="${rw}" height="${rh*0.18}" fill="#fff" opacity=".06"/></g>
+ <rect x="${x0}" y="${y0}" width="${rw}" height="${rh}" rx="${rh/2}" fill="none" stroke="#e3c39a" stroke-opacity=".35"/>
+ <rect x="${x0-18}" y="${cy-rh*0.36}" width="22" height="${rh*0.72}" rx="10" fill="url(#cap)"/>
+ <rect x="${x0+rw-4}" y="${cy-rh*0.36}" width="22" height="${rh*0.72}" rx="10" fill="url(#cap)"/>`;
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+const tick=()=>{off=(off+0.0025)%1;draw();raf=requestAnimationFrame(tick)};
+if(!reduce)raf=requestAnimationFrame(tick);
+document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(raf)}else if(!reduce){raf=requestAnimationFrame(tick)}});
+
+/* booking form */
+const g=id=>document.getElementById(id);
+const proc={c:['консультация','consultation'],b:['тело: дренаж','body: drainage'],t:['текстура и тонус кожи','skin texture and tone'],a:['AFT: живот','AFT: abdomen'],f:['лицо','face']};
+const text=()=>{const en=body.dataset.l==='en',i=en?1:0,v=x=>g(x).value.trim();
+ const L=en?['Hello! I would like to book at Innomed.','Name','Phone','Treatment','Preferred time','Comment']:['Здравствуйте! Хочу записаться в Innomed.','Имя','Телефон','Процедура','Удобное время','Комментарий'];
+ return [L[0],v('f-name')&&`${L[1]}: ${v('f-name')}`,v('f-phone')&&`${L[2]}: ${v('f-phone')}`,`${L[3]}: ${proc[g('f-proc').value][i]}`,v('f-time')&&`${L[4]}: ${v('f-time')}`,v('f-note')&&`${L[5]}: ${v('f-note')}`].filter(Boolean).join('\n')};
+const upd=()=>{g('f-wa').href='https://wa.me/436608173307?text='+encodeURIComponent(text())};
+['f-name','f-phone','f-proc','f-time','f-note'].forEach(id=>g(id).addEventListener('input',upd));
+g('f').addEventListener('submit',e=>e.preventDefault());
+g('f-copy').addEventListener('click',()=>{const en=body.dataset.l==='en';
+ navigator.clipboard.writeText(text()).then(()=>{g('f-msg').textContent=en?'Copied':'Скопировано'},()=>{g('f-msg').textContent=en?'Copy failed':'Не удалось скопировать'})});
+let saved='ru';try{saved=localStorage.getItem('innomed-l')||'ru'}catch(e){}
+setL(saved==='en'?'en':'ru');
+}
+</script>
+</body>
+</html>
