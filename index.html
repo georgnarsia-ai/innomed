@@ -3,415 +3,917 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Innomed Батуми</title>
-<meta name="description" content="Innomed — аппаратная косметология в Батуми. Endospheres Evolution All: компрессионная микровибрация для лица и тела.">
+<title>InnoMed — аппаратная эстетическая медицина в Батуми</title>
+<meta name="description" content="InnoMed — клиника аппаратной эстетической медицины в Батуми. DEKA Tetra PRO (CO₂, CoolPeel), AGNES RF, Leonardo IPL, Focus Dual (SMAS, микроигольчатый RF), Endospheres Evolution. Прайс в GEL, запись через WhatsApp.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0c0c0d">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="InnoMed">
+<meta property="og:title" content="InnoMed — аппаратная эстетическая медицина в Батуми">
+<meta property="og:description" content="Пять технологий. Индивидуальный медицинский подход. CO₂-лазер, AGNES RF, IPL, SMAS-лифтинг, микроигольчатый RF, Endospheres.">
+<meta property="og:image" content="assets/brand/what-is-innomed-post.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;700&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["MedicalClinic", "BeautySalon"], "name": "InnoMed", "alternateName": "INNOMED", "description": "Клиника аппаратной эстетической медицины в Батуми: DEKA Tetra PRO, AGNES RF, Leonardo IPL, Focus Dual, Endospheres Evolution.", "telephone": "+436608173307", "currenciesAccepted": "GEL", "address": {"@type": "PostalAddress", "addressLocality": "Batumi", "addressCountry": "GE"}, "sameAs": ["https://www.instagram.com/innomed.ge/"]}</script>
 <style>
-/* VOICE  calm, precise aesthetic studio; few hues, air, fine detail
-   IDEA   the Endospheres roller itself: rows of spheres turning against skin, the page reads like its treatment card
-   PICTURE a large rotating roller of gel spheres pressing a soft skin line, drawn in SVG, full-bleed in the wine hero band
-   COLOUR deep wine ground (device colour "Diva"), blush support, champagne accent; white body bands with wine ink
-   TYPE   Cormorant Garamond 600 display + Manrope text
-   LAYOUT laptop: title in the upper-left quiet corner, roller across the right two thirds; phone: title, roller, buttons */
-:root{color-scheme:light dark;
---bg:light-dark(#ffffff,#1a0b12);
---ink:light-dark(#2a0f1b,#f6e9ea);
---soft:light-dark(#6d4a57,#cfb3bb);
---wine:#3a1324;--wine2:#4f1a31;
---blush:light-dark(#f7e4e4,#2a1219);
---line:light-dark(#ead3d6,#43222f);
---gold:#e3c39a;--rose:#e9a7a9;
---card:light-dark(#fff,#22101a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
-h2{font-size:clamp(32px,4.4vw,48px)}
-h3{font-size:26px}
-p{margin:0}
+:root{color-scheme:dark;--bg:#0c0c0d;--bg2:#111112;--panel:#161617;--panel2:#1c1c1e;--line:rgba(255,255,255,.13);--line2:rgba(255,255,255,.22);--text:#f4f2ef;--muted:#aeaaa4;--dim:#807c77;--crim:#b51e2b;--red:#e73548;--skin:#f2d2bc;--w:1240px;--r:18px}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:86px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.65 Montserrat,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+img,svg{max-width:100%;height:auto;display:block}
 a{color:inherit}
-.band{padding-block:clamp(44px,6vw,96px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-[data-l="en"] .ru,[data-l="ru"] .en{display:none!important}
-/* nav */
-.nav{position:sticky;top:0;z-index:20;background:var(--wine);color:#f6e9ea;padding:12px max(5vw,16px);border-bottom:1px solid #ffffff1a}
-.nav .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.logo{font-family:"Cormorant Garamond",serif;font-size:27px;font-weight:600;letter-spacing:.06em;text-decoration:none;margin-right:auto}
-.logo small{font:500 12px Manrope,sans-serif;letter-spacing:0;color:var(--gold);margin-left:8px}
-.links{display:flex;gap:18px;flex-wrap:wrap}
-.links a{text-decoration:none;font-size:14px;color:#ead6da;padding:8px 0}
-.links a:hover{color:#fff}
-.lang{display:flex;border:1px solid #ffffff40;border-radius:20px;overflow:hidden}
-.lang button{background:none;border:0;color:#ead6da;font:600 13px Manrope;padding:8px 12px;min-height:36px;cursor:pointer}
-.lang button[aria-pressed=true]{background:var(--gold);color:var(--wine)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:30px;background:var(--gold);color:var(--wine);font:700 15px Manrope;text-decoration:none;border:0;cursor:pointer}
-.btn:hover{background:#f0d6b3}
-.btn.ghost{background:none;color:#f6e9ea;border:1px solid #ffffff55}
-.btn.ghost:hover{border-color:#fff}
-.btn:focus-visible,.lang button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
-.nav .btn{min-height:40px;padding:0 18px;font-size:14px}
-@media(max-width:900px){.links{display:none}}
+h1,h2,h3,h4,p,ul,ol,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+h1,h2,h3,h4{font-weight:700;line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+p{text-wrap:pretty}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid #fff;outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 32px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:10px 16px;border-radius:8px;z-index:100}
+.skip:focus{left:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;border-radius:999px;border:1px solid var(--line2);background:transparent;color:var(--text);font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.btn:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.btn.pri{background:#fff;color:#0c0c0d;border-color:#fff}
+.btn.pri:hover{background:var(--skin);border-color:var(--skin)}
+.btn.sm{min-height:44px;padding:0 20px;font-size:14px}
+.tl{font-weight:600;text-decoration:none;border-bottom:1px solid var(--line2);padding-bottom:2px;transition:border-color .2s}
+.tl:hover{border-color:var(--red)}
+.ext{color:var(--text);text-decoration:underline;text-decoration-color:var(--line2);text-underline-offset:4px}
+.ext:hover{text-decoration-color:var(--red)}
+
+/* header */
+.hd{position:sticky;top:0;z-index:50;background:rgba(12,12,13,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hd .wrap{display:flex;align-items:center;gap:28px;height:70px}
+.brand{font-weight:600;font-size:23px;letter-spacing:-.01em;text-decoration:none;margin-right:auto;min-height:44px;display:flex;align-items:center}
+.nav ul{display:flex;gap:4px}
+.nav a{display:flex;align-items:center;min-height:44px;padding:0 13px;font-size:14px;font-weight:500;color:var(--muted);text-decoration:none;border-radius:8px;transition:color .2s}
+.nav a:hover{color:#fff}
+.mb{display:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--line2);background:none;cursor:pointer;position:relative}
+.mb i,.mb i::before{content:"";position:absolute;left:13px;width:18px;height:1.5px;background:#fff;transition:transform .2s}
+.mb i{top:18px}.mb i::before{left:0;top:7px}
+.mb[aria-expanded=true] i{transform:translateY(3.5px) rotate(45deg)}
+.mb[aria-expanded=true] i::before{transform:translateY(-7px) rotate(-90deg)}
+@media(max-width:940px){
+.mb{display:block}
+.hd .wrap{gap:12px}
+.nav{position:absolute;left:0;right:0;top:70px;background:#0c0c0d;border-bottom:1px solid var(--line);display:none;padding:8px 20px 18px}
+.nav.open{display:block}
+.nav ul{flex-direction:column;gap:0}
+.nav a{min-height:50px;font-size:16px;border-bottom:1px solid var(--line);border-radius:0;padding:0 4px;color:var(--text)}
+}
+
+/* section basics */
+.sec{padding:112px 0;border-top:1px solid var(--line)}
+.sec.alt{background:var(--bg2)}
+.eye{display:flex;align-items:center;gap:14px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
+.eye::after{content:"";flex:0 1 120px;height:1px;background:linear-gradient(90deg,var(--line2),transparent)}
+.eye::before{content:"";width:7px;height:7px;border-radius:50%;background:#fff;flex:none}
+.eye.red::before{background:var(--red)}
+h2{font-size:clamp(1.9rem,3.6vw,3rem)}
+.lead{font-size:clamp(1.02rem,1.3vw,1.16rem);color:var(--muted);max-width:62ch;margin-top:20px}
+.sh{margin-bottom:56px}
+h3{font-size:clamp(1.3rem,2vw,1.65rem)}
+.sub{margin:72px 0 28px}
+.sub p{color:var(--muted);margin-top:10px;max-width:62ch}
+.note{font-size:13.5px;color:var(--muted)}
+.muted{color:var(--muted)}
+
 /* hero */
-.hero{background:var(--wine);color:#f6e9ea;position:relative;overflow:hidden;padding-bottom:0}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:center;min-height:min(78svh,700px)}
-.hero h1{font-size:clamp(42px,6vw,76px);margin-bottom:22px}
-.hero .lead{font-size:18px;color:#e7cfd4;max-width:30em;margin-bottom:30px}
-.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:34px}
-.facts{display:flex;gap:28px;flex-wrap:wrap;border-top:1px solid #ffffff26;padding-top:20px;font-size:14px;color:#dcc0c6;padding-bottom:40px}
-.facts b{display:block;font:600 24px "Cormorant Garamond",serif;color:var(--gold)}
-.pic{position:relative;align-self:stretch;min-height:420px}
-.pic svg{position:absolute;inset:0;width:100%;height:100%}
-@media(max-width:760px){.hero .wrap{grid-template-columns:1fr;min-height:0}.pic{min-height:300px;order:2;margin-inline:-16px}.htext{order:1}.facts{order:3}}
-/* tech */
-.tech .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
-.tech p+p{margin-top:14px}
-.tech .intro p{color:var(--soft);font-size:17px}
-.tech h2{margin-bottom:22px}
-.hp{display:grid;gap:16px}
-.hpc{border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:center;background:var(--card)}
-.hpc svg{width:96px;height:96px}
-.hpc h3{font-size:24px;margin-bottom:6px}
-.hpc p{font-size:15px;color:var(--soft)}
-.spec{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-.spec span{font-size:13px;background:var(--blush);border-radius:14px;padding:4px 10px;white-space:nowrap}
-.phases{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-radius:18px;overflow:hidden;margin-top:8px}
-.ph{padding:24px;color:var(--wine)}
-.ph:nth-child(1){background:#f8e8e7}.ph:nth-child(2){background:#f1d3d4}.ph:nth-child(3){background:#e7bcc0}
-.ph b{display:block;font:600 22px "Cormorant Garamond",serif;margin-bottom:4px}
-.ph p{font-size:14px;color:#5b2c3d}
-@media(max-width:760px){.tech .wrap{grid-template-columns:1fr}.phases{grid-template-columns:1fr}}
-/* treatments */
-.treat{background:var(--blush)}
-.treat h2{margin-bottom:10px}
-.sub{color:var(--soft);font-size:17px;max-width:44em;margin-bottom:34px}
-.tg{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
-.tc{background:var(--card);border-radius:20px;padding:26px;grid-column:span 2;display:flex;flex-direction:column;gap:10px}
-.tc:nth-child(1),.tc:nth-child(2){grid-column:span 3}
-.tc svg{width:56px;height:56px}
-.tc h3{font-size:25px}
-.tc p{font-size:15px;color:var(--soft)}
-.tc ul{margin:4px 0 0;padding-left:18px;font-size:15px}
-.tc .for{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
-@media(max-width:900px){.tg{grid-template-columns:repeat(2,minmax(0,1fr))}.tc,.tc:nth-child(1),.tc:nth-child(2){grid-column:span 1}.tc:last-child{grid-column:1/-1}}
-@media(max-width:560px){.tg{grid-template-columns:1fr}.tc:last-child{grid-column:auto}}
-/* visit */
-.visit .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,5vw,72px)}
-.visit .note{margin-top:22px;background:var(--blush);border-radius:16px;padding:18px 20px;font-size:15px}
-.steps{list-style:none;margin:0;padding:0;display:grid;gap:0}
-.steps li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;padding:22px 0;border-top:1px solid var(--line)}
-.steps li:last-child{border-bottom:1px solid var(--line)}
-.num{width:52px;height:52px;border-radius:50%;background:var(--wine);color:var(--gold);display:grid;place-items:center;font:600 24px "Cormorant Garamond",serif}
-.steps h3{font-size:23px;margin-bottom:4px}
-.steps p{color:var(--soft);font-size:15px}
-@media(max-width:760px){.visit .wrap{grid-template-columns:1fr}}
-/* contraindications */
-.ci{background:var(--wine);color:#f6e9ea}
-.ci .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
-.ci h2{grid-column:1/-1;margin-bottom:4px}
-.ci h3{font-size:24px;color:var(--gold);margin-bottom:12px}
-.ci ul{margin:0;padding-left:18px;color:#ead6da}
-.ci li{margin-bottom:8px}
-.ci .small{grid-column:1/-1;font-size:14px;color:#cfaeb6;border-top:1px solid #ffffff26;padding-top:16px}
-@media(max-width:760px){.ci .wrap{grid-template-columns:1fr}}
-/* faq */
-.faq .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(28px,5vw,72px)}
-details{border-top:1px solid var(--line);padding:4px 0}
-details:last-child{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;padding:16px 36px 16px 0;font:600 22px "Cormorant Garamond",serif;position:relative}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:4px;top:12px;font:400 26px Manrope;color:var(--soft)}
-details[open] summary::after{content:"–"}
-details p{padding:0 0 18px;color:var(--soft);max-width:60em}
-@media(max-width:760px){.faq .wrap{grid-template-columns:1fr}}
-/* contact */
-.contact{background:var(--blush)}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:start}
-.cl{display:grid;gap:18px;margin-top:26px}
-.cl div{display:grid;gap:2px}
-.cl span{font-size:13px;color:var(--soft)}
-.cl a,.cl b{font-size:18px;font-weight:600;text-decoration:none;overflow-wrap:anywhere}
-.cl a:hover{text-decoration:underline}
-form{background:var(--card);border-radius:22px;padding:clamp(20px,3vw,34px);display:grid;gap:16px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-form h3{grid-column:1/-1;font-size:28px}
-label{display:grid;gap:6px;font-size:14px;font-weight:500}
-.full{grid-column:1/-1}
-input,select,textarea{font:16px Manrope,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
-textarea{min-height:90px;resize:vertical}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--rose);border-color:transparent}
-.fb{grid-column:1/-1;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-.fb .btn{background:var(--wine);color:#f6e9ea}
-.fb .btn:hover{background:var(--wine2)}
-.fb .btn.alt{background:none;color:var(--ink);border:1px solid var(--line)}
-.msg{font-size:14px;color:var(--soft)}
-@media(max-width:760px){.contact .wrap{grid-template-columns:1fr}}
-@media(max-width:520px){form{grid-template-columns:1fr}}
-footer{background:var(--wine);color:#cfaeb6;font-size:14px}
-footer .wrap{display:flex;gap:16px 40px;flex-wrap:wrap;justify-content:space-between}
-footer .logo{color:#f6e9ea;font-size:24px}
-footer p{max-width:46em}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.hero{position:relative;overflow:hidden;background:radial-gradient(60% 70% at 72% 48%,rgba(181,30,43,.20),transparent 62%),radial-gradient(40% 50% at 78% 60%,rgba(242,210,188,.05),transparent 70%),#0b0b0c}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,470px) minmax(0,1fr);align-items:center;gap:0;min-height:min(820px,calc(100vh - 70px));padding-top:56px;padding-bottom:56px}
+.hero h1{font-size:clamp(2.25rem,4.1vw,3.4rem);letter-spacing:-.03em}
+.hero .lead{font-size:clamp(1.05rem,1.5vw,1.25rem);color:var(--text);opacity:.86}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.hmeta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:44px;font-size:13px;color:var(--muted)}
+.hmeta span{display:flex;align-items:center;gap:9px}
+.hmeta span::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--red)}
+.ringbox{position:relative;justify-self:end;width:100%;max-width:820px}
+.ring{width:100%;overflow:visible}
+.ves{fill:none;stroke-linecap:round}
+.ves.b{stroke:#3b5fc4}.ves.r{stroke:#c22a37}
+.ring .orb{fill:none;stroke:rgba(255,255,255,.55);stroke-width:1}
+.ring .orb2{fill:none;stroke:rgba(255,255,255,.1);stroke-width:1;stroke-dasharray:2 7}
+.ring .cw{font:700 40px/1 Montserrat,sans-serif;fill:#fff;letter-spacing:-.02em}
+.ring .cs{font:600 12px/1 Montserrat,sans-serif;fill:var(--muted);letter-spacing:.18em;text-transform:uppercase}
+.rl text{font:500 15px/1 Montserrat,sans-serif;fill:#eceae6;transition:fill .2s}
+.rl circle{fill:#fff;transition:r .2s,fill .2s}
+.rl rect{fill:transparent;stroke:transparent;transition:fill .2s,stroke .2s}
+.rl:hover text,.rl:focus-visible text{fill:#fff}
+.rl:hover circle,.rl:focus-visible circle{fill:var(--red);r:7.5px}
+.rl:hover rect,.rl:focus-visible rect{fill:rgba(255,255,255,.07);stroke:rgba(255,255,255,.28)}
+.rl:focus-visible{outline:none}
+.rl:focus-visible rect{stroke:#fff}
+.chips{display:none}
+@media (prefers-reduced-motion:no-preference){
+.rl{opacity:0;animation:fin .7s ease forwards;animation-delay:calc(.25s + var(--i)*.07s)}
+@keyframes fin{from{opacity:0}to{opacity:1}}
+}
+@media(max-width:1020px){
+.hero .wrap{grid-template-columns:1fr;gap:20px;min-height:0;padding-top:72px}
+.ringbox{justify-self:center}
+}
+@media(max-width:720px){
+.ring .lbls{display:none}
+.ringbox{position:absolute;inset:-40px -120px auto auto;width:520px;max-width:none;opacity:.5;pointer-events:none}
+.ring .ctr{display:none}
+.chips{display:block;position:relative;margin-top:44px;padding-left:22px;border-left:1px solid rgba(255,255,255,.5)}
+.chips h2{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:8px}
+.chips ul{display:grid;grid-template-columns:1fr 1fr;column-gap:26px}
+.chips a{position:relative;display:flex;align-items:center;min-height:46px;font-size:14px;font-weight:500;line-height:1.25;text-decoration:none}
+.chips li:nth-child(odd) a::before{content:"";position:absolute;left:-27px;top:50%;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:#fff}
+}
+
+/* lineup */
+.lineup{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.dc{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--r);background:var(--panel);text-decoration:none;overflow:hidden;transition:border-color .25s,transform .25s}
+.dc:hover{border-color:var(--line2);transform:translateY(-3px)}
+.dc .ph,.shot{position:relative;background:radial-gradient(75% 60% at 50% 34%,#2c2c30 0%,#17171a 62%,#111113 100%)}
+.dc .ph{height:330px;display:flex;align-items:flex-end;justify-content:center;padding:26px 18px 30px}
+.dc .ph::after,.shot::after{content:"";position:absolute;left:14%;right:14%;bottom:20px;height:22px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.75),transparent);filter:blur(5px)}
+.dc img{position:relative;z-index:1;max-height:100%;width:auto;object-fit:contain}
+.dc .tx{padding:20px 20px 22px;border-top:1px solid var(--line);flex:1;display:flex;flex-direction:column;gap:6px}
+.dc .o{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);font-weight:600}
+.dc b{font-size:17px;font-weight:700;line-height:1.2}
+.dc .t{font-size:13.5px;color:var(--muted);line-height:1.45}
+.dc .go{margin-top:auto;padding-top:14px;font-size:13px;font-weight:600;color:var(--text)}
+.dc .go::after{content:" →";color:var(--red)}
+@media(max-width:1100px){.lineup{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.lineup{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.dc .ph{height:230px;padding:18px 12px 24px}.dc .tx{padding:14px}.dc b{font-size:15px}.dc:last-child{grid-column:1/-1}}
+
+/* approach */
+.appr{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.appr li{padding:34px 28px 38px;border-left:1px solid var(--line);background:var(--panel)}
+.appr li:first-child{border-left:0}
+.appr .n{font-size:12px;font-weight:600;letter-spacing:.14em;color:var(--red)}
+.appr b{display:block;font-size:19px;font-weight:700;line-height:1.2;margin:42px 0 10px}
+.appr p{color:var(--muted);font-size:15px}
+@media(max-width:900px){.appr{grid-template-columns:1fr 1fr}.appr li:nth-child(3){border-left:0}.appr li:nth-child(n+3){border-top:1px solid var(--line)}.appr b{margin-top:24px}}
+@media(max-width:520px){.appr{grid-template-columns:1fr}.appr li{border-left:0;padding:24px 22px}.appr li+li{border-top:1px solid var(--line)}}
+
+/* device detail */
+.dh{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:64px;align-items:center}
+.dh.rev{grid-template-columns:minmax(0,1fr) minmax(0,400px)}
+.dh.rev .shot{order:2}
+.shot{border:1px solid var(--line);border-radius:24px;height:540px;display:flex;align-items:flex-end;justify-content:center;padding:36px 30px 40px;overflow:hidden}
+.shot img{position:relative;z-index:1;max-height:100%;width:auto;object-fit:contain}
+.dh h2{font-size:clamp(2.2rem,4.4vw,3.6rem)}
+.dh .kind{font-size:clamp(1.05rem,1.5vw,1.25rem);font-weight:600;color:var(--skin);margin-top:12px}
+.dh p.tx{color:var(--muted);margin-top:22px;max-width:60ch}
+.badge{display:flex;gap:16px;align-items:flex-start;margin-top:28px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--panel);max-width:560px}
+.badge::before{content:"";flex:none;width:8px;height:8px;margin-top:8px;border-radius:50%;background:var(--red)}
+.badge b{display:block;font-size:14px;letter-spacing:.04em}
+.badge span{font-size:14px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.tags li{border:1px solid var(--line2);border-radius:999px;padding:7px 15px;font-size:13.5px;font-weight:500}
+@media(max-width:900px){.dh,.dh.rev{grid-template-columns:1fr;gap:36px}.dh.rev .shot{order:0}.shot{height:400px}}
+
+/* accordion */
+.acc{border-top:1px solid var(--line)}
+.ai{border-bottom:1px solid var(--line)}
+.ai h4{font-size:inherit;letter-spacing:0}
+.ai button{display:grid;grid-template-columns:54px 1fr 44px;align-items:center;width:100%;min-height:84px;padding:16px 0;background:none;border:0;text-align:left;cursor:pointer}
+.ai .no{font-size:13px;font-weight:600;color:var(--dim);letter-spacing:.1em}
+.ai .tt{font-size:clamp(1.02rem,1.6vw,1.25rem);font-weight:600;line-height:1.3}
+.ai .tt small{display:block;font-size:14px;font-weight:400;color:var(--muted);margin-top:4px;line-height:1.45}
+.pm{position:relative;width:40px;height:40px;border:1px solid var(--line2);border-radius:50%;justify-self:end;transition:background .2s,border-color .2s}
+.pm::before,.pm::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:1.5px;background:#fff;transform:translate(-50%,-50%);transition:transform .25s}
+.pm::after{transform:translate(-50%,-50%) rotate(90deg)}
+.ai button:hover .pm{border-color:#fff}
+.ai button[aria-expanded=true] .pm{background:var(--crim);border-color:var(--crim)}
+.ai button[aria-expanded=true] .pm::after{transform:translate(-50%,-50%) rotate(0)}
+.ap{padding:0 44px 30px 54px;max-width:860px}
+.ap p{color:var(--muted);margin-bottom:12px}
+.ap b{color:var(--text);font-weight:600}
+.ap .price{color:var(--text);font-weight:600;padding:12px 16px;border-left:2px solid var(--red);background:var(--panel);border-radius:0 10px 10px 0;margin:18px 0}
+@media(max-width:600px){.ai button{grid-template-columns:36px 1fr 44px}.ap{padding:0 0 26px 36px}}
+
+/* how */
+.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
+.how .txt{position:sticky;top:100px}
+.how .txt p{color:var(--muted);margin-bottom:16px}
+.how .txt p.em{color:var(--text);border-left:2px solid var(--red);padding-left:16px}
+.fig{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--panel)}
+.fig img{width:100%;background:#fff}
+.fig figcaption{padding:12px 16px;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+.figs{display:grid;gap:18px}
+@media(max-width:900px){.how{grid-template-columns:1fr;gap:32px}.how .txt{position:static}}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.fact{border:1px solid var(--line);border-radius:var(--r);padding:26px 26px 28px;background:var(--panel)}
+.fact .v{font-size:clamp(1.7rem,2.6vw,2.3rem);font-weight:700;letter-spacing:-.02em;line-height:1.1}
+.fact .v small{font-size:.5em;font-weight:600;color:var(--muted);letter-spacing:0}
+.fact b{display:block;margin:10px 0 8px;font-size:15px}
+.fact p{font-size:14px;color:var(--muted)}
+@media(max-width:900px){.facts{grid-template-columns:1fr}}
+
+/* timeline */
+.tlne{display:grid;grid-template-columns:repeat(3,1fr);position:relative;gap:28px}
+.tlne::before{content:"";position:absolute;left:0;right:0;top:5px;height:1px;background:var(--line2)}
+.tlne li{position:relative;padding-top:34px}
+.tlne li::before{content:"";position:absolute;left:0;top:0;width:11px;height:11px;border-radius:50%;background:#fff}
+.tlne li:last-child::before{background:var(--red)}
+.tlne b{display:block;font-size:clamp(1.4rem,2.2vw,1.9rem);font-weight:700;letter-spacing:-.02em;margin-bottom:10px}
+.tlne p{color:var(--muted);font-size:15px;max-width:36ch}
+@media(max-width:720px){.tlne{grid-template-columns:1fr;gap:26px;padding-left:28px}.tlne::before{left:5px;right:auto;top:0;bottom:0;width:1px;height:auto}.tlne li{padding-top:0}.tlne li::before{left:-28px;top:8px}}
+
+/* info cards */
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.cards.c3{grid-template-columns:repeat(3,1fr)}
+.card{border:1px solid var(--line);border-radius:var(--r);padding:28px;background:var(--panel)}
+.card h4{font-size:18px;margin-bottom:12px;line-height:1.25}
+.card p{color:var(--muted);font-size:15px}
+.card p+p{margin-top:12px}
+.card.warn{grid-column:1/-1;border-color:rgba(231,53,72,.45);background:linear-gradient(180deg,rgba(181,30,43,.12),rgba(181,30,43,.04))}
+.card.warn h4{display:flex;gap:12px;align-items:center}
+.card.warn h4::before{content:"!";flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--red);color:var(--red);font-size:14px;font-weight:700}
+.card.warn p{color:#d8d4cf;max-width:90ch}
+.card.warn .src{font-size:13.5px;color:var(--muted);margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+@media(max-width:900px){.cards,.cards.c3{grid-template-columns:1fr}}
+.docs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start;border:1px solid var(--line);border-radius:var(--r);padding:34px;background:var(--panel)}
+.docs p{color:var(--muted)}
+.docs ul{display:grid;gap:0}
+.docs li a{display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:52px;border-bottom:1px solid var(--line);text-decoration:none;font-weight:500;font-size:15px}
+.docs li a:hover{border-color:var(--red)}
+.docs li a::after{content:"↗";color:var(--red)}
+.docs .nb{margin-top:18px;font-size:14px;color:var(--skin)}
+@media(max-width:900px){.docs{grid-template-columns:1fr;padding:24px;gap:20px}}
+.more{margin-top:40px;display:flex;flex-wrap:wrap;gap:12px}
+
+/* focus cards */
+.fc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.fc li{display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-radius:var(--r);padding:24px 24px 22px;background:var(--panel)}
+.fc .k{font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--skin)}
+.fc b{font-size:20px;font-weight:700;line-height:1.2}
+.fc .d{color:var(--muted);font-size:14.5px;line-height:1.45}
+.fc .p{margin-top:auto;padding-top:18px;font-size:26px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.fc .p i{font-style:normal;font-size:13px;font-weight:600;color:var(--muted);letter-spacing:.08em}
+@media(max-width:900px){.fc{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.fc{grid-template-columns:1fr}}
+.sch{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.sch article{border:1px solid var(--line);border-radius:var(--r);background:var(--panel);overflow:hidden}
+.sch svg{width:100%;background:#101011;border-bottom:1px solid var(--line)}
+.sch .b{padding:26px 28px 30px}
+.sch h4{font-size:20px;margin-bottom:12px}
+.sch p{color:var(--muted);font-size:15px}
+.sch p+p{margin-top:12px}
+.sch svg text{font:500 13px Montserrat,sans-serif;fill:#cfccc7}
+.sch svg .s{font-size:11px;fill:#8f8b86;letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:900px){.sch{grid-template-columns:1fr}}
+
+/* prices */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;padding:8px;border:1px solid var(--line);border-radius:22px;background:var(--panel);margin-bottom:28px}
+.tabs button{flex:1 1 150px;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:60px;padding:10px 18px;border:1px solid transparent;border-radius:15px;background:none;cursor:pointer;text-align:left;transition:background .2s,border-color .2s}
+.tabs button b{font-size:15px;font-weight:600;line-height:1.2}
+.tabs button span{font-size:12px;color:var(--muted)}
+.tabs button:hover{background:rgba(255,255,255,.05)}
+.tabs button[aria-selected=true]{background:#fff;color:#0c0c0d}
+.tabs button[aria-selected=true] span{color:#55524e}
+.pp{columns:2;column-gap:20px}
+.pp.one{columns:1;max-width:860px}
+.pp:focus-visible{outline-offset:8px}
+.tw{break-inside:avoid;margin-bottom:20px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel);overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+caption{text-align:left;padding:20px 22px 14px;font-size:18px;font-weight:700;letter-spacing:-.01em}
+th,td{padding:12px 22px;border-top:1px solid var(--line);text-align:left;font-weight:400;vertical-align:top}
+thead th{font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);white-space:nowrap}
+tbody th{color:#dedbd6}
+.num{text-align:right;white-space:nowrap}
+td.num{font-weight:600;color:#fff}
+tbody tr:hover>*{background:rgba(255,255,255,.03)}
+.foot{font-size:13.5px;color:var(--skin);margin:-4px 4px 20px}
+@media(max-width:900px){.pp{columns:1}}
+@media(max-width:520px){thead th{white-space:normal}th,td{padding:11px 12px}caption{padding:18px 14px 12px}table{font-size:14px}.tabs button{flex-basis:140px}}
+
+/* cases */
+.disc{display:flex;gap:16px;align-items:flex-start;border:1px solid rgba(242,210,188,.4);border-radius:14px;padding:18px 22px;background:rgba(242,210,188,.05);margin-bottom:16px;max-width:900px}
+.disc::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:50%;background:var(--skin)}
+.disc p{font-weight:500}
+.flt{display:inline-flex;flex-wrap:wrap;gap:6px;padding:6px;border:1px solid var(--line);border-radius:999px;background:var(--panel)}
+.flt button{min-height:44px;padding:0 20px;border:0;border-radius:999px;background:none;font-size:14px;font-weight:600;color:var(--muted);cursor:pointer;transition:background .2s,color .2s}
+.flt button:hover{color:#fff}
+.flt button[aria-pressed=true]{background:#fff;color:#0c0c0d}
+@media(max-width:560px){.flt{border-radius:22px;display:flex}.flt button{flex:1 1 auto}}
+.ogrid{columns:3;column-gap:16px}
+.ogrid .case,.proof .case{break-inside:avoid;margin-bottom:16px;max-width:none}
+.case.own .zoom{display:block;background:#000}
+.case.own img{width:100%}
+.case.own figcaption{color:var(--text);font-weight:500}
+.proof{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start;max-width:980px}
+.proof .case{margin:0}
+.onote{margin-top:8px}
+.agn{margin-top:88px;padding-top:56px;border-top:1px solid var(--line)}
+.agn>h3{margin-bottom:22px}
+.cg h4{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;font-size:18px;margin-bottom:16px}
+.cg h4 span{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+@media(max-width:1000px){.ogrid{columns:2}}
+@media(max-width:600px){.ogrid{columns:1}.proof{grid-template-columns:1fr}}
+.cg{margin-top:52px}
+.cg h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;font-size:20px;margin-bottom:18px}
+.cg h3 span{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.case{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel);max-width:640px}
+.zoom{display:grid;grid-template-columns:1fr 1fr;gap:2px;width:100%;padding:0;border:0;background:#000;cursor:zoom-in}
+.zoom:focus-visible{outline-offset:-3px}
+.ba{position:relative;display:flex;justify-content:center;background:#000}
+.ba img{width:100%}
+.ba i{position:absolute;left:8px;top:8px;font-style:normal;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;background:rgba(12,12,13,.78);border:1px solid var(--line2);border-radius:999px;padding:3px 10px}
+.case figcaption{padding:12px 16px;font-size:13.5px;color:var(--muted)}
+@media(max-width:760px){.cgrid{grid-template-columns:1fr}}
+dialog.lb{border:1px solid var(--line2);border-radius:20px;background:#0c0c0d;color:var(--text);padding:0;width:min(1240px,calc(100vw - 24px));max-height:calc(100vh - 24px)}
+dialog.lb::backdrop{background:rgba(0,0,0,.82)}
+.lbh{display:flex;align-items:center;gap:12px;padding:12px 14px 12px 22px;border-bottom:1px solid var(--line)}
+.lbh b{margin-right:auto;font-size:15px}
+.lbh button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line2);background:none;cursor:pointer;font-size:18px}
+.lbh button:hover{border-color:#fff}
+.lbb{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:20px}
+.lbb .ba img{width:auto}
+.lbb>img{width:auto;max-width:100%;max-height:calc(100vh - 230px);border-radius:8px}
+.lbf{padding:0 22px 20px;font-size:13.5px;color:var(--muted);text-align:center}
+.lbf b{display:block;color:var(--text);font-weight:600;font-size:15px;margin-bottom:4px}
+
+/* b2b + ig */
+.b2b{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end}
+.b2b h2{max-width:18ch}
+@media(max-width:800px){.b2b{grid-template-columns:1fr;align-items:start}}
+.ig{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:56px;align-items:center}
+.igt{display:block;border:1px solid var(--line);border-radius:22px;overflow:hidden;aspect-ratio:1/1;position:relative}
+.igt img{width:100%;height:100%;object-fit:cover;object-position:50% 55%;transition:transform .5s}
+.igt:hover img{transform:scale(1.03)}
+.ig .h{font-size:clamp(1.6rem,3vw,2.4rem);font-weight:700;letter-spacing:-.02em;line-height:1.15}
+@media(max-width:720px){.ig{grid-template-columns:1fr;gap:28px}.igt{max-width:300px}}
+
+/* contacts */
+.ct{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px;align-items:start}
+.cl{margin-top:36px;border-top:1px solid var(--line)}
+.cl li{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center;min-height:64px;border-bottom:1px solid var(--line)}
+.cl span{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.cl a,.cl b{font-size:18px;font-weight:600;text-decoration:none}
+.cl a:hover{color:var(--skin)}
+.cl a,.ft .tl{display:inline-flex;align-items:center;min-height:44px}
+form{border:1px solid var(--line);border-radius:24px;padding:34px;background:var(--panel);display:grid;grid-template-columns:1fr 1fr;gap:18px}
+form .f{display:grid;gap:8px}
+form .w{grid-column:1/-1}
+label{font-size:13px;font-weight:600;color:var(--muted)}
+input,select,textarea{width:100%;min-height:50px;padding:12px 16px;border:1px solid var(--line2);border-radius:12px;background:#0f0f10;color:var(--text);font-size:16px}
+textarea{min-height:96px;resize:vertical}
+input::placeholder,textarea::placeholder{color:#6f6b66}
+input:hover,select:hover,textarea:hover{border-color:rgba(255,255,255,.4)}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #fff;outline-offset:1px}
+.fa{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.st{font-size:13.5px;color:var(--skin);min-height:20px}
+@media(max-width:940px){.ct{grid-template-columns:1fr;gap:40px}}
+@media(max-width:560px){form{grid-template-columns:1fr;padding:22px}.fa .btn{width:100%}}
+
+/* footer */
+.ft{border-top:1px solid var(--line);padding:56px 0 40px;background:#090909}
+.ft .top{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.ft .brand{margin:0}
+.ft .top p{color:var(--muted)}
+.ft .dz{display:grid;gap:10px;margin-top:26px;font-size:13px;color:var(--dim);max-width:100ch}
+
+@media(max-width:720px){.wrap{padding:0 20px}.sec{padding:76px 0}.sh{margin-bottom:38px}.sub{margin-top:54px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 </style>
 </head>
-<body data-l="ru">
-
-<header class="nav">
- <div class="wrap">
-  <a class="logo" href="#top">INNOMED<small><span class="ru">Батуми</span><span class="en">Batumi</span></small></a>
-  <nav class="links" aria-label="Разделы">
-   <a href="#tech"><span class="ru">Технология</span><span class="en">Technology</span></a>
-   <a href="#treat"><span class="ru">Процедуры</span><span class="en">Treatments</span></a>
-   <a href="#visit"><span class="ru">Визит</span><span class="en">Your visit</span></a>
-   <a href="#ci"><span class="ru">Противопоказания</span><span class="en">Contraindications</span></a>
-   <a href="#contact"><span class="ru">Контакты</span><span class="en">Contact</span></a>
-  </nav>
-  <div class="lang" role="group" aria-label="Language">
-   <button type="button" id="l-ru" aria-pressed="true">RU</button>
-   <button type="button" id="l-en" aria-pressed="false">EN</button>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="hd">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="InnoMed — в начало страницы">InnoMed</a>
+    <button class="mb" type="button" aria-expanded="false" aria-controls="nav" aria-label="Меню"><i></i></button>
+    <nav class="nav" id="nav" aria-label="Основная навигация">
+      <ul>
+        <li><a href="#devices">Аппараты</a></li>
+        <li><a href="#prices">Процедуры и прайс</a></li>
+        <li><a href="#results">До / После</a></li>
+        <li><a href="#partners">Партнёрам</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+      </ul>
+    </nav>
+    <a class="btn pri sm" href="#contacts">Записаться</a>
   </div>
-  <a class="btn" href="#contact"><span class="ru">Записаться</span><span class="en">Book</span></a>
- </div>
 </header>
 
-<section class="band hero" id="top">
- <div class="wrap">
-  <div class="htext">
-   <h1><span class="ru">Аппаратная косметология для лица и тела</span><span class="en">Aesthetic device treatments for face and body</span></h1>
-   <p class="lead"><span class="ru">Innomed работает на Endospheres Evolution All — итальянской системе компрессионной микровибрации. Мягкое ритмичное воздействие сфер помогает вывести лишнюю жидкость, вернуть коже упругость и ощущение лёгкости.</span><span class="en">Innomed works with Endospheres Evolution All, the Italian Compressive Microvibration system. A soft, rhythmic action of rotating spheres helps drain excess fluid and leaves skin firmer and lighter.</span></p>
-   <div class="cta">
-    <a class="btn" href="#contact"><span class="ru">Записаться на консультацию</span><span class="en">Book a consultation</span></a>
-    <a class="btn ghost" href="#treat"><span class="ru">Процедуры</span><span class="en">Treatments</span></a>
-   </div>
+<main id="main">
+<section class="hero" id="top" aria-labelledby="h1">
+  <div class="wrap">
+    <div>
+      <p class="eye red">InnoMed · Батуми</p>
+      <h1 id="h1">Аппаратная эстетическая медицина</h1>
+      <p class="lead">Пять технологий. Индивидуальный медицинский подход.</p>
+      <div class="cta">
+        <a class="btn pri" href="#contacts">Записаться на консультацию</a>
+        <a class="btn" href="#devices">Все технологии ↓</a>
+      </div>
+      <p class="hmeta"><span>CO₂-лазер</span><span>Микроигольчатый RF</span><span>IPL</span><span>SMAS Lifting</span><span>Микровибрация</span></p>
+      <nav class="chips" aria-label="Направления процедур">
+        <h2>Что такое InnoMed?</h2>
+        <ul><li><a href="#focus">SMAS-лифтинг</a></li><li><a href="#focus">RF-лифтинг</a></li><li><a href="#leonardo">Лечение акне (IPL)</a></li><li><a href="#focus">Лечение постакне (RF)</a></li><li><a href="#focus">Подтяжка лица</a></li><li><a href="#agnes">Коррекция жировых грыж век</a></li><li><a href="#deka">CO₂-шлифовка</a></li><li><a href="#deka">Омоложение тела</a></li><li><a href="#leonardo">Удаление сосудов</a></li><li><a href="#leonardo">Лечение розацеа</a></li><li><a href="#leonardo">Коррекция пигментации</a></li><li><a href="#leonardo">Фотоомоложение</a></li></ul>
+      </nav>
+    </div>
+    <div class="ringbox">
+      <svg class="ring" viewBox="0 0 900 680" role="group" aria-label="Что такое InnoMed: направления процедур">
+        <defs>
+          <radialGradient id="fade" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".4"/><stop offset=".45" stop-color="#fff" stop-opacity=".8"/><stop offset=".8" stop-color="#fff" stop-opacity=".3"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+          <mask id="vm"><rect width="900" height="680" fill="url(#fade)"/></mask>
+        </defs>
+        <g mask="url(#vm)" aria-hidden="true">
+          <g class="ves r"><path d="M225 680Q238 614 256 554" stroke-width="2.60"/><path d="M256 554Q293 522 322 475" stroke-width="1.87"/><path d="M322 475Q358 474 393 472" stroke-width="1.35"/><path d="M393 472Q411 478 431 497" stroke-width="0.97"/><path d="M431 497Q433 511 446 522" stroke-width="0.70"/><path d="M446 522Q444 525 452 542" stroke-width="0.50"/><path d="M446 522Q462 528 468 530" stroke-width="0.50"/><path d="M431 497Q455 504 465 493" stroke-width="0.70"/><path d="M465 493Q473 490 489 506" stroke-width="0.50"/><path d="M393 472Q412 468 430 436" stroke-width="0.97"/><path d="M430 436Q453 428 470 432" stroke-width="0.70"/><path d="M470 432Q477 447 490 456" stroke-width="0.50"/><path d="M430 436Q433 422 437 402" stroke-width="0.70"/><path d="M437 402Q441 398 450 380" stroke-width="0.50"/><path d="M322 475Q321 432 339 403" stroke-width="1.35"/><path d="M339 403Q355 380 355 352" stroke-width="0.97"/><path d="M355 352Q377 335 379 317" stroke-width="0.70"/><path d="M379 317Q400 301 405 294" stroke-width="0.50"/><path d="M379 317Q375 310 370 289" stroke-width="0.50"/><path d="M355 352Q353 332 356 310" stroke-width="0.70"/><path d="M356 310Q361 297 371 281" stroke-width="0.50"/><path d="M356 310Q350 300 347 286" stroke-width="0.50"/><path d="M339 403Q339 377 330 353" stroke-width="0.97"/><path d="M330 353Q329 337 336 311" stroke-width="0.70"/><path d="M336 311Q347 308 363 294" stroke-width="0.50"/><path d="M336 311Q326 293 333 281" stroke-width="0.50"/><path d="M256 554Q254 504 269 453" stroke-width="1.87"/><path d="M269 453Q285 421 308 400" stroke-width="1.35"/><path d="M308 400Q328 391 352 373" stroke-width="0.97"/><path d="M352 373Q381 368 392 360" stroke-width="0.70"/><path d="M392 360Q410 363 423 363" stroke-width="0.50"/><path d="M392 360Q396 351 407 332" stroke-width="0.50"/><path d="M308 400Q316 383 332 364" stroke-width="0.97"/><path d="M332 364Q347 354 352 341" stroke-width="0.70"/><path d="M352 341Q369 334 372 332" stroke-width="0.50"/><path d="M332 364Q335 354 343 331" stroke-width="0.70"/><path d="M343 331Q346 322 363 315" stroke-width="0.50"/><path d="M343 331Q335 327 337 309" stroke-width="0.50"/><path d="M675 680Q662 610 656 551" stroke-width="2.60"/><path d="M656 551Q666 510 661 461" stroke-width="1.87"/><path d="M661 461Q687 433 688 394" stroke-width="1.35"/><path d="M688 394Q708 384 729 365" stroke-width="0.97"/><path d="M729 365Q748 369 762 376" stroke-width="0.70"/><path d="M762 376Q775 378 783 388" stroke-width="0.50"/><path d="M688 394Q683 363 700 344" stroke-width="0.97"/><path d="M700 344Q718 334 721 311" stroke-width="0.70"/><path d="M721 311Q738 310 736 288" stroke-width="0.50"/><path d="M721 311Q727 294 716 283" stroke-width="0.50"/><path d="M700 344Q691 326 698 309" stroke-width="0.70"/><path d="M698 309Q701 303 706 286" stroke-width="0.50"/><path d="M698 309Q699 297 692 284" stroke-width="0.50"/><path d="M661 461Q646 427 625 407" stroke-width="1.35"/><path d="M625 407Q622 375 606 359" stroke-width="0.97"/><path d="M606 359Q604 341 598 318" stroke-width="0.70"/><path d="M598 318Q611 303 612 292" stroke-width="0.50"/><path d="M606 359Q592 340 578 337" stroke-width="0.70"/><path d="M578 337Q569 322 564 315" stroke-width="0.50"/><path d="M350 120Q331 80 324 50" stroke-width="1.50"/><path d="M324 50Q339 25 343 7" stroke-width="1.08"/><path d="M343 7Q356 -7 367 -13" stroke-width="0.78"/><path d="M367 -13Q373 -20 389 -25" stroke-width="0.56"/><path d="M389 -25Q396 -28 405 -19" stroke-width="0.40"/><path d="M405 -19Q408 -18 414 -8" stroke-width="0.29"/><path d="M389 -25Q402 -29 402 -37" stroke-width="0.40"/><path d="M402 -37Q401 -34 416 -38" stroke-width="0.29"/><path d="M367 -13Q370 -30 373 -35" stroke-width="0.56"/><path d="M373 -35Q374 -49 375 -52" stroke-width="0.40"/><path d="M375 -52Q385 -63 381 -64" stroke-width="0.29"/><path d="M343 7Q349 -10 345 -26" stroke-width="0.78"/><path d="M345 -26Q355 -42 351 -50" stroke-width="0.56"/><path d="M351 -50Q353 -56 356 -67" stroke-width="0.40"/><path d="M351 -50Q345 -56 352 -68" stroke-width="0.40"/><path d="M345 -26Q346 -39 338 -50" stroke-width="0.56"/><path d="M338 -50Q339 -60 348 -68" stroke-width="0.40"/><path d="M348 -68Q352 -75 345 -84" stroke-width="0.29"/><path d="M338 -50Q327 -60 327 -63" stroke-width="0.40"/><path d="M324 50Q297 41 278 11" stroke-width="1.08"/><path d="M278 11Q263 -14 263 -35" stroke-width="0.78"/><path d="M263 -35Q261 -56 263 -67" stroke-width="0.56"/><path d="M263 -67Q267 -71 268 -88" stroke-width="0.40"/><path d="M268 -88Q275 -89 282 -98" stroke-width="0.29"/><path d="M268 -88Q272 -101 266 -105" stroke-width="0.29"/><path d="M263 -67Q265 -83 249 -84" stroke-width="0.40"/><path d="M249 -84Q242 -90 251 -98" stroke-width="0.29"/><path d="M263 -35Q252 -36 234 -45" stroke-width="0.56"/><path d="M234 -45Q221 -55 222 -65" stroke-width="0.40"/><path d="M222 -65Q216 -70 221 -81" stroke-width="0.29"/><path d="M222 -65Q210 -70 205 -66" stroke-width="0.29"/><path d="M234 -45Q222 -40 214 -31" stroke-width="0.40"/><path d="M214 -31Q199 -30 197 -35" stroke-width="0.29"/><path d="M214 -31Q204 -16 215 -11" stroke-width="0.29"/><path d="M278 11Q269 8 248 -13" stroke-width="0.78"/><path d="M248 -13Q246 -28 228 -30" stroke-width="0.56"/><path d="M228 -30Q224 -43 224 -48" stroke-width="0.40"/><path d="M228 -30Q216 -37 212 -40" stroke-width="0.40"/><path d="M212 -40Q200 -44 197 -39" stroke-width="0.29"/><path d="M248 -13Q230 -19 219 -18" stroke-width="0.56"/><path d="M219 -18Q218 -26 206 -34" stroke-width="0.40"/><path d="M206 -34Q210 -44 203 -50" stroke-width="0.29"/><path d="M206 -34Q193 -32 194 -42" stroke-width="0.29"/><path d="M550 120Q576 82 580 51" stroke-width="1.50"/><path d="M580 51Q605 46 617 18" stroke-width="1.08"/><path d="M617 18Q628 13 651 13" stroke-width="0.78"/><path d="M651 13Q656 11 674 13" stroke-width="0.56"/><path d="M674 13Q683 20 690 19" stroke-width="0.40"/><path d="M674 13Q683 5 692 12" stroke-width="0.40"/><path d="M692 12Q700 13 703 3" stroke-width="0.29"/><path d="M617 18Q615 -4 614 -16" stroke-width="0.78"/><path d="M614 -16Q622 -27 616 -38" stroke-width="0.56"/><path d="M616 -38Q616 -51 619 -52" stroke-width="0.40"/><path d="M616 -38Q615 -46 615 -53" stroke-width="0.40"/><path d="M614 -16Q599 -26 602 -41" stroke-width="0.56"/><path d="M602 -41Q596 -48 603 -59" stroke-width="0.40"/><path d="M580 51Q587 24 580 -4" stroke-width="1.08"/><path d="M580 -4Q587 -21 584 -43" stroke-width="0.78"/><path d="M584 -43Q592 -49 594 -69" stroke-width="0.56"/><path d="M594 -69Q597 -70 610 -79" stroke-width="0.40"/><path d="M610 -79Q616 -79 624 -81" stroke-width="0.29"/><path d="M610 -79Q612 -89 619 -90" stroke-width="0.29"/><path d="M594 -69Q597 -75 594 -91" stroke-width="0.40"/><path d="M594 -91Q604 -105 599 -105" stroke-width="0.29"/><path d="M594 -91Q591 -104 579 -100" stroke-width="0.29"/><path d="M584 -43Q588 -55 582 -73" stroke-width="0.56"/><path d="M582 -73Q591 -76 596 -86" stroke-width="0.40"/><path d="M596 -86Q603 -90 611 -89" stroke-width="0.29"/><path d="M582 -73Q576 -85 572 -94" stroke-width="0.40"/><path d="M572 -94Q578 -105 572 -111" stroke-width="0.29"/><path d="M572 -94Q568 -100 559 -105" stroke-width="0.29"/><path d="M580 -4Q567 -26 568 -41" stroke-width="0.78"/><path d="M568 -41Q562 -57 561 -67" stroke-width="0.56"/><path d="M561 -67Q564 -80 568 -86" stroke-width="0.40"/><path d="M568 -86Q569 -91 570 -101" stroke-width="0.29"/><path d="M561 -67Q549 -71 547 -83" stroke-width="0.40"/><path d="M547 -83Q547 -87 538 -97" stroke-width="0.29"/><path d="M547 -83Q547 -80 534 -88" stroke-width="0.29"/><path d="M568 -41Q564 -54 553 -64" stroke-width="0.56"/><path d="M553 -64Q556 -80 547 -84" stroke-width="0.40"/><path d="M547 -84Q536 -82 538 -95" stroke-width="0.29"/><path d="M553 -64Q541 -75 532 -72" stroke-width="0.40"/><path d="M532 -72Q533 -81 520 -83" stroke-width="0.29"/><path d="M60 340Q101 334 148 321" stroke-width="1.70"/><path d="M148 321Q182 334 217 332" stroke-width="1.22"/><path d="M217 332Q245 345 252 375" stroke-width="0.88"/><path d="M252 375Q260 397 249 413" stroke-width="0.63"/><path d="M249 413Q246 426 240 440" stroke-width="0.46"/><path d="M240 440Q231 452 232 460" stroke-width="0.33"/><path d="M249 413Q254 433 266 439" stroke-width="0.46"/><path d="M266 439Q271 454 266 461" stroke-width="0.33"/><path d="M252 375Q266 383 285 390" stroke-width="0.63"/><path d="M285 390Q294 394 303 408" stroke-width="0.46"/><path d="M303 408Q309 417 309 428" stroke-width="0.33"/><path d="M303 408Q318 405 324 412" stroke-width="0.33"/><path d="M217 332Q233 324 264 322" stroke-width="0.88"/><path d="M264 322Q288 320 295 334" stroke-width="0.63"/><path d="M295 334Q307 337 308 351" stroke-width="0.46"/><path d="M308 351Q319 356 325 352" stroke-width="0.33"/><path d="M295 334Q309 341 321 334" stroke-width="0.46"/><path d="M321 334Q337 334 340 335" stroke-width="0.33"/><path d="M321 334Q324 337 338 330" stroke-width="0.33"/><path d="M264 322Q283 306 288 294" stroke-width="0.63"/><path d="M288 294Q293 287 310 277" stroke-width="0.46"/><path d="M310 277Q314 268 329 268" stroke-width="0.33"/><path d="M148 321Q176 301 195 278" stroke-width="1.22"/><path d="M195 278Q207 266 232 255" stroke-width="0.88"/><path d="M232 255Q245 252 260 256" stroke-width="0.63"/><path d="M260 256Q271 266 275 272" stroke-width="0.46"/><path d="M275 272Q277 279 280 286" stroke-width="0.33"/><path d="M260 256Q264 257 276 243" stroke-width="0.46"/><path d="M276 243Q283 240 292 243" stroke-width="0.33"/><path d="M232 255Q243 244 258 240" stroke-width="0.63"/><path d="M258 240Q261 250 276 250" stroke-width="0.46"/><path d="M276 250Q275 256 286 261" stroke-width="0.33"/><path d="M276 250Q283 256 291 246" stroke-width="0.33"/><path d="M258 240Q259 234 262 219" stroke-width="0.46"/><path d="M262 219Q273 213 268 204" stroke-width="0.33"/><path d="M195 278Q203 249 210 230" stroke-width="0.88"/><path d="M210 230Q220 221 234 197" stroke-width="0.63"/><path d="M234 197Q241 193 264 195" stroke-width="0.46"/><path d="M264 195Q268 200 280 207" stroke-width="0.33"/><path d="M264 195Q268 183 276 175" stroke-width="0.33"/><path d="M234 197Q236 176 242 170" stroke-width="0.46"/><path d="M242 170Q241 170 249 151" stroke-width="0.33"/><path d="M242 170Q245 161 240 150" stroke-width="0.33"/><path d="M210 230Q216 215 211 197" stroke-width="0.63"/><path d="M211 197Q223 181 218 173" stroke-width="0.46"/><path d="M218 173Q220 160 229 162" stroke-width="0.33"/><path d="M218 173Q212 160 214 156" stroke-width="0.33"/><path d="M211 197Q205 185 203 174" stroke-width="0.46"/><path d="M203 174Q197 172 205 158" stroke-width="0.33"/><path d="M203 174Q201 173 190 161" stroke-width="0.33"/><path d="M840 340Q802 327 754 312" stroke-width="1.70"/><path d="M754 312Q742 288 700 269" stroke-width="1.22"/><path d="M700 269Q695 247 692 218" stroke-width="0.88"/><path d="M692 218Q710 195 717 185" stroke-width="0.63"/><path d="M717 185Q721 182 742 180" stroke-width="0.46"/><path d="M742 180Q751 187 762 179" stroke-width="0.33"/><path d="M742 180Q743 174 757 171" stroke-width="0.33"/><path d="M717 185Q714 173 729 154" stroke-width="0.46"/><path d="M729 154Q745 145 751 143" stroke-width="0.33"/><path d="M729 154Q734 139 729 133" stroke-width="0.33"/><path d="M754 312Q730 314 689 322" stroke-width="1.22"/><path d="M689 322Q669 319 645 305" stroke-width="0.88"/><path d="M645 305Q626 291 625 282" stroke-width="0.63"/><path d="M625 282Q616 275 619 264" stroke-width="0.46"/><path d="M625 282Q615 280 606 270" stroke-width="0.46"/><path d="M606 270Q606 263 596 254" stroke-width="0.33"/><path d="M689 322Q664 337 660 360" stroke-width="0.88"/><path d="M660 360Q642 364 626 374" stroke-width="0.63"/><path d="M626 374Q609 373 596 373" stroke-width="0.46"/><path d="M596 373Q582 369 581 361" stroke-width="0.33"/><path d="M596 373Q593 372 578 383" stroke-width="0.33"/><path d="M660 360Q663 374 672 395" stroke-width="0.63"/><path d="M672 395Q667 400 661 415" stroke-width="0.46"/><path d="M661 415Q655 426 649 424" stroke-width="0.33"/><path d="M661 415Q662 417 662 434" stroke-width="0.33"/><path d="M672 395Q686 398 684 420" stroke-width="0.46"/><path d="M684 420Q691 427 679 440" stroke-width="0.33"/><path d="M684 420Q694 426 696 436" stroke-width="0.33"/></g>
+          <g class="ves b"><path d="M430 320Q418 276 401 219" stroke-width="2.80"/><path d="M401 219Q409 183 400 142" stroke-width="2.02"/><path d="M400 142Q412 119 399 89" stroke-width="1.45"/><path d="M399 89Q414 67 429 59" stroke-width="1.05"/><path d="M429 59Q438 47 453 45" stroke-width="0.75"/><path d="M453 45Q466 45 474 44" stroke-width="0.54"/><path d="M453 45Q453 33 459 26" stroke-width="0.54"/><path d="M429 59Q426 48 421 26" stroke-width="0.75"/><path d="M421 26Q428 20 425 2" stroke-width="0.54"/><path d="M421 26Q408 21 404 10" stroke-width="0.54"/><path d="M399 89Q391 66 377 56" stroke-width="1.05"/><path d="M377 56Q385 36 376 25" stroke-width="0.75"/><path d="M376 25Q390 11 383 3" stroke-width="0.54"/><path d="M376 25Q374 13 365 6" stroke-width="0.54"/><path d="M377 56Q372 44 362 36" stroke-width="0.75"/><path d="M362 36Q368 31 356 15" stroke-width="0.54"/><path d="M362 36Q359 32 344 28" stroke-width="0.54"/><path d="M400 142Q381 122 374 86" stroke-width="1.45"/><path d="M374 86Q363 61 364 46" stroke-width="1.05"/><path d="M364 46Q374 41 369 20" stroke-width="0.75"/><path d="M369 20Q369 5 379 3" stroke-width="0.54"/><path d="M369 20Q372 7 368 -0" stroke-width="0.54"/><path d="M364 46Q356 39 345 20" stroke-width="0.75"/><path d="M345 20Q348 6 346 -5" stroke-width="0.54"/><path d="M374 86Q357 81 330 72" stroke-width="1.05"/><path d="M330 72Q322 58 315 44" stroke-width="0.75"/><path d="M315 44Q314 32 302 23" stroke-width="0.54"/><path d="M401 219Q384 188 355 173" stroke-width="2.02"/><path d="M355 173Q358 146 347 124" stroke-width="1.45"/><path d="M347 124Q357 113 360 92" stroke-width="1.05"/><path d="M360 92Q369 90 375 73" stroke-width="0.75"/><path d="M375 73Q378 69 391 64" stroke-width="0.54"/><path d="M360 92Q359 72 369 66" stroke-width="0.75"/><path d="M369 66Q377 58 385 59" stroke-width="0.54"/><path d="M369 66Q359 60 360 51" stroke-width="0.54"/><path d="M347 124Q331 104 325 100" stroke-width="1.05"/><path d="M325 100Q321 93 318 80" stroke-width="0.75"/><path d="M318 80Q325 79 320 64" stroke-width="0.54"/><path d="M318 80Q313 81 305 70" stroke-width="0.54"/><path d="M325 100Q316 92 301 91" stroke-width="0.75"/><path d="M301 91Q301 80 291 73" stroke-width="0.54"/><path d="M355 173Q339 161 315 149" stroke-width="1.45"/><path d="M315 149Q304 133 309 120" stroke-width="1.05"/><path d="M309 120Q314 116 311 101" stroke-width="0.75"/><path d="M309 120Q307 114 296 104" stroke-width="0.75"/><path d="M296 104Q293 102 292 89" stroke-width="0.54"/><path d="M296 104Q283 103 281 101" stroke-width="0.54"/><path d="M315 149Q297 150 280 144" stroke-width="1.05"/><path d="M280 144Q276 132 265 123" stroke-width="0.75"/><path d="M265 123Q269 114 264 105" stroke-width="0.54"/><path d="M265 123Q253 123 250 120" stroke-width="0.54"/><path d="M280 144Q262 146 255 152" stroke-width="0.75"/><path d="M255 152Q240 146 237 150" stroke-width="0.54"/><path d="M255 152Q255 166 243 164" stroke-width="0.54"/><path d="M470 320Q477 265 522 229" stroke-width="2.80"/><path d="M522 229Q546 212 582 199" stroke-width="2.02"/><path d="M582 199Q603 201 630 181" stroke-width="1.45"/><path d="M630 181Q649 186 661 192" stroke-width="1.05"/><path d="M661 192Q661 199 680 199" stroke-width="0.75"/><path d="M661 192Q667 181 687 192" stroke-width="0.75"/><path d="M687 192Q696 196 707 198" stroke-width="0.54"/><path d="M582 199Q597 177 621 171" stroke-width="1.45"/><path d="M621 171Q640 173 650 175" stroke-width="1.05"/><path d="M650 175Q659 190 666 189" stroke-width="0.75"/><path d="M666 189Q674 202 671 205" stroke-width="0.54"/><path d="M621 171Q620 153 637 142" stroke-width="1.05"/><path d="M637 142Q647 130 655 127" stroke-width="0.75"/><path d="M655 127Q664 126 671 126" stroke-width="0.54"/><path d="M637 142Q639 128 635 121" stroke-width="0.75"/><path d="M522 229Q528 195 537 146" stroke-width="2.02"/><path d="M537 146Q555 128 594 118" stroke-width="1.45"/><path d="M594 118Q618 107 640 96" stroke-width="1.05"/><path d="M640 96Q654 98 669 109" stroke-width="0.75"/><path d="M669 109Q677 113 682 126" stroke-width="0.54"/><path d="M669 109Q688 114 694 109" stroke-width="0.54"/><path d="M640 96Q647 83 670 77" stroke-width="0.75"/><path d="M670 77Q688 79 695 86" stroke-width="0.54"/><path d="M594 118Q608 100 616 84" stroke-width="1.05"/><path d="M616 84Q629 85 643 75" stroke-width="0.75"/><path d="M643 75Q658 83 662 76" stroke-width="0.54"/><path d="M616 84Q612 64 623 54" stroke-width="0.75"/><path d="M623 54Q625 43 636 34" stroke-width="0.54"/><path d="M537 146Q536 112 533 83" stroke-width="1.45"/><path d="M533 83Q545 55 552 43" stroke-width="1.05"/><path d="M552 43Q562 34 583 33" stroke-width="0.75"/><path d="M583 33Q602 34 604 42" stroke-width="0.54"/><path d="M583 33Q587 27 599 13" stroke-width="0.54"/><path d="M552 43Q551 30 546 11" stroke-width="0.75"/><path d="M546 11Q552 -2 548 -10" stroke-width="0.54"/><path d="M546 11Q534 0 532 -8" stroke-width="0.54"/><path d="M533 83Q521 58 510 45" stroke-width="1.05"/><path d="M510 45Q512 24 519 14" stroke-width="0.75"/><path d="M519 14Q528 9 532 -3" stroke-width="0.54"/><path d="M519 14Q510 6 508 -7" stroke-width="0.54"/><path d="M510 45Q493 30 487 21" stroke-width="0.75"/><path d="M487 21Q481 16 478 -4" stroke-width="0.54"/><path d="M487 21Q478 25 465 12" stroke-width="0.54"/><path d="M130 580Q162 528 220 500" stroke-width="2.30"/><path d="M220 500Q256 499 303 486" stroke-width="1.66"/><path d="M303 486Q329 489 358 488" stroke-width="1.19"/><path d="M358 488Q378 498 396 490" stroke-width="0.86"/><path d="M396 490Q415 487 421 500" stroke-width="0.62"/><path d="M421 500Q431 507 436 509" stroke-width="0.45"/><path d="M421 500Q430 496 440 504" stroke-width="0.45"/><path d="M396 490Q405 476 423 476" stroke-width="0.62"/><path d="M423 476Q434 474 444 480" stroke-width="0.45"/><path d="M220 500Q248 468 261 425" stroke-width="1.66"/><path d="M261 425Q277 412 297 382" stroke-width="1.19"/><path d="M297 382Q319 369 337 360" stroke-width="0.86"/><path d="M337 360Q359 349 372 360" stroke-width="0.62"/><path d="M372 360Q382 373 392 372" stroke-width="0.45"/><path d="M372 360Q377 353 393 350" stroke-width="0.45"/><path d="M337 360Q351 347 358 338" stroke-width="0.62"/><path d="M358 338Q375 337 377 326" stroke-width="0.45"/><path d="M358 338Q369 332 356 315" stroke-width="0.45"/><path d="M297 382Q305 360 305 345" stroke-width="0.86"/><path d="M305 345Q316 339 329 333" stroke-width="0.62"/><path d="M329 333Q331 338 346 332" stroke-width="0.45"/><path d="M329 333Q330 326 339 319" stroke-width="0.45"/><path d="M305 345Q297 329 293 318" stroke-width="0.62"/><path d="M293 318Q297 309 300 296" stroke-width="0.45"/><path d="M293 318Q290 315 279 302" stroke-width="0.45"/><path d="M261 425Q267 402 251 364" stroke-width="1.19"/><path d="M251 364Q268 344 261 316" stroke-width="0.86"/><path d="M261 316Q271 299 277 289" stroke-width="0.62"/><path d="M277 289Q294 276 292 271" stroke-width="0.45"/><path d="M261 316Q264 306 260 284" stroke-width="0.62"/><path d="M260 284Q270 267 264 258" stroke-width="0.45"/><path d="M260 284Q264 276 261 262" stroke-width="0.45"/><path d="M251 364Q237 345 219 343" stroke-width="0.86"/><path d="M219 343Q209 333 208 320" stroke-width="0.62"/><path d="M208 320Q203 320 211 305" stroke-width="0.45"/><path d="M208 320Q207 321 191 311" stroke-width="0.45"/><path d="M219 343Q204 340 188 340" stroke-width="0.62"/><path d="M188 340Q186 339 173 328" stroke-width="0.45"/><path d="M770 580Q739 528 685 495" stroke-width="2.30"/><path d="M685 495Q659 452 642 415" stroke-width="1.66"/><path d="M642 415Q645 389 650 358" stroke-width="1.19"/><path d="M650 358Q667 340 668 316" stroke-width="0.86"/><path d="M668 316Q679 310 682 284" stroke-width="0.62"/><path d="M682 284Q684 282 697 266" stroke-width="0.45"/><path d="M682 284Q688 270 673 264" stroke-width="0.45"/><path d="M642 415Q609 397 600 355" stroke-width="1.19"/><path d="M600 355Q605 326 607 307" stroke-width="0.86"/><path d="M607 307Q609 294 612 269" stroke-width="0.62"/><path d="M612 269Q617 262 637 252" stroke-width="0.45"/><path d="M612 269Q605 251 611 243" stroke-width="0.45"/><path d="M607 307Q595 299 584 280" stroke-width="0.62"/><path d="M584 280Q587 267 568 259" stroke-width="0.45"/><path d="M584 280Q568 278 557 274" stroke-width="0.45"/><path d="M600 355Q582 346 556 343" stroke-width="0.86"/><path d="M556 343Q547 331 534 322" stroke-width="0.62"/><path d="M534 322Q537 315 530 301" stroke-width="0.45"/><path d="M534 322Q529 325 514 318" stroke-width="0.45"/><path d="M685 495Q653 485 615 467" stroke-width="1.66"/><path d="M615 467Q596 451 569 450" stroke-width="1.19"/><path d="M569 450Q562 438 535 433" stroke-width="0.86"/><path d="M535 433Q526 415 517 415" stroke-width="0.62"/><path d="M517 415Q516 400 510 398" stroke-width="0.45"/><path d="M517 415Q513 404 503 403" stroke-width="0.45"/><path d="M535 433Q515 433 507 425" stroke-width="0.62"/><path d="M507 425Q493 417 494 410" stroke-width="0.45"/><path d="M507 425Q492 428 487 435" stroke-width="0.45"/><path d="M569 450Q551 458 540 472" stroke-width="0.86"/><path d="M540 472Q528 481 513 471" stroke-width="0.62"/><path d="M513 471Q508 462 493 463" stroke-width="0.45"/><path d="M513 471Q503 482 495 480" stroke-width="0.45"/><path d="M540 472Q528 478 535 496" stroke-width="0.62"/><path d="M535 496Q525 502 521 510" stroke-width="0.45"/><path d="M535 496Q537 497 544 509" stroke-width="0.45"/><path d="M450 670Q443 631 451 595" stroke-width="1.60"/><path d="M451 595Q450 569 468 549" stroke-width="1.15"/><path d="M468 549Q476 542 494 532" stroke-width="0.83"/><path d="M494 532Q507 528 513 523" stroke-width="0.60"/><path d="M513 523Q511 511 521 511" stroke-width="0.43"/><path d="M494 532Q502 523 500 507" stroke-width="0.60"/><path d="M500 507Q500 501 514 498" stroke-width="0.43"/><path d="M468 549Q467 528 465 518" stroke-width="0.83"/><path d="M465 518Q466 502 468 497" stroke-width="0.60"/><path d="M468 497Q465 490 479 488" stroke-width="0.43"/><path d="M468 497Q461 483 461 485" stroke-width="0.43"/><path d="M465 518Q467 505 457 496" stroke-width="0.60"/><path d="M457 496Q462 486 464 480" stroke-width="0.43"/><path d="M457 496Q451 489 443 492" stroke-width="0.43"/><path d="M451 595Q439 572 412 564" stroke-width="1.15"/><path d="M412 564Q406 547 398 529" stroke-width="0.83"/><path d="M398 529Q408 514 403 504" stroke-width="0.60"/><path d="M403 504Q415 491 420 494" stroke-width="0.43"/><path d="M420 494Q424 498 434 493" stroke-width="0.31"/><path d="M403 504Q405 489 397 488" stroke-width="0.43"/><path d="M412 564Q396 568 381 568" stroke-width="0.83"/><path d="M381 568Q368 561 363 556" stroke-width="0.60"/><path d="M363 556Q359 552 358 540" stroke-width="0.43"/><path d="M363 556Q348 557 349 559" stroke-width="0.43"/><path d="M381 568Q371 582 363 580" stroke-width="0.60"/><path d="M363 580Q347 580 349 590" stroke-width="0.43"/></g>
+        </g>
+        <circle class="orb2" cx="450" cy="340" r="290"/>
+        <circle class="orb" cx="450" cy="340" r="215"/>
+        <g class="ctr" aria-hidden="true">
+          <text class="cs" x="450" y="302" text-anchor="middle">Что такое</text>
+          <text class="cw" x="450" y="352" text-anchor="middle">InnoMed?</text>
+          <text class="cs" x="450" y="390" text-anchor="middle">12 направлений · 5 аппаратов</text>
+        </g>
+        <g class="lbls"><a href="#focus" class="rl" style="--i:0"><rect x="384.4" y="63.0" width="131.2" height="44" rx="8"/><circle cx="450.0" cy="125.0" r="5.5"/><text text-anchor="middle"><tspan x="450.0" y="91.0">SMAS-лифтинг</tspan></text></a><a href="#focus" class="rl" style="--i:1"><rect x="561.5" y="103.1" width="112.0" height="44" rx="8"/><circle cx="557.5" cy="153.8" r="5.5"/><text text-anchor="start"><tspan x="569.5" y="131.1">RF-лифтинг</tspan></text></a><a href="#leonardo" class="rl" style="--i:2"><rect x="649.0" y="193.5" width="188.8" height="44" rx="8"/><circle cx="636.2" cy="232.5" r="5.5"/><text text-anchor="start"><tspan x="657.0" y="221.5">Лечение акне (IPL)</tspan></text></a><a href="#focus" class="rl" style="--i:3"><rect x="681.0" y="317.0" width="217.6" height="44" rx="8"/><circle cx="665.0" cy="340.0" r="5.5"/><text text-anchor="start"><tspan x="689.0" y="345.0">Лечение постакне (RF)</tspan></text></a><a href="#focus" class="rl" style="--i:4"><rect x="649.0" y="440.5" width="140.8" height="44" rx="8"/><circle cx="636.2" cy="447.5" r="5.5"/><text text-anchor="start"><tspan x="657.0" y="468.5">Подтяжка лица</tspan></text></a><a href="#agnes" class="rl" style="--i:5"><rect x="561.5" y="521.4" width="179.2" height="63" rx="8"/><circle cx="557.5" cy="526.2" r="5.5"/><text text-anchor="start"><tspan x="569.5" y="549.4">Коррекция жировых</tspan><tspan x="569.5" y="568.4">грыж век</tspan></text></a><a href="#deka" class="rl" style="--i:6"><rect x="384.4" y="573.0" width="131.2" height="44" rx="8"/><circle cx="450.0" cy="555.0" r="5.5"/><text text-anchor="middle"><tspan x="450.0" y="601.0">CO₂-шлифовка</tspan></text></a><a href="#deka" class="rl" style="--i:7"><rect x="178.5" y="530.9" width="160.0" height="44" rx="8"/><circle cx="342.5" cy="526.2" r="5.5"/><text text-anchor="end"><tspan x="330.5" y="558.9">Омоложение тела</tspan></text></a><a href="#leonardo" class="rl" style="--i:8"><rect x="81.4" y="440.5" width="169.6" height="44" rx="8"/><circle cx="263.8" cy="447.5" r="5.5"/><text text-anchor="end"><tspan x="243.0" y="468.5">Удаление сосудов</tspan></text></a><a href="#leonardo" class="rl" style="--i:9"><rect x="59.0" y="317.0" width="160.0" height="44" rx="8"/><circle cx="235.0" cy="340.0" r="5.5"/><text text-anchor="end"><tspan x="211.0" y="345.0">Лечение розацеа</tspan></text></a><a href="#leonardo" class="rl" style="--i:10"><rect x="129.4" y="184.0" width="121.6" height="63" rx="8"/><circle cx="263.8" cy="232.5" r="5.5"/><text text-anchor="end"><tspan x="243.0" y="212.0">Коррекция</tspan><tspan x="243.0" y="231.0">пигментации</tspan></text></a><a href="#leonardo" class="rl" style="--i:11"><rect x="188.1" y="103.1" width="150.4" height="44" rx="8"/><circle cx="342.5" cy="153.8" r="5.5"/><text text-anchor="end"><tspan x="330.5" y="131.1">Фотоомоложение</tspan></text></a></g>
+      </svg>
+    </div>
   </div>
-  <div class="pic" aria-hidden="true"><svg id="roller"></svg></div>
-  <div class="facts">
-   <div><b>100% Made in Italy</b><span class="ru">технология Fenix Group</span><span class="en">Fenix Group technology</span></div>
-   <div><b><span class="ru">Лицо и тело</span><span class="en">Face and body</span></b><span class="ru">две насадки, разные частоты</span><span class="en">two handpieces, two frequency ranges</span></div>
-   <div><b><span class="ru">Без инъекций</span><span class="en">Non-invasive</span></b><span class="ru">механический массаж</span><span class="en">mechanical massage</span></div>
-  </div>
- </div>
 </section>
 
-<section class="band tech" id="tech">
- <div class="wrap">
-  <div class="intro">
-   <h2><span class="ru">Компрессионная микровибрация</span><span class="en">Compressive Microvibration</span></h2>
-   <p><span class="ru">Валик из гелевых или силиконовых сфер вращается с заданной частотой и одновременно давит на ткани. Возникает пульсирующее ритмичное воздействие: оно активирует венозный и лимфатический отток, расслабляет ткани и поддерживает естественную выработку коллагена.</span><span class="en">A roller of gel or silicone spheres rotates at a set frequency while pressing on the tissue. The result is a pulsed, rhythmic action that activates venous and lymphatic flow, relaxes the tissue and supports natural collagen production.</span></p>
-   <p><span class="ru">Датчик в насадке показывает фактическое давление рядом с рекомендованным, а процедура идёт по протоколу научного комитета производителя. Каждый сеанс выполняется одинаково точно.</span><span class="en">A sensor in the handpiece shows actual pressure next to the recommended value, and every session follows the manufacturer's scientific protocol, so treatments stay consistent.</span></p>
+<section class="sec" id="devices" aria-labelledby="h-dev">
+  <div class="wrap">
+    <div class="sh">
+      <p class="eye">01 / Аппаратные технологии</p>
+      <h2 id="h-dev">Наши аппараты</h2>
+      <p class="lead">Пять аппаратов — пять разных принципов воздействия. Какой из них подходит именно вам, определяет специалист на консультации.</p>
+    </div>
+    <div class="lineup">
+      <a class="dc" href="#deka"><span class="ph"><img src="assets/devices/deka-tetra-pro.webp" width="444" height="850" alt="Аппарат DEKA Tetra PRO"></span><span class="tx"><span class="o">CO₂ · CoolPeel</span><b>DEKA Tetra PRO</b><span class="t">Фракционный CO₂-лазер</span><span class="go">Подробнее</span></span></a>
+      <a class="dc" href="#agnes"><span class="ph"><img src="assets/devices/agnes-rf.webp" width="343" height="764" alt="Аппарат AGNES RF"></span><span class="tx"><span class="o">Южная Корея</span><b>AGNES RF</b><span class="t">Селективный микроигольчатый RF</span><span class="go">Подробнее</span></span></a>
+      <a class="dc" href="#leonardo"><span class="ph"><img src="assets/devices/leonardo-ipl.webp" width="453" height="850" alt="Аппарат Leonardo IPL"></span><span class="tx"><span class="o">Фототерапия</span><b>Leonardo IPL</b><span class="t">Интенсивный импульсный свет</span><span class="go">Подробнее</span></span></a>
+      <a class="dc" href="#focus"><span class="ph"><img src="assets/devices/focus-dual.webp" width="385" height="850" alt="Аппарат Focus Dual"></span><span class="tx"><span class="o">Eunsung Global · Lynton</span><b>Focus Dual</b><span class="t">SMAS Lifting и Microneedling RF</span><span class="go">Подробнее</span></span></a>
+      <a class="dc" href="#endospheres"><span class="ph"><img src="assets/devices/endospheres-evolution.webp" width="320" height="850" alt="Аппарат Endospheres Evolution"></span><span class="tx"><span class="o">Италия · Fenix Group</span><b>Endospheres Evolution</b><span class="t">Компрессионная микровибрация</span><span class="go">Подробнее</span></span></a>
+    </div>
   </div>
-  <div class="hp">
-   <div class="hpc">
-    <svg viewBox="0 0 96 96"><rect x="8" y="22" width="80" height="52" rx="14" fill="#3a1324"/><g fill="#e9a7a9"><circle cx="22" cy="36" r="6"/><circle cx="36" cy="36" r="6"/><circle cx="50" cy="36" r="6"/><circle cx="64" cy="36" r="6"/><circle cx="78" cy="36" r="5"/><circle cx="22" cy="50" r="6"/><circle cx="36" cy="50" r="6"/><circle cx="50" cy="50" r="6"/><circle cx="64" cy="50" r="6"/><circle cx="78" cy="50" r="5"/><circle cx="22" cy="63" r="5"/><circle cx="36" cy="63" r="5"/><circle cx="50" cy="63" r="5"/><circle cx="64" cy="63" r="5"/></g></svg>
-    <div><h3><span class="ru">Насадка для тела</span><span class="en">Body handpiece</span></h3>
-    <p><span class="ru">Низкие частоты, большие зоны: ноги, ягодицы, живот, спина, руки.</span><span class="en">Low frequency for large areas: legs, buttocks, abdomen, back, arms.</span></p>
-    <div class="spec"><span><span class="ru">50 сфер</span><span class="en">50 spheres</span></span><span>95 × 90 mm</span><span><span class="ru">гель 15 Shore</span><span class="en">gel 15 Shore</span></span><span><span class="ru">силикон 35 Shore</span><span class="en">silicone 35 Shore</span></span></div></div>
-   </div>
-   <div class="hpc">
-    <svg viewBox="0 0 96 96"><rect x="26" y="14" width="44" height="68" rx="16" fill="#3a1324"/><g fill="#e3c39a"><circle cx="38" cy="28" r="4"/><circle cx="48" cy="28" r="4"/><circle cx="58" cy="28" r="4"/><circle cx="38" cy="38" r="4"/><circle cx="48" cy="38" r="4"/><circle cx="58" cy="38" r="4"/><circle cx="38" cy="48" r="4"/><circle cx="48" cy="48" r="4"/><circle cx="58" cy="48" r="4"/><circle cx="38" cy="58" r="4"/><circle cx="48" cy="58" r="4"/><circle cx="58" cy="58" r="4"/><circle cx="38" cy="68" r="4"/><circle cx="48" cy="68" r="4"/><circle cx="58" cy="68" r="4"/></g></svg>
-    <div><h3><span class="ru">Насадка для лица</span><span class="en">Face handpiece</span></h3>
-    <p><span class="ru">Высокие частоты для деликатных зон: лицо, шея, декольте.</span><span class="en">High frequency for delicate areas: face, neck, décolleté.</span></p>
-    <div class="spec"><span><span class="ru">60 гелевых сфер</span><span class="en">60 gel spheres</span></span><span>38 × 58 mm</span></div></div>
-   </div>
-  </div>
-  <div class="phases">
-   <div class="ph"><b><span class="ru">Гель · мягкая фаза</span><span class="en">Gel · gentle phase</span></b><p><span class="ru">Начало курса. Снимает напряжение и чувствительность тканей.</span><span class="en">Start of the course. Eases tension and tissue sensitivity.</span></p></div>
-   <div class="ph"><b><span class="ru">Силикон · рабочая фаза</span><span class="en">Silicone · functional phase</span></b><p><span class="ru">Основная часть курса: дренаж, тонус, текстура кожи.</span><span class="en">Core of the course: drainage, tone, skin texture.</span></p></div>
-   <div class="ph"><b><span class="ru">VD-Tech · локальная фаза</span><span class="en">VD-Tech · local phase</span></b><p><span class="ru">Валик с жёсткими сферами разной плотности для проблемных зон.</span><span class="en">Roller with variable-density spheres for targeted areas.</span></p></div>
-  </div>
- </div>
 </section>
 
-<section class="band treat" id="treat">
- <div class="wrap">
-  <h2><span class="ru">Процедуры</span><span class="en">Treatments</span></h2>
-  <p class="sub"><span class="ru">Курс подбирается после консультации: программа учитывает анкету, индекс массы тела и цель. Стоимость курса называем на консультации.</span><span class="en">Your course is set after a consultation, based on your questionnaire, body mass index and goal. Course pricing is given at the consultation.</span></p>
-  <div class="tg">
-   <article class="tc">
-    <svg viewBox="0 0 56 56"><path d="M20 6c-2 14 2 22 2 30s-2 12-2 14M36 6c2 14-2 22-2 30s2 12 2 14" fill="none" stroke="#3a1324" stroke-width="3" stroke-linecap="round"/><path d="M12 30h6M38 30h6M12 22h6M38 22h6" stroke="#e9a7a9" stroke-width="3" stroke-linecap="round"/></svg>
-    <h3><span class="ru">Тело: дренаж и лёгкость</span><span class="en">Body: drainage and lightness</span></h3>
-    <p><span class="ru">Ритмичная микровибрация уменьшает локальные отёки и задержку жидкости. Ощущение лёгкости в ногах появляется уже после процедуры.</span><span class="en">Rhythmic microvibration reduces local swelling and water retention. Legs feel lighter straight after the session.</span></p>
-    <p class="for"><span class="ru">Ноги, живот, ягодицы</span><span class="en">Legs, abdomen, buttocks</span></p>
-   </article>
-   <article class="tc">
-    <svg viewBox="0 0 56 56"><path d="M6 36c8-10 14-10 22 0s14 10 22 0" fill="none" stroke="#3a1324" stroke-width="3" stroke-linecap="round"/><path d="M6 24c8-6 14-6 22 0s14 6 22 0" fill="none" stroke="#e9a7a9" stroke-width="3" stroke-linecap="round"/></svg>
-    <h3><span class="ru">Текстура кожи и тонус</span><span class="en">Skin texture and tone</span></h3>
-    <p><span class="ru">Дополняет программы по качеству кожи: поддерживает естественный коллаген и эластичность, кожа становится ровнее и плотнее на ощупь.</span><span class="en">Complements skin-quality programmes: supports natural collagen and elasticity, leaving skin smoother and firmer to the touch.</span></p>
-    <p class="for"><span class="ru">Всё тело, по зонам</span><span class="en">Whole body, by zone</span></p>
-   </article>
-   <article class="tc">
-    <svg viewBox="0 0 56 56"><rect x="8" y="18" width="40" height="20" rx="8" fill="none" stroke="#3a1324" stroke-width="3"/><path d="M20 28h4l2-5 3 10 2-5h5" fill="none" stroke="#e9a7a9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    <h3><span class="ru">AFT: живот</span><span class="en">AFT: abdomen</span></h3>
-    <p><span class="ru">Пояс на живот, электроактивация мышц и валик VD-Tech. Мышца даёт активное сопротивление, это усиливает работу с локальными жировыми отложениями.</span><span class="en">Abdominal band, muscle electro-activation and the VD-Tech roller. The muscle provides active resistance, focusing the work on local fat deposits.</span></p>
-    <p class="for"><span class="ru">Живот, талия</span><span class="en">Abdomen, waist</span></p>
-   </article>
-   <article class="tc">
-    <svg viewBox="0 0 56 56"><ellipse cx="28" cy="27" rx="15" ry="19" fill="none" stroke="#3a1324" stroke-width="3"/><path d="M21 34c4 3 10 3 14 0" fill="none" stroke="#e9a7a9" stroke-width="3" stroke-linecap="round"/></svg>
-    <h3><span class="ru">Лицо</span><span class="en">Face</span></h3>
-    <p><span class="ru">Высокочастотная насадка мягко работает с овалом, шеей и декольте: меньше отёчности, свежий вид, тонус тканей.</span><span class="en">The high-frequency handpiece works gently on the facial contour, neck and décolleté: less puffiness, a fresher look, better tone.</span></p>
-    <p class="for"><span class="ru">Лицо, шея, декольте</span><span class="en">Face, neck, décolleté</span></p>
-   </article>
-   <article class="tc">
-    <svg viewBox="0 0 56 56"><rect x="8" y="14" width="40" height="30" rx="6" fill="none" stroke="#3a1324" stroke-width="3"/><circle cx="28" cy="29" r="8" fill="#e9a7a9"/><circle cx="28" cy="29" r="3" fill="#3a1324"/></svg>
-    <h3><span class="ru">Диагностика и контроль</span><span class="en">Analysis and tracking</span></h3>
-    <p><span class="ru">Термокамера и фотостанция фиксируют исходное состояние. Повторные снимки показывают, как меняются зоны по ходу курса.</span><span class="en">A thermal camera and photo station record your starting point. Follow-up images show how each area changes during the course.</span></p>
-    <p class="for"><span class="ru">На первом и контрольных визитах</span><span class="en">First and check-up visits</span></p>
-   </article>
+<section class="sec alt" id="approach" aria-labelledby="h-app">
+  <div class="wrap">
+    <div class="sh">
+      <p class="eye">02 / Наш подход</p>
+      <h2 id="h-app">Качество начинается с технологии</h2>
+    </div>
+    <ol class="appr">
+      <li><span class="n">01</span><b>Оригинальные аппараты</b><p>Оборудование мировых производителей.</p></li>
+      <li><span class="n">02</span><b>Официальный импорт</b><p>Легальный ввоз и таможенное оформление.</p></li>
+      <li><span class="n">03</span><b>Сертификация</b><p>Документы на оборудование.</p></li>
+      <li><span class="n">04</span><b>Медицинский подход</b><p>Индивидуальный выбор процедуры специалистом.</p></li>
+    </ol>
   </div>
- </div>
 </section>
 
-<section class="band visit" id="visit">
- <div class="wrap">
-  <div>
-   <h2><span class="ru">Как проходит визит</span><span class="en">Your visit</span></h2>
-   <div class="note"><b><span class="ru">Перед процедурой</span><span class="en">Before the session</span></b><br><span class="ru">Последний приём пищи — не позже чем за 2 часа. Процедуры проводим с 18 лет.</span><span class="en">Last meal at least 2 hours before. Treatments are for clients aged 18 and over.</span></div>
+<!-- DEKA -->
+<section class="sec" id="deka" aria-labelledby="h-deka">
+  <div class="wrap">
+    <div class="dh">
+      <div class="shot"><img src="assets/devices/deka-tetra-pro.webp" width="444" height="850" alt="DEKA Tetra PRO — фракционный CO₂-лазер" loading="lazy"></div>
+      <div>
+        <p class="eye">Технология · CO₂ / CoolPeel</p>
+        <h2 id="h-deka">DEKA Tetra PRO</h2>
+        <p class="kind">Фракционный CO₂-лазер</p>
+        <p class="tx">На аппарате в InnoMed выполняются лазерная шлифовка лица и отдельных зон, процедуры CoolPeel, CO₂-омоложение тела, работа с рубцами и стриями, а также удаление образований — папиллом, фибром, бородавок и кератом. Показания и параметры определяет специалист на консультации.</p>
+        <ul class="tags" aria-label="Направления DEKA Tetra PRO"><li>Лазерная шлифовка</li><li>CoolPeel</li><li>CO₂ — омоложение тела</li><li>Рубцы и стрии</li><li>Удаление образований</li></ul>
+        <div class="more"><a class="btn pri" href="#prices" data-tab="deka">Посмотреть цены</a><a class="btn" href="#contacts">Записаться на консультацию</a></div>
+      </div>
+    </div>
   </div>
-  <ol class="steps">
-   <li><span class="num">1</span><div><h3><span class="ru">Консультация и анкета</span><span class="en">Consultation and questionnaire</span></h3><p><span class="ru">Обсуждаем цель, проверяем противопоказания, заполняем анамнез. Система рассчитывает индекс массы тела и рекомендуемое число сеансов.</span><span class="en">We discuss your goal, check contraindications and take your history. The system calculates BMI and the recommended number of sessions.</span></p></div></li>
-   <li><span class="num">2</span><div><h3><span class="ru">Фото и термодиагностика</span><span class="en">Photo and thermal analysis</span></h3><p><span class="ru">Снимки зон на фотостанции и термокамерой: точка отсчёта для оценки результата.</span><span class="en">Images of each area from the photo station and thermal camera set the baseline.</span></p></div></li>
-   <li><span class="num">3</span><div><h3><span class="ru">Процедура по протоколу</span><span class="en">Protocol-based session</span></h3><p><span class="ru">Подбираем валик, частоту и направление вращения под фазу курса. Давление контролирует датчик насадки.</span><span class="en">Roller, frequency and direction are set for your course phase; the handpiece sensor monitors pressure.</span></p></div></li>
-   <li><span class="num">4</span><div><h3><span class="ru">Контроль результата</span><span class="en">Progress check</span></h3><p><span class="ru">На контрольных визитах повторяем снимки и при необходимости корректируем программу.</span><span class="en">At check-up visits we repeat the images and adjust the programme if needed.</span></p></div></li>
-  </ol>
- </div>
 </section>
 
-<section class="band ci" id="ci">
- <div class="wrap">
-  <h2><span class="ru">Противопоказания</span><span class="en">Contraindications</span></h2>
-  <div><h3><span class="ru">Не проводим</span><span class="en">Not performed</span></h3><ul>
-   <li><span class="ru">Ломкость капилляров, выраженные отёки, гематомы</span><span class="en">Capillary fragility, visible oedema, haematomas</span></li>
-   <li><span class="ru">Травмы и повреждения кожи в зоне</span><span class="en">Injuries or broken skin in the area</span></li>
-   <li><span class="ru">Выступающая подкожная вена</span><span class="en">Exposed saphenous vein</span></li>
-   <li><span class="ru">Приём антикоагулянтов</span><span class="en">Anticoagulant medication</span></li></ul></div>
-  <div><h3><span class="ru">Только с разрешения врача</span><span class="en">Only with medical clearance</span></h3><ul>
-   <li><span class="ru">Онкология: не ранее 5 лет после химиотерапии</span><span class="en">Cancer: not within 5 years after chemotherapy</span></li>
-   <li><span class="ru">Беременность и грудное вскармливание: по особому протоколу, без воздействия на живот</span><span class="en">Pregnancy and breastfeeding: special protocol, no abdominal work</span></li>
-   <li><span class="ru">Любые сомнения о состоянии здоровья</span><span class="en">Any doubt about your health</span></li></ul></div>
-  <div><h3><span class="ru">Что можно почувствовать</span><span class="en">What you may feel</span></h3><ul>
-   <li><span class="ru">Повышенная чувствительность в воспалённых зонах</span><span class="en">More sensitivity in inflamed areas</span></li>
-   <li><span class="ru">Редко: болезненность или отёк через несколько часов — обычно при отступлении от протокола</span><span class="en">Rarely: soreness or swelling a few hours later, usually when the protocol is not followed</span></li></ul></div>
-  <p class="small"><span class="ru">Endospheres — неинвазивная эстетическая процедура, не медицинское лечение. При заболеваниях подписываем информированное согласие и согласовываем курс с вашим врачом.</span><span class="en">Endospheres is a non-invasive aesthetic treatment, not medical therapy. With any health condition we ask for signed informed consent and your physician's approval.</span></p>
- </div>
-</section>
+<!-- AGNES -->
+<section class="sec alt" id="agnes" aria-labelledby="h-agnes">
+  <div class="wrap">
+    <div class="dh rev">
+      <div class="shot"><img src="assets/devices/agnes-rf.webp" width="343" height="764" alt="AGNES RF — аппарат селективной микроигольчатой RF-терапии" loading="lazy"></div>
+      <div>
+        <p class="eye">InnoMed / Южная Корея · RF</p>
+        <h2 id="h-agnes">AGNES RF</h2>
+        <p class="kind">Селективная микроигольчатая радиочастотная терапия</p>
+        <p class="tx">AGNES RF — медицинский аппарат из Южной Кореи для коррекции локальных жировых отложений, моделирования контуров лица, омоложения кожи и лечения акне. Частично изолированные микроиглы позволяют точечно воздействовать на жировую ткань, сальные железы и дерму без хирургических разрезов.</p>
+        <div class="badge"><div><b>FDA 510(k) · Клинические исследования</b><span>Технология изучалась в клинических исследованиях, опубликованных в медицинских журналах. Что именно покрывают решения FDA — <a class="ext" href="#agnes-docs">в разделе «Документы»</a>.</span></div></div>
+        <div class="more"><a class="btn pri" href="#contacts">Записаться на консультацию</a><a class="btn" href="#prices" data-tab="agnes">Прайс AGNES RF</a></div>
+      </div>
+    </div>
 
-<section class="band faq" id="faq">
- <div class="wrap">
-  <h2><span class="ru">Вопросы</span><span class="en">Questions</span></h2>
-  <div>
-   <details><summary><span class="ru">Это больно?</span><span class="en">Does it hurt?</span></summary><p><span class="ru">Нет. Ощущается как плотный ритмичный массаж. Курс начинается мягким гелевым валиком, интенсивность растёт постепенно.</span><span class="en">No. It feels like a firm, rhythmic massage. The course starts with the soft gel roller and builds gradually.</span></p></details>
-   <details><summary><span class="ru">Сколько нужно сеансов?</span><span class="en">How many sessions do I need?</span></summary><p><span class="ru">Зависит от цели и зоны. Рекомендуемое количество рассчитываем на консультации по анкете и индексу массы тела.</span><span class="en">It depends on your goal and the area. We calculate the recommended number at the consultation from your questionnaire and BMI.</span></p></details>
-   <details><summary><span class="ru">Как подготовиться?</span><span class="en">How should I prepare?</span></summary><p><span class="ru">Поешьте не позже чем за 2 часа до процедуры. Сообщите о лекарствах, которые принимаете, особенно о препаратах, разжижающих кровь.</span><span class="en">Eat no later than 2 hours before. Tell us about any medication, especially blood thinners.</span></p></details>
-   <details><summary><span class="ru">Можно ли во время беременности?</span><span class="en">Is it possible during pregnancy?</span></summary><p><span class="ru">При физиологической беременности — только по особому протоколу, без воздействия на живот и с согласия вашего гинеколога. При осложнённой беременности процедуру не проводим.</span><span class="en">With an uncomplicated pregnancy, only under a special protocol, without abdominal work and with your gynaecologist's consent. Not performed in a complicated pregnancy.</span></p></details>
-   <details><summary><span class="ru">Чем отличается от обычного массажа?</span><span class="en">How is it different from massage?</span></summary><p><span class="ru">Частота, давление и направление вращения задаются аппаратом и контролируются датчиком. Каждый сеанс воспроизводим и идёт по единому протоколу.</span><span class="en">Frequency, pressure and direction are set by the device and monitored by a sensor, so every session is repeatable and follows one protocol.</span></p></details>
+    <div class="sub"><p class="eye">Процедуры</p><h3>Какие процедуры выполняет AGNES?</h3><p>Выберите направление: описание процедуры, восстановление, стоимость и клинические примеры до и после.</p></div>
+    <div class="acc"><div class="ai"><h4><button type="button" aria-expanded="false" aria-controls="ap1" id="ab1"><span class="no">01</span><span class="tt">Моделирование нижней трети лица<small>Коррекция локальных жировых отложений и контура подбородка.</small></span><span class="pm" aria-hidden="true"></span></button></h4>
+<div class="ap" id="ap1" role="region" aria-labelledby="ab1" hidden><p>Радиочастотная энергия воздействует на выбранные участки жировой ткани. Цель — уменьшение локального объёма и улучшение контура нижней трети лица.</p><p><b>Восстановление:</b> Возможны отёк, чувствительность и синяки; выраженность и длительность зависят от объёма обработки.</p><p class="price">Нижняя треть лица — 1400–1600 GEL; подбородок отдельно — 900 GEL</p><p><a class="tl" href="#cases-lower-face">Клинические примеры из каталога AGNES →</a></p></div></div><div class="ai"><h4><button type="button" aria-expanded="false" aria-controls="ap2" id="ab2"><span class="no">02</span><span class="tt">Безоперационная коррекция жировых грыж нижних век<small>Уменьшение жировых выпячиваний в области нижних век.</small></span><span class="pm" aria-hidden="true"></span></button></h4>
+<div class="ap" id="ap2" role="region" aria-labelledby="ab2" hidden><p>Врач точечно воздействует на жировую ткань. Метод подходит не всем: избыток кожи и другие причины мешков под глазами требуют отдельной оценки.</p><p><b>Восстановление:</b> Возможны заметный отёк век и синяки. Срок восстановления индивидуален.</p><p class="price">1 процедура — 850 GEL (по соответствующей зоне прайса)</p><p><a class="tl" href="#cases-eyelid-fat">Клинические примеры из каталога AGNES →</a></p></div></div><div class="ai"><h4><button type="button" aria-expanded="false" aria-controls="ap3" id="ab3"><span class="no">03</span><span class="tt">Периорбитальное омоложение<small>Коррекция мелких морщин и улучшение плотности кожи вокруг глаз.</small></span><span class="pm" aria-hidden="true"></span></button></h4>
+<div class="ap" id="ap3" role="region" aria-labelledby="ab3" hidden><p>Контролируемое тепловое воздействие стимулирует ремоделирование дермы. Изменения развиваются постепенно.</p><p><b>Восстановление:</b> Возможны покраснение, отёк и небольшие следы проколов.</p><p class="price">1 процедура — 700 GEL (по соответствующей зоне прайса)</p><p><a class="tl" href="#cases-periorbital">Клинические примеры из каталога AGNES →</a></p></div></div><div class="ai"><h4><button type="button" aria-expanded="false" aria-controls="ap4" id="ab4"><span class="no">04</span><span class="tt">Лечение акне<small>Селективное воздействие на сальные железы.</small></span><span class="pm" aria-hidden="true"></span></button></h4>
+<div class="ap" id="ap4" role="region" aria-labelledby="ab4" hidden><p>Врач обрабатывает выбранные сальные железы для уменьшения воспалительных элементов. План лечения зависит от формы акне.</p><p><b>Восстановление:</b> Возможны локальное покраснение, отёк и корочки.</p><p class="price">Стоимость уточняется на консультации</p><p><a class="tl" href="#cases-acne">Клинические примеры из каталога AGNES →</a></p></div></div><div class="ai"><h4><button type="button" aria-expanded="false" aria-controls="ap5" id="ab5"><span class="no">05</span><span class="tt">Удаление сирингом<small>Точечная коррекция доброкачественных образований.</small></span><span class="pm" aria-hidden="true"></span></button></h4>
+<div class="ap" id="ap5" role="region" aria-labelledby="ab5" hidden><p>После подтверждения диагноза врач воздействует на отдельные образования микроигольчатым электродом.</p><p><b>Восстановление:</b> Возможны небольшие корочки и временное изменение цвета кожи.</p><p class="price">Стоимость уточняется на консультации</p><p><a class="tl" href="#cases-syringoma">Клинические примеры из каталога AGNES →</a></p></div></div><div class="ai"><h4><button type="button" aria-expanded="false" aria-controls="ap6" id="ab6"><span class="no">06</span><span class="tt">Коррекция комедонов<small>Локальная работа с комедонами.</small></span><span class="pm" aria-hidden="true"></span></button></h4>
+<div class="ap" id="ap6" role="region" aria-labelledby="ab6" hidden><p>Селективное воздействие на целевые сальные железы по показаниям врача.</p><p><b>Восстановление:</b> Возможны покраснение и небольшие корочки.</p><p class="price">Стоимость уточняется на консультации</p><p><a class="tl" href="#cases-comedones">Клинические примеры из каталога AGNES →</a></p></div></div></div>
+
+    <div class="sub"><p class="eye">Технология</p><h3>Как работает AGNES RF?</h3><p>Точечное воздействие на нужную глубину — вместо равномерного прогрева всей зоны.</p></div>
+    <div class="how">
+      <div class="txt">
+        <h4 style="font-size:20px;margin-bottom:16px">От микроиглы до результата</h4>
+        <p>Врач вводит частично изолированный электрод в выбранный слой тканей. Радиочастотная энергия выделяется преимущественно в неизолированной части иглы, создавая локальную зону нагрева.</p>
+        <p>В зависимости от цели процедуры нагрев вызывает коагуляцию выбранных участков жировой ткани или сальных желез либо запускает ремоделирование коллагена в дерме.</p>
+        <p class="em">Изоляция помогает ограничить нагрев окружающих тканей, но не исключает риск повреждения.</p>
+        <figure class="fig" style="margin-top:28px"><img src="assets/devices/agnes-rf-photo.jpg" width="1008" height="754" alt="Консоль AGNES RF с экраном и двумя манипулами" loading="lazy"><figcaption>AGNES RF · фото производителя</figcaption></figure>
+      </div>
+      <div class="figs">
+        <figure class="fig"><img src="assets/diagrams/agnes-rf-tissue.jpg" width="919" height="770" alt="Схема производителя: воздействие микроигольчатого электрода AGNES на жировую ткань и сальные железы" loading="lazy"><figcaption>Схема производителя · воздействие на жировую ткань и сальные железы. Подписи на украинском.</figcaption></figure>
+        <figure class="fig"><img src="assets/diagrams/agnes-electrodes.jpg" width="919" height="871" alt="Иллюстрация производителя: типы микроигольчатых электродов AGNES" loading="lazy"><figcaption>Оригинальная иллюстрация производителя · типы электродов. Подписи на украинском.</figcaption></figure>
+      </div>
+    </div>
+    <div class="facts">
+      <div class="fact"><p class="v">9 <small>типов</small></p><b>Микроигольчатые электроды</b><p>Различные длины, конфигурации и участки изоляции позволяют врачу выбирать глубину воздействия для конкретной зоны: нижней трети лица, век или сальных желез. Используются стерильные одноразовые электроды.</p></div>
+      <div class="fact"><p class="v">1 <small>МГц</small></p><b>Контролируемая энергия</b><p>Радиочастота 1 МГц; заявленный диапазон выходной мощности 2–46 Вт, длительность импульса 50–2000 мс. Это диапазоны аппарата, а не рекомендации для лечения.</p></div>
+      <div class="fact"><p class="v">2–46 <small>Вт</small></p><b>Не единая «рабочая» температура</b><p>Температура в ткани зависит от электрода, мощности, длительности импульса и свойств ткани. Единой подтверждённой рабочей температуры и универсальной глубины для всех процедур нет.</p></div>
+    </div>
+
+    <div class="sub"><p class="eye">Восстановление</p><h3>Что ожидать после процедуры?</h3><p>Сроки зависят от зоны, глубины воздействия и индивидуальной реакции кожи.</p></div>
+    <ol class="tlne">
+      <li><b>1–3 дня</b><p>Покраснение, отёк, чувствительность, иногда точечные следы проколов.</p></li>
+      <li><b>До 7 дней</b><p>Синяки и отёк могут сохраняться, особенно при коррекции жировой ткани и области век. Иногда восстановление занимает дольше.</p></li>
+      <li><b>4–8 недель</b><p>Результат формируется постепенно по мере восстановления тканей. Срок зависит от процедуры.</p></li>
+    </ol>
+
+    <div class="cards" style="margin-top:56px">
+      <div class="card"><h4>Уход после процедуры</h4><p>Не тереть кожу и не снимать корочки. Использовать мягкий уход по назначению врача, защищаться от солнца. До заживления исключить сауну, бассейн, скрабы, кислоты и ретиноиды; макияж — после разрешения врача.</p></div>
+      <div class="card"><h4>С какими процедурами нельзя сочетать?</h4><p>Не совмещать самостоятельно в одной зоне с CO₂-лазером, другими RF-процедурами, SMAS Lifting, срединными и глубокими пилингами, инъекциями. Интервал определяет врач после оценки заживления.</p><p>Производитель рекомендует проводить AGNES до ботулинотерапии и выдерживать минимум неделю после филлеров; индивидуально может требоваться больший интервал.</p></div>
+      <div class="card warn"><h4>Противопоказания и возможные осложнения</h4>
+        <p>Беременность, активная инфекция в зоне обработки, неконтролируемый диабет, кардиостимулятор и некоторые металлические имплантаты требуют исключения процедуры или медицинской оценки. Сообщите врачу о лекарствах и предыдущих вмешательствах.</p>
+        <p>Возможны инфекция, изменение пигментации, ожоги, рубцы, нежелательная потеря жировой ткани, повреждение нервов и изменение контуров. FDA предупреждает о серьёзных осложнениях при некоторых применениях RF-микроигольчатых устройств.</p>
+        <p><b>При нарастающей боли, отёке, гное, температуре или пузырях срочно свяжитесь с врачом. При нарушении зрения после обработки век необходима неотложная медицинская помощь.</b></p>
+        <p class="src">Источники: <a class="ext" href="https://us.agnesmedical.com/patient-guide" target="_blank" rel="noopener">памятка производителя</a> · <a class="ext" href="https://lat.agnesmedical.com/faq/" target="_blank" rel="noopener">FAQ AGNES</a> · <a class="ext" href="https://www.fda.gov/medical-devices/safety-communications/potential-risks-certain-uses-radiofrequency-rf-microneedling-fda-safety-communication" target="_blank" rel="noopener">предупреждение FDA</a>. Сроки и рекомендации уточняются врачом InnoMed.</p>
+      </div>
+    </div>
+
+    <div class="sub" id="agnes-docs"><p class="eye">Документы</p><h3>Медицинская технология</h3></div>
+    <div class="docs">
+      <div><p>AGNES — медицинское изделие класса II в США. Решения FDA 510(k) относятся к электрокоагуляции и гемостазу, а не к отдельному одобрению всех эстетических процедур.</p><p class="nb">Действующий сертификат CE конкретной модели пока не подтверждён.</p></div>
+      <ul>
+        <li><a href="https://www.accessdata.fda.gov/cdrh_docs/pdf19/K192728.pdf" target="_blank" rel="noopener">FDA K192728 · 2019 — официальный PDF</a></li>
+        <li><a href="https://www.accessdata.fda.gov/cdrh_docs/pdf20/K203013.pdf" target="_blank" rel="noopener">FDA K203013 · 2022 — официальный PDF</a></li>
+        <li><a href="https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223805.pdf" target="_blank" rel="noopener">FDA K223805 · 2023 — официальный PDF</a></li>
+        <li><a href="https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K203013" target="_blank" rel="noopener">Проверить запись в реестре FDA</a></li>
+      </ul>
+    </div>
+    <div class="more"><a class="btn" href="#prices" data-tab="agnes">Посмотреть полный прайс →</a><a class="btn" href="#results" data-filter="agnes">Клинические примеры →</a></div>
   </div>
- </div>
 </section>
 
-<section class="band contact" id="contact">
- <div class="wrap">
-  <div>
-   <h2><span class="ru">Запись</span><span class="en">Booking</span></h2>
-   <p class="sub" style="margin:14px 0 0"><span class="ru">Заполните форму — она откроет WhatsApp с готовым сообщением. Ответим и подберём время.</span><span class="en">Fill in the form and it opens WhatsApp with your message ready. We will reply and find a time.</span></p>
-   <div class="cl">
-    <div><span>WhatsApp</span><a href="https://wa.me/436608173307">+43 660 8173307</a></div>
-    <div><span>E-mail</span><a href="mailto:hahutaisvilikristina@gmail.com">hahutaisvilikristina@gmail.com</a></div>
-    <div><span><span class="ru">Адрес</span><span class="en">Address</span></span><a href="https://www.google.com/maps/search/?api=1&query=Lech+and+Maria+Kaczynski+St+25,+Batumi"><span class="ru">ул. Леха и Марии Качиньских, 25, Батуми, Грузия</span><span class="en">25 Lech and Maria Kaczynski St, Batumi, Georgia</span></a></div>
-   </div>
+<!-- LEONARDO -->
+<section class="sec" id="leonardo" aria-labelledby="h-leo">
+  <div class="wrap">
+    <div class="dh">
+      <div class="shot"><img src="assets/devices/leonardo-ipl.webp" width="453" height="850" alt="Leonardo IPL — аппарат интенсивного импульсного света" loading="lazy"></div>
+      <div>
+        <p class="eye">Технология · Фототерапия</p>
+        <h2 id="h-leo">Leonardo IPL</h2>
+        <p class="kind">Интенсивный импульсный свет</p>
+        <p class="tx">Аппарат фототерапии. В InnoMed на Leonardo IPL выполняются процедуры пяти направлений: удаление сосудов, коррекция пигментации, работа с розацеа, лифтинг и акне / постакне — на лице, шее, декольте и отдельных зонах тела. Количество процедур и зоны определяет специалист на консультации.</p>
+        <ul class="tags" aria-label="Направления Leonardo IPL"><li>Удаление сосудов</li><li>Пигментация</li><li>Розацеа</li><li>Лифтинг</li><li>Акне / постакне</li></ul>
+        <div class="more"><a class="btn pri" href="#prices" data-tab="leonardo">Посмотреть цены</a><a class="btn" href="#contacts">Записаться на консультацию</a></div>
+      </div>
+    </div>
   </div>
-  <form id="f" novalidate>
-   <h3><span class="ru">Заявка</span><span class="en">Request</span></h3>
-   <label for="f-name"><span class="ru">Имя</span><span class="en">Name</span><input id="f-name" autocomplete="name"></label>
-   <label for="f-phone"><span class="ru">Телефон</span><span class="en">Phone</span><input id="f-phone" type="tel" autocomplete="tel" inputmode="tel"></label>
-   <label class="full" for="f-proc"><span class="ru">Процедура</span><span class="en">Treatment</span>
-    <select id="f-proc">
-     <option value="c">Консультация / Consultation</option>
-     <option value="b">Тело: дренаж / Body: drainage</option>
-     <option value="t">Текстура и тонус / Texture and tone</option>
-     <option value="a">AFT: живот / AFT: abdomen</option>
-     <option value="f">Лицо / Face</option>
-    </select></label>
-   <label class="full" for="f-time"><span class="ru">Удобные дни и время</span><span class="en">Preferred days and time</span><input id="f-time"></label>
-   <label class="full" for="f-note"><span class="ru">Комментарий</span><span class="en">Comment</span><textarea id="f-note"></textarea></label>
-   <div class="fb">
-    <a class="btn" id="f-wa" href="https://wa.me/436608173307"><span class="ru">Отправить в WhatsApp</span><span class="en">Send via WhatsApp</span></a>
-    <button class="btn alt" type="button" id="f-copy"><span class="ru">Скопировать текст</span><span class="en">Copy text</span></button>
-    <span class="msg" id="f-msg" aria-live="polite"></span>
-   </div>
-  </form>
- </div>
 </section>
 
-<footer class="band">
- <div class="wrap">
-  <div><span class="logo">INNOMED</span><p style="margin-top:8px"><span class="ru">Аппаратная косметология · Батуми, Грузия</span><span class="en">Aesthetic device treatments · Batumi, Georgia</span></p></div>
-  <p><span class="ru">Endospheres®, Compressive Microvibration® и Evolution — товарные знаки Fenix Group S.r.l. Неинвазивная эстетическая процедура, не является медицинским лечением.</span><span class="en">Endospheres®, Compressive Microvibration® and Evolution are trademarks of Fenix Group S.r.l. A non-invasive aesthetic treatment, not medical therapy.</span></p>
- </div>
+<!-- FOCUS -->
+<section class="sec alt" id="focus" aria-labelledby="h-focus">
+  <div class="wrap">
+    <div class="dh rev">
+      <div class="shot"><img src="assets/devices/focus-dual.webp" width="385" height="850" alt="Focus Dual — аппарат SMAS Lifting и Microneedling RF" loading="lazy"></div>
+      <div>
+        <p class="eye">InnoMed / Eunsung Global</p>
+        <h2 id="h-focus">Focus Dual</h2>
+        <p class="kind">SMAS Lifting · Microneedling RF</p>
+        <p class="tx">Две технологии для комплексного омоложения лица и тела. Сфокусированный ультразвук воздействует на глубокие опорные структуры, а микроигольчатая радиочастотная терапия помогает улучшить плотность и текстуру кожи.</p>
+        <div class="badge"><div><b>Medical CE — по данным Lynton</b><span>Поставщик Lynton заявляет Medical CE. Ссылки на подтверждение — <a class="ext" href="#focus-docs">в блоке «Сертификация и документация»</a>.</span></div></div>
+        <div class="more"><a class="btn pri" href="#contacts">Записаться на консультацию</a><a class="btn" href="#prices" data-tab="focus">Прайс Focus Dual</a></div>
+      </div>
+    </div>
+
+    <div class="sub"><p class="eye">Процедуры</p><h3>Какие процедуры выполняет Focus Dual?</h3></div>
+    <ul class="fc"><li><span class="k">SMAS Lifting</span><b>Нижняя треть лица</b><span class="d">Моделирование овала и подтяжка тканей</span><span class="p">1500 <i>GEL</i></span></li><li><span class="k">SMAS Lifting</span><b>Лицо</b><span class="d">Комплексная коррекция возрастной дряблости</span><span class="p">1750 <i>GEL</i></span></li><li><span class="k">SMAS Lifting</span><b>Шея</b><span class="d">Улучшение упругости тканей шеи</span><span class="p">1050 <i>GEL</i></span></li><li><span class="k">Microneedling RF</span><b>Лицо</b><span class="d">Улучшение плотности, пор и текстуры кожи</span><span class="p">700 <i>GEL</i></span></li><li><span class="k">Microneedling RF</span><b>Постакне</b><span class="d">Коррекция атрофических рубцов</span><span class="p">800 <i>GEL</i></span></li><li><span class="k">Microneedling RF</span><b>Шея</b><span class="d">Улучшение текстуры и упругости</span><span class="p">450 <i>GEL</i></span></li></ul>
+
+    <div class="sub"><p class="eye red">Результаты INNOMED</p><h3>Focus Dual: до и после</h3><p>Два примера из собственной практики клиники. Нажмите на фото, чтобы увеличить.</p></div>
+    <div class="proof"><figure class="case own"><button type="button" class="zoom" data-ref="z-smas-5" aria-label="Увеличить: SMAS-лифтинг, нижняя треть лица"><img src="assets/cases/smas-5.jpg" width="1206" height="1072" loading="lazy" alt="До и после, работа INNOMED. Профиль нижней трети лица: до — слева, после — справа"></button><figcaption>SMAS-лифтинг, нижняя треть лица</figcaption></figure><figure class="case own"><button type="button" class="zoom" data-ref="z-rf-4" aria-label="Увеличить: Микроигольчатый RF · постакне"><img src="assets/cases/rf-4.jpg" width="1206" height="1015" loading="lazy" alt="До и после, работа INNOMED. Щека: до — слева, после — справа"></button><figcaption>Микроигольчатый RF · постакне</figcaption></figure></div>
+    <p class="note" style="margin-top:14px">Работы INNOMED. Результаты индивидуальны и зависят от исходного состояния кожи.</p>
+    <div class="more"><a class="btn" href="#results" data-filter="smas">Все результаты SMAS-лифтинга →</a><a class="btn" href="#results" data-filter="rf">Все результаты микроигольчатого RF →</a></div>
+
+    <div class="sub"><p class="eye">Технология</p><h3>Как работает Focus Dual?</h3></div>
+    <div class="sch">
+      <article>
+        <svg viewBox="0 0 560 300" role="img" aria-label="Условная схема SMAS Lifting: ультразвук фокусируется на глубинах 1,5, 3,0 и 4,5 мм без проколов кожи">
+          <rect x="0" y="70" width="560" height="230" fill="#161617"/>
+          <rect x="0" y="70" width="560" height="44" fill="#f2d2bc" opacity=".16"/>
+          <rect x="0" y="114" width="560" height="62" fill="#f2d2bc" opacity=".09"/>
+          <rect x="0" y="176" width="560" height="70" fill="#f2d2bc" opacity=".045"/>
+          <line x1="0" y1="70" x2="560" y2="70" stroke="#f2d2bc" stroke-opacity=".7"/>
+          <text class="s" x="544" y="58" text-anchor="end">Поверхность кожи</text>
+          <g stroke="#fff" stroke-opacity=".28" stroke-dasharray="3 5"><line x1="0" y1="114" x2="560" y2="114"/><line x1="0" y1="176" x2="560" y2="176"/><line x1="0" y1="246" x2="560" y2="246"/></g>
+          <g>
+            <rect x="92" y="22" width="76" height="40" rx="8" fill="#232326" stroke="#fff" stroke-opacity=".45"/>
+            <path d="M100 62L130 114L160 62" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".5"/>
+            <circle cx="130" cy="114" r="8" fill="#e73548"/><circle cx="130" cy="114" r="17" fill="#e73548" opacity=".22"/>
+            <rect x="202" y="22" width="76" height="40" rx="8" fill="#232326" stroke="#fff" stroke-opacity=".45"/>
+            <path d="M210 62L240 176L270 62" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".5"/>
+            <circle cx="240" cy="176" r="8" fill="#e73548"/><circle cx="240" cy="176" r="17" fill="#e73548" opacity=".22"/>
+            <rect x="312" y="22" width="76" height="40" rx="8" fill="#232326" stroke="#fff" stroke-opacity=".45"/>
+            <path d="M320 62L350 246L380 62" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".5"/>
+            <circle cx="350" cy="246" r="8" fill="#e73548"/><circle cx="350" cy="246" r="17" fill="#e73548" opacity=".22"/>
+          </g>
+          <text x="156" y="119" font-weight="600">1,5 мм</text><text x="266" y="181" font-weight="600">3,0 мм</text><text x="376" y="251" font-weight="600">4,5 мм</text>
+          <circle cx="21" cy="282" r="5" fill="#e73548"/><text class="s" x="34" y="286">Зона фокуса ультразвука</text>
+        </svg>
+        <div class="b">
+          <h4>SMAS Lifting</h4>
+          <p>Ультразвук концентрирует энергию в небольших участках ткани без проколов кожи. Контролируемое тепловое воздействие запускает перестройку коллагена.</p>
+          <p>Картриджи 1,5 / 3 / 4,5 мм предназначены для разных уровней тканей. Фактическое положение SMAS индивидуально. Руководство Lynton указывает 65–80 °C в фокусе, а не на поверхности кожи. Это не гарантированная температура каждой процедуры.</p>
+          <p>Технология SAT помогает контролировать распределение ультразвуковой энергии.</p>
+        </div>
+      </article>
+      <article>
+        <svg viewBox="0 0 560 300" role="img" aria-label="Условная схема Microneedling RF: изолированные иглы нагревают ткань у открытого кончика, неизолированные — вдоль всей проводящей поверхности">
+          <rect x="0" y="92" width="560" height="208" fill="#161617"/>
+          <rect x="0" y="92" width="560" height="40" fill="#f2d2bc" opacity=".16"/>
+          <rect x="0" y="132" width="560" height="110" fill="#f2d2bc" opacity=".08"/>
+          <line x1="0" y1="92" x2="560" y2="92" stroke="#f2d2bc" stroke-opacity=".7"/>
+          <line x1="280" y1="20" x2="280" y2="280" stroke="#fff" stroke-opacity=".18" stroke-dasharray="3 5"/>
+          <text x="140" y="34" text-anchor="middle" font-weight="600">Изолированные</text>
+          <text x="420" y="34" text-anchor="middle" font-weight="600">Неизолированные</text>
+          <rect x="60" y="50" width="160" height="30" rx="7" fill="#232326" stroke="#fff" stroke-opacity=".45"/>
+          <rect x="340" y="50" width="160" height="30" rx="7" fill="#232326" stroke="#fff" stroke-opacity=".45"/>
+          <g>
+            <g fill="#e73548" opacity=".3"><ellipse cx="90" cy="200" rx="15" ry="13"/><ellipse cx="140" cy="200" rx="15" ry="13"/><ellipse cx="190" cy="200" rx="15" ry="13"/></g>
+            <g stroke="#8d8a86" stroke-width="5" stroke-linecap="butt"><line x1="90" y1="80" x2="90" y2="190"/><line x1="140" y1="80" x2="140" y2="190"/><line x1="190" y1="80" x2="190" y2="190"/></g>
+            <g stroke="#fff" stroke-width="2.4" stroke-linecap="round"><line x1="90" y1="190" x2="90" y2="208"/><line x1="140" y1="190" x2="140" y2="208"/><line x1="190" y1="190" x2="190" y2="208"/></g>
+          </g>
+          <g>
+            <g fill="#e73548" opacity=".3"><rect x="358" y="96" width="24" height="120" rx="12"/><rect x="408" y="96" width="24" height="120" rx="12"/><rect x="458" y="96" width="24" height="120" rx="12"/></g>
+            <g stroke="#fff" stroke-width="2.4" stroke-linecap="round"><line x1="370" y1="80" x2="370" y2="208"/><line x1="420" y1="80" x2="420" y2="208"/><line x1="470" y1="80" x2="470" y2="208"/></g>
+          </g>
+          <circle cx="21" cy="282" r="5" fill="#e73548"/><text class="s" x="34" y="286">Зона нагрева</text>
+          <text class="s" x="296" y="286">Глубина 0,5–3,5 мм · Ø 0,16 мм</text>
+        </svg>
+        <div class="b">
+          <h4>Microneedling RF</h4>
+          <p>Вакуум стабилизирует кожу, тонкие иглы вводятся на выбранную глубину и передают радиочастотную энергию. Это способствует обновлению коллагена.</p>
+          <p>Глубина игл 0,5–3,5 мм; диаметр 0,16 мм. Изолированные электроды концентрируют воздействие у открытой части, неизолированные — вдоль проводящей поверхности. Мощность и длительность импульса врач подбирает индивидуально.</p>
+        </div>
+      </article>
+    </div>
+    <p class="note" style="margin-top:14px">Схемы условные, не в масштабе.</p>
+
+    <div class="sub"><p class="eye">Восстановление</p><h3>Восстановление после процедуры</h3></div>
+    <div class="cards c3">
+      <div class="card"><h4>SMAS Lifting</h4><p>В первые часы и дни возможны покраснение, отёк и болезненность. Результат постепенно развивается, оценка — примерно через 12 недель.</p></div>
+      <div class="card"><h4>Microneedling RF</h4><p>Покраснение обычно проходит за несколько часов — до трёх дней. Возможны отёк и мелкие корочки в течение нескольких дней. Сроки индивидуальны.</p></div>
+      <div class="card"><h4>Домашний уход</h4><p>SPF 50, мягкий уход, не снимать корочки и не использовать отшелушивающие средства до восстановления. Руководство рекомендует неделю избегать сауны, бассейна и интенсивной нагрузки.</p></div>
+    </div>
+    <div class="cards" style="margin-top:16px">
+      <div class="card warn"><h4>Противопоказания и возможные осложнения</h4><p>Беременность, активная инфекция, кардиостимулятор, импланты в зоне обработки и нарушения заживления требуют исключения или оценки врача по инструкции. Возможны ожоги, инфекция, изменения пигментации, рубцевание, нежелательная потеря жира и повреждение нервов.</p><p><b>При пузырях, нарастающей боли или нарушении чувствительности обратитесь к врачу.</b></p></div>
+      <div class="card"><h4>Сочетание с другими процедурами</h4><p>Обе технологии могут сочетаться по специальному протоколу. Не планируйте самостоятельно лазерную шлифовку, пилинги, другие энергетические процедуры или инъекции в той же зоне. Сообщите врачу о филлерах и имплантах; интервалы определяются индивидуально.</p></div>
+      <div class="card" id="focus-docs"><h4>Сертификация и документация</h4><p>Поставщик Lynton заявляет Medical CE.</p><p><a class="ext" href="https://lynton.co.uk/reinvigorate-your-practice-with-focus-dual-in-2022/" target="_blank" rel="noopener">Подтверждение на сайте Lynton ↗</a><br><a class="ext" href="https://lynton.co.uk/wp-content/uploads/2021/06/Focusdual-Training-Manual-2022-Updated-1.pdf" target="_blank" rel="noopener">Руководство по технологии и безопасности ↗</a><br><a class="ext" href="https://lynton.co.uk/prod/focus-dual/" target="_blank" rel="noopener">Официальная страница аппарата ↗</a></p></div>
+    </div>
+    <div class="more"><a class="btn" href="#prices" data-tab="focus">Полный прайс →</a></div>
+  </div>
+</section>
+
+<!-- ENDOSPHERES -->
+<section class="sec" id="endospheres" aria-labelledby="h-endo">
+  <div class="wrap">
+    <div class="dh">
+      <div class="shot"><img src="assets/devices/endospheres-evolution.webp" width="320" height="850" alt="Endospheres Evolution — аппарат компрессионной микровибрации в графитовом корпусе" loading="lazy"></div>
+      <div>
+        <p class="eye">Италия · Fenix Group</p>
+        <h2 id="h-endo">Endospheres Evolution</h2>
+        <p class="kind">Компрессионная микровибрация</p>
+        <p class="tx">Третье поколение технологии компрессионной микровибрации. Аппарат в графитовом корпусе предназначен для процедур лица и тела.</p>
+        <div class="cards" style="margin-top:28px">
+          <div class="card"><h4>Тело</h4><p>Эстетическая коррекция контуров и внешнего вида кожи.</p></div>
+          <div class="card"><h4>Лицо</h4><p>Специальная манипула для деликатных процедур.</p></div>
+        </div>
+        <p class="note" style="margin-top:18px">Подходящий курс определяется после консультации. <a class="ext" href="https://www.endospheres.com/us/professional-aesthetic-devices/evolution/" target="_blank" rel="noopener">Фото и информация производителя ↗</a></p>
+        <div class="more"><a class="btn pri" href="#prices" data-tab="endospheres">Посмотреть цены</a><a class="btn" href="#contacts">Записаться на консультацию</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICES -->
+<section class="sec alt" id="prices" aria-labelledby="h-pr">
+  <div class="wrap">
+    <div class="sh">
+      <p class="eye">03 / Прайс</p>
+      <h2 id="h-pr">Стоимость услуг</h2>
+      <p class="lead">Все цены в грузинских лари (GEL). Выберите аппарат, чтобы посмотреть процедуры.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Прайс по аппаратам"><button role="tab" id="tab-deka" aria-controls="pp-deka" aria-selected="true" tabindex="0" data-k="deka"><b>DEKA Tetra PRO</b><span>CO₂ / CoolPeel</span></button><button role="tab" id="tab-agnes" aria-controls="pp-agnes" aria-selected="false" tabindex="-1" data-k="agnes"><b>AGNES RF</b><span>Микроигольчатый RF</span></button><button role="tab" id="tab-leonardo" aria-controls="pp-leonardo" aria-selected="false" tabindex="-1" data-k="leonardo"><b>Leonardo IPL</b><span>Фототерапия</span></button><button role="tab" id="tab-focus" aria-controls="pp-focus" aria-selected="false" tabindex="-1" data-k="focus"><b>Focus Dual</b><span>SMAS / RF</span></button><button role="tab" id="tab-endospheres" aria-controls="pp-endospheres" aria-selected="false" tabindex="-1" data-k="endospheres"><b>Endospheres Evolution</b><span>Микровибрация</span></button></div>
+    <div role="tabpanel" id="pp-deka" aria-labelledby="tab-deka" tabindex="0" class="pp "><div class="tw "><table><caption>Лазерная шлифовка</caption><thead><tr><th scope="col">Процедура</th><th scope="col" class=num>GEL</th></tr></thead><tbody><tr><th scope="row">Лицо Medium</th><td class="num">700</td></tr><tr><th scope="row">Лицо High</th><td class="num">900</td></tr><tr><th scope="row">Лоб</th><td class="num">300</td></tr><tr><th scope="row">Лицо и веки</th><td class="num">850</td></tr><tr><th scope="row">Щёки</th><td class="num">400</td></tr><tr><th scope="row">Верхняя губа</th><td class="num">350</td></tr><tr><th scope="row">Область вокруг глаз</th><td class="num">400</td></tr><tr><th scope="row">Декольте</th><td class="num">600</td></tr><tr><th scope="row">Шея</th><td class="num">450</td></tr><tr><th scope="row">Кисти рук</th><td class="num">450</td></tr><tr><th scope="row">Рубцы щёк</th><td class="num">650</td></tr><tr><th scope="row">Шрам, 1 кв. см</th><td class="num">50</td></tr><tr><th scope="row">Стрии — ягодицы</th><td class="num">от 600</td></tr><tr><th scope="row">Стрии — живот</th><td class="num">от 700</td></tr><tr><th scope="row">Стрии — руки</th><td class="num">500–600</td></tr></tbody></table></div><div class="tw "><table><caption>Удаление образований</caption><thead><tr><th scope="col">Образование</th><th scope="col" class=num>1 шт., GEL</th><th scope="col" class=num>От 5 шт., GEL</th></tr></thead><tbody><tr><th scope="row">Папиллома</th><td class="num">40</td><td class="num">30</td></tr><tr><th scope="row">Фиброма</th><td class="num">50</td><td class="num">40</td></tr><tr><th scope="row">Бородавка</th><td class="num">150</td><td class="num">120</td></tr><tr><th scope="row">Крупная кератома</th><td class="num">200</td><td class="num">—</td></tr></tbody></table></div><div class="tw "><table><caption>CoolPeel</caption><thead><tr><th scope="col">Процедура</th><th scope="col" class=num>GEL</th></tr></thead><tbody><tr><th scope="row">Лицо</th><td class="num">275</td></tr><tr><th scope="row">Шея</th><td class="num">200</td></tr><tr><th scope="row">Лицо + шея</th><td class="num">450</td></tr><tr><th scope="row">Лицо + шея + декольте</th><td class="num">650</td></tr><tr><th scope="row">Живот</th><td class="num">800</td></tr></tbody></table></div><div class="tw "><table><caption>CO₂ — омоложение тела</caption><thead><tr><th scope="col">Процедура</th><th scope="col" class=num>GEL</th></tr></thead><tbody><tr><th scope="row">Живот</th><td class="num">800</td></tr><tr><th scope="row">Ягодицы</th><td class="num">850</td></tr><tr><th scope="row">Бёдра</th><td class="num">600–800</td></tr><tr><th scope="row">Спина (верхняя часть)</th><td class="num">600–800</td></tr><tr><th scope="row">Спина (нижняя часть)</th><td class="num">600–800</td></tr><tr><th scope="row">Участки от 10 см</th><td class="num">350</td></tr></tbody></table></div></div><div role="tabpanel" id="pp-agnes" aria-labelledby="tab-agnes" tabindex="0" class="pp one" hidden><div class="tw "><table><caption>AGNES RF</caption><thead><tr><th scope="col">Зона</th><th scope="col" class=num>1 процедура</th><th scope="col" class=num>2 процедура</th><th scope="col" class=num>3 процедура</th></tr></thead><tbody><tr><th scope="row">Лицо</th><td class="num">2100</td><td class="num">1850</td><td class="num">1700</td></tr><tr><th scope="row">Щёки</th><td class="num">990</td><td class="num">900</td><td class="num">840</td></tr><tr><th scope="row">Подбородок</th><td class="num">900</td><td class="num">800</td><td class="num">740</td></tr><tr><th scope="row">Носогубные складки</th><td class="num">800</td><td class="num">750</td><td class="num">700</td></tr><tr><th scope="row">Нижняя треть лица</th><td class="num">1400–1600</td><td class="num">1300–1500</td><td class="num">1200–1400</td></tr><tr><th scope="row">Грыжи нижних век</th><td class="num">850</td><td class="num">790</td><td class="num">740</td></tr><tr><th scope="row">Омоложение области глаз</th><td class="num">700</td><td class="num">650</td><td class="num">600</td></tr><tr><th scope="row">Омоложение глаз + грыжи</th><td class="num">1150</td><td class="num">1050</td><td class="num">980</td></tr><tr><th scope="row">Щёки + носогубные складки</th><td class="num">1100</td><td class="num">1000</td><td class="num">920</td></tr><tr><th scope="row">Лоб + межбровье</th><td class="num">700</td><td class="num">650</td><td class="num">600</td></tr></tbody></table></div></div><div role="tabpanel" id="pp-leonardo" aria-labelledby="tab-leonardo" tabindex="0" class="pp " hidden><div class="tw "><table><caption>Удаление сосудов</caption><thead><tr><th scope="col">Процедура</th><th scope="col" class=num>GEL</th></tr></thead><tbody><tr><th scope="row">Лицо — 1 процедура</th><td class="num">420</td></tr><tr><th scope="row">Лицо — 2 процедура</th><td class="num">380</td></tr><tr><th scope="row">Лицо — 3 процедура</th><td class="num">350</td></tr><tr><th scope="row">Щёки</th><td class="num">370</td></tr><tr><th scope="row">Крылья носа</th><td class="num">200</td></tr><tr><th scope="row">Декольте</th><td class="num">450</td></tr><tr><th scope="row">Подбородок</th><td class="num">150</td></tr><tr><th scope="row">Другая зона</th><td class="num">от 130</td></tr></tbody></table></div><div class="tw "><table><caption>Пигментация</caption><thead><tr><th scope="col">Процедура</th><th scope="col" class=num>GEL</th></tr></thead><tbody><tr><th scope="row">Лицо — 1 процедура</th><td class="num">420</td></tr><tr><th scope="row">Лицо — 2 процедура</th><td class="num">380</td></tr><tr><th scope="row">Лицо — 3 процедура</th><td class="num">350</td></tr><tr><th scope="row">Щёки</th><td class="num">370</td></tr><tr><th scope="row">Одно пигментное пятно</th><td class="num">150</td></tr><tr><th scope="row">Декольте</th><td class="num">450</td></tr><tr><th scope="row">Лицо + шея + декольте — 1 процедура</th><td class="num">650</td></tr><tr><th scope="row">Лицо + шея + декольте — 2 процедура</th><td class="num">590</td></tr><tr><th scope="row">Лицо + шея + декольте — 3 процедура</th><td class="num">550</td></tr><tr><th scope="row">Руки</th><td class="num">300</td></tr><tr><th scope="row">Спина</th><td class="num">от 250</td></tr><tr><th scope="row">Другая зона</th><td class="num">от 130</td></tr></tbody></table></div><div class="tw "><table><caption>Розацеа</caption><thead><tr><th scope="col">Процедура</th><th scope="col" class=num>GEL</th></tr></thead><tbody><tr><th scope="row">Лицо — 1 процедура</th><td class="num">330</td></tr><tr><th scope="row">Лицо — 2 процедура</th><td class="num">320</td></tr><tr><th scope="row">Лицо — 3 процедура</th><td class="num">310</td></tr><tr><th scope="row">Лицо + шея</th><td class="num">390</td></tr><tr><th scope="row">Лицо + шея + декольте — 1 процедура</th><td class="num">600</td></tr><tr><th scope="row">Лицо + шея + декольте — 2 процедура</th><td class="num">550</td></tr><tr><th scope="row">Лицо + шея + декольте — номер процедуры уточняется</th><td class="num">500</td></tr><tr><th scope="row">Декольте</th><td class="num">350</td></tr></tbody></table></div><div class="tw "><table><caption>Лифтинг</caption><thead><tr><th scope="col">Процедура</th><th scope="col" class=num>GEL</th></tr></thead><tbody><tr><th scope="row">Лицо — 1 процедура</th><td class="num">330</td></tr><tr><th scope="row">Лицо — 2 процедура</th><td class="num">320</td></tr><tr><th scope="row">Лицо — 3 процедура</th><td class="num">310</td></tr><tr><th scope="row">Лицо + шея — 1 процедура</th><td class="num">390</td></tr><tr><th scope="row">Лицо + шея — 2 процедура</th><td class="num">375</td></tr><tr><th scope="row">Лицо + шея — 3 процедура</th><td class="num">360</td></tr><tr><th scope="row">Лицо + шея + декольте — 1 процедура</th><td class="num">650</td></tr><tr><th scope="row">Лицо + шея + декольте — 2 процедура</th><td class="num">590</td></tr><tr><th scope="row">Лицо + шея + декольте — 3 процедура</th><td class="num">550</td></tr><tr><th scope="row">Декольте</th><td class="num">350</td></tr><tr><th scope="row">Живот</th><td class="num">450</td></tr><tr><th scope="row">Руки</th><td class="num">300</td></tr></tbody></table></div><div class="tw "><table><caption>Акне / постакне</caption><thead><tr><th scope="col">Процедура</th><th scope="col" class=num>GEL</th></tr></thead><tbody><tr><th scope="row">Лицо — 1 процедура</th><td class="num">330</td></tr><tr><th scope="row">Лицо — 2 процедура</th><td class="num">320</td></tr><tr><th scope="row">Лицо — 3 процедура</th><td class="num">310</td></tr><tr><th scope="row">Лицо + шея — 1 процедура</th><td class="num">390</td></tr><tr><th scope="row">Лицо + шея — 2 процедура</th><td class="num">375</td></tr><tr><th scope="row">Лицо + шея — 3 процедура</th><td class="num">360</td></tr><tr><th scope="row">Лицо + шея + декольте — 1 процедура</th><td class="num">650</td></tr><tr><th scope="row">Лицо + шея + декольте — 2 процедура</th><td class="num">590</td></tr><tr><th scope="row">Лицо + шея + декольте — 3 процедура</th><td class="num">550</td></tr><tr><th scope="row">Плечи</th><td class="num">330</td></tr><tr><th scope="row">Спина</th><td class="num">от 290</td></tr></tbody></table></div></div><div role="tabpanel" id="pp-focus" aria-labelledby="tab-focus" tabindex="0" class="pp " hidden><div class="tw "><table><caption>SMAS-лифтинг</caption><thead><tr><th scope="col">Зона</th><th scope="col" class=num>Глубина, мм</th><th scope="col" class=num>GEL</th></tr></thead><tbody><tr><th scope="row">Лоб</th><td class="num">1,5 + 3,0</td><td class="num">600</td></tr><tr><th scope="row">Моляры</th><td class="num">1,5 + 3,0</td><td class="num">250</td></tr><tr><th scope="row">Глаза</th><td class="num">1,5</td><td class="num">250</td></tr><tr><th scope="row">Верхняя треть лица</th><td class="num">1,5 + 3,0</td><td class="num">720</td></tr><tr><th scope="row">Щёки</th><td class="num">1,5 + 3,0 + 4,5</td><td class="num">1050</td></tr><tr><th scope="row">Подбородок</th><td class="num">1,5 + 3,0 + 4,5</td><td class="num">900</td></tr><tr><th scope="row">Нижняя треть лица</th><td class="num">1,5 + 3,0 + 4,5</td><td class="num">1500</td></tr><tr><th scope="row">Шея</th><td class="num">1,5 + 3,0 + 4,5</td><td class="num">1050</td></tr><tr><th scope="row">Лицо</th><td class="num">—</td><td class="num">1750</td></tr><tr><th scope="row">Лицо + подбородок</th><td class="num">—</td><td class="num">2000</td></tr><tr><th scope="row">Декольте</th><td class="num">1,5 + 3,0 + 4,5</td><td class="num">1150</td></tr></tbody></table></div><div class="tw "><table><caption>Микроигольчатый RF-лифтинг</caption><thead><tr><th scope="col">Процедура</th><th scope="col" class=num>GEL</th></tr></thead><tbody><tr><th scope="row">Лицо</th><td class="num">700</td></tr><tr><th scope="row">Постакне</th><td class="num">800</td></tr><tr><th scope="row">Подбородок</th><td class="num">250</td></tr><tr><th scope="row">Лицо + подбородок</th><td class="num">750</td></tr><tr><th scope="row">Шея</th><td class="num">450</td></tr><tr><th scope="row">Подбородок + шея</th><td class="num">550</td></tr><tr><th scope="row">Лицо + шея</th><td class="num">950</td></tr><tr><th scope="row">Декольте</th><td class="num">750</td></tr><tr><th scope="row">Шея + декольте</th><td class="num">950</td></tr><tr><th scope="row">Колени</th><td class="num">800</td></tr><tr><th scope="row">Локти</th><td class="num">300</td></tr><tr><th scope="row">Руки</th><td class="num">700</td></tr><tr><th scope="row">Живот</th><td class="num">900</td></tr><tr><th scope="row">Бёдра 10 × 10</th><td class="num">120</td></tr></tbody></table></div></div><div role="tabpanel" id="pp-endospheres" aria-labelledby="tab-endospheres" tabindex="0" class="pp one" hidden><div class="tw "><table><caption>Endospheres Evolution</caption><thead><tr><th scope="col">Зона</th><th scope="col" class=num>1 процедура</th><th scope="col" class=num>Курс 6</th><th scope="col" class=num>Курс 10</th></tr></thead><tbody><tr><th scope="row">3 зоны (ноги, живот, руки)</th><td class="num">150</td><td class="num">850</td><td class="num">1350</td></tr><tr><th scope="row">4 зоны (ноги, живот, руки, спина)</th><td class="num">180</td><td class="num">1000</td><td class="num">1590</td></tr><tr><th scope="row">4 зоны + лицо</th><td class="num">240</td><td class="num">1350</td><td class="num">1990</td></tr><tr><th scope="row">Лицо</th><td class="num">80</td><td class="num">450</td><td class="num">700*</td></tr></tbody></table></div><p class="foot">* Количество процедур для цены 700 GEL требует подтверждения.</p></div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section class="sec" id="results" aria-labelledby="h-res">
+  <div class="wrap">
+    <div class="sh">
+      <p class="eye red">04 / До / После</p>
+      <h2 id="h-res">Результаты процедур</h2>
+      <p class="lead">Сначала — работы INNOMED на аппарате Focus Dual, затем клинические примеры из каталога AGNES Medical. Нажмите на фото, чтобы увеличить.</p>
+    </div>
+    <div class="flt" role="group" aria-label="Фильтр результатов">
+      <button type="button" aria-pressed="true" data-f="all">Все</button>
+      <button type="button" aria-pressed="false" data-f="smas">SMAS-лифтинг</button>
+      <button type="button" aria-pressed="false" data-f="rf">Микроигольчатый RF</button>
+      <button type="button" aria-pressed="false" data-f="agnes">AGNES — каталог</button>
+    </div>
+    <div id="own">
+      <div class="cg" data-g="smas" id="cases-smas"><h3>SMAS-лифтинг <span>Focus Dual · SMAS Lifting · работы INNOMED · 6</span></h3><div class="ogrid"><figure class="case own"><button type="button" class="zoom" id="z-smas-1" data-t="SMAS-лифтинг · работа INNOMED" data-n="o" aria-label="Увеличить: SMAS-лифтинг"><img src="assets/cases/smas-1.jpg" width="1206" height="1374" loading="lazy" alt="До и после, работа INNOMED. Профиль нижней трети лица и шеи: до — сверху, после — снизу"></button><figcaption>SMAS-лифтинг</figcaption></figure><figure class="case own"><button type="button" class="zoom" id="z-smas-2" data-t="SMAS-лифтинг · работа INNOMED" data-n="o" aria-label="Увеличить: SMAS-лифтинг, субментальная зона (только подбородок)"><img src="assets/cases/smas-2.jpg" width="1170" height="1058" loading="lazy" alt="До и после, работа INNOMED. Профиль подбородка: до — сверху, после — снизу"></button><figcaption>SMAS-лифтинг, субментальная зона (только подбородок)</figcaption></figure><figure class="case own"><button type="button" class="zoom" id="z-smas-3" data-t="SMAS-лифтинг · работа INNOMED" data-n="o" aria-label="Увеличить: SMAS-лифтинг шеи · результат сразу после процедуры"><img src="assets/cases/smas-3.jpg" width="1206" height="1072" loading="lazy" alt="До и после, работа INNOMED. Шея: до — сверху, после — снизу"></button><figcaption>SMAS-лифтинг шеи · результат сразу после процедуры</figcaption></figure><figure class="case own"><button type="button" class="zoom" id="z-smas-4" data-t="SMAS-лифтинг · работа INNOMED" data-n="o" aria-label="Увеличить: Комплексная работа Focus Dual · 3–4 месяца"><img src="assets/cases/smas-4.jpg" width="1206" height="1072" loading="lazy" alt="До и после, работа INNOMED. Лицо в три четверти и в профиль: до — слева, после — справа"></button><figcaption>Комплексная работа Focus Dual · 3–4 месяца</figcaption></figure><figure class="case own"><button type="button" class="zoom" id="z-smas-5" data-t="SMAS-лифтинг · работа INNOMED" data-n="o" aria-label="Увеличить: SMAS-лифтинг, нижняя треть лица"><img src="assets/cases/smas-5.jpg" width="1206" height="1072" loading="lazy" alt="До и после, работа INNOMED. Профиль нижней трети лица: до — слева, после — справа"></button><figcaption>SMAS-лифтинг, нижняя треть лица</figcaption></figure><figure class="case own"><button type="button" class="zoom" id="z-smas-6" data-t="SMAS-лифтинг · работа INNOMED" data-n="o" aria-label="Увеличить: SMAS-лифтинг подбородка · результат сразу после процедуры, окончательный — через 2–3 месяца"><img src="assets/cases/smas-6.jpg" width="1206" height="1505" loading="lazy" alt="До и после, работа INNOMED. Профиль лица: до — сверху, после — снизу"></button><figcaption>SMAS-лифтинг подбородка · результат сразу после процедуры, окончательный — через 2–3 месяца</figcaption></figure></div></div><div class="cg" data-g="rf" id="cases-rf"><h3>Микроигольчатый RF <span>Focus Dual · Microneedling RF · работы INNOMED · 5</span></h3><div class="ogrid"><figure class="case own"><button type="button" class="zoom" id="z-rf-1" data-t="Микроигольчатый RF · работа INNOMED" data-n="o" aria-label="Увеличить: 1 процедура игольчатого RF + Endoret"><img src="assets/cases/rf-1.jpg" width="1206" height="1505" loading="lazy" alt="До и после, работа INNOMED. Нижняя часть лица и шея в профиль: до — сверху, после — снизу"></button><figcaption>1 процедура игольчатого RF + Endoret</figcaption></figure><figure class="case own"><button type="button" class="zoom" id="z-rf-2" data-t="Микроигольчатый RF · работа INNOMED" data-n="o" aria-label="Увеличить: Игольчатый RF-лифтинг · лечение постакне"><img src="assets/cases/rf-2.jpg" width="1206" height="1374" loading="lazy" alt="До и после, работа INNOMED. Щека и висок, глаза закрыты плашкой: до — слева, после — справа"></button><figcaption>Игольчатый RF-лифтинг · лечение постакне</figcaption></figure><figure class="case own"><button type="button" class="zoom" id="z-rf-3" data-t="Микроигольчатый RF · работа INNOMED" data-n="o" aria-label="Увеличить: Игольчатый RF колен · 1 процедура, результат через 17 дней"><img src="assets/cases/rf-3.jpg" width="1141" height="1341" loading="lazy" alt="До и после, работа INNOMED. Колени: до — сверху, после — снизу"></button><figcaption>Игольчатый RF колен · 1 процедура, результат через 17 дней</figcaption></figure><figure class="case own"><button type="button" class="zoom" id="z-rf-4" data-t="Микроигольчатый RF · работа INNOMED" data-n="o" aria-label="Увеличить: Микроигольчатый RF · постакне"><img src="assets/cases/rf-4.jpg" width="1206" height="1015" loading="lazy" alt="До и после, работа INNOMED. Щека: до — слева, после — справа"></button><figcaption>Микроигольчатый RF · постакне</figcaption></figure><figure class="case own"><button type="button" class="zoom" id="z-rf-5" data-t="Микроигольчатый RF · работа INNOMED" data-n="o" aria-label="Увеличить: RF-лифтинг живота"><img src="assets/cases/rf-5.jpg" width="1206" height="1505" loading="lazy" alt="До и после, работа INNOMED. Живот: до — сверху, после — снизу"></button><figcaption>RF-лифтинг живота</figcaption></figure></div></div>
+      <p class="note onote">Работы INNOMED. Результаты индивидуальны и зависят от исходного состояния кожи.</p>
+    </div>
+    <div class="agn" data-g="agnes" id="cases-agnes">
+      <h3>AGNES RF — клинические примеры из каталога</h3>
+      <div class="disc"><p>Клинические примеры из каталога AGNES Medical, не работы INNOMED. Результаты индивидуальны.</p></div>
+      <div class="cg" id="cases-lower-face"><h4>Моделирование нижней трети лица <span>AGNES RF · 6</span></h4><div class="cgrid"><figure class="case"><button type="button" class="zoom" data-t="Моделирование нижней трети лица · AGNES RF" data-n="a" aria-label="Увеличить: Моделирование нижней трети лица, пример 1"><span class="ba"><img src="assets/cases/lower-face-1-before.jpg" width="451" height="211" loading="lazy" alt="До: моделирование нижней трети лица, пример 1 из каталога AGNES Medical" style="max-width:586px"><i>До</i></span><span class="ba"><img src="assets/cases/lower-face-1-after.jpg" width="451" height="211" loading="lazy" alt="После: моделирование нижней трети лица, пример 1 из каталога AGNES Medical" style="max-width:586px"><i>После</i></span></button><figcaption>1 месяц после 1 процедуры · каталог, стр. 4</figcaption></figure><figure class="case"><button type="button" class="zoom" data-t="Моделирование нижней трети лица · AGNES RF" data-n="a" aria-label="Увеличить: Моделирование нижней трети лица, пример 2"><span class="ba"><img src="assets/cases/lower-face-2-before.jpg" width="451" height="214" loading="lazy" alt="До: моделирование нижней трети лица, пример 2 из каталога AGNES Medical" style="max-width:586px"><i>До</i></span><span class="ba"><img src="assets/cases/lower-face-2-after.jpg" width="451" height="214" loading="lazy" alt="После: моделирование нижней трети лица, пример 2 из каталога AGNES Medical" style="max-width:586px"><i>После</i></span></button><figcaption>1 месяц после 1 процедуры · стр. 4</figcaption></figure><figure class="case"><button type="button" class="zoom" data-t="Моделирование нижней трети лица · AGNES RF" data-n="a" aria-label="Увеличить: Моделирование нижней трети лица, пример 3"><span class="ba"><img src="assets/cases/lower-face-3-before.jpg" width="451" height="215" loading="lazy" alt="До: моделирование нижней трети лица, пример 3 из каталога AGNES Medical" style="max-width:586px"><i>До</i></span><span class="ba"><img src="assets/cases/lower-face-3-after.jpg" width="451" height="215" loading="lazy" alt="После: моделирование нижней трети лица, пример 3 из каталога AGNES Medical" style="max-width:586px"><i>После</i></span></button><figcaption>1 месяц после 2 процедур · стр. 5</figcaption></figure><figure class="case"><button type="button" class="zoom" data-t="Моделирование нижней трети лица · AGNES RF" data-n="a" aria-label="Увеличить: Моделирование нижней трети лица, пример 4"><span class="ba"><img src="assets/cases/lower-face-4-before.jpg" width="451" height="215" loading="lazy" alt="До: моделирование нижней трети лица, пример 4 из каталога AGNES Medical" style="max-width:586px"><i>До</i></span><span class="ba"><img src="assets/cases/lower-face-4-after.jpg" width="451" height="215" loading="lazy" alt="После: моделирование нижней трети лица, пример 4 из каталога AGNES Medical" style="max-width:586px"><i>После</i></span></button><figcaption>1 месяц после 1 процедуры · стр. 5</figcaption></figure><figure class="case"><button type="button" class="zoom" data-t="Моделирование нижней трети лица · AGNES RF" data-n="a" aria-label="Увеличить: Моделирование нижней трети лица, пример 5"><span class="ba"><img src="assets/cases/lower-face-5-before.jpg" width="451" height="215" loading="lazy" alt="До: моделирование нижней трети лица, пример 5 из каталога AGNES Medical" style="max-width:586px"><i>До</i></span><span class="ba"><img src="assets/cases/lower-face-5-after.jpg" width="451" height="215" loading="lazy" alt="После: моделирование нижней трети лица, пример 5 из каталога AGNES Medical" style="max-width:586px"><i>После</i></span></button><figcaption>1 месяц после 1 процедуры · стр. 5</figcaption></figure><figure class="case"><button type="button" class="zoom" data-t="Моделирование нижней трети лица · AGNES RF" data-n="a" aria-label="Увеличить: Моделирование нижней трети лица, пример 6"><span class="ba"><img src="assets/cases/lower-face-6-before.jpg" width="451" height="214" loading="lazy" alt="До: моделирование нижней трети лица, пример 6 из каталога AGNES Medical" style="max-width:586px"><i>До</i></span><span class="ba"><img src="assets/cases/lower-face-6-after.jpg" width="451" height="214" loading="lazy" alt="После: моделирование нижней трети лица, пример 6 из каталога AGNES Medical" style="max-width:586px"><i>После</i></span></button><figcaption>1 месяц после 1 процедуры · стр. 5</figcaption></figure></div></div><div class="cg" id="cases-eyelid-fat"><h4>Жировые грыжи нижних век <span>AGNES RF · 3</span></h4><div class="cgrid"><figure class="case"><button type="button" class="zoom" data-t="Жировые грыжи нижних век · AGNES RF" data-n="a" aria-label="Увеличить: Жировые грыжи нижних век, пример 1"><span class="ba"><img src="assets/cases/eyelid-fat-1-before.jpg" width="451" height="214" loading="lazy" alt="До: жировые грыжи нижних век, пример 1 из каталога AGNES Medical" style="max-width:586px"><i>До</i></span><span class="ba"><img src="assets/cases/eyelid-fat-1-after.jpg" width="451" height="214" loading="lazy" alt="После: жировые грыжи нижних век, пример 1 из каталога AGNES Medical" style="max-width:586px"><i>После</i></span></button><figcaption>1 месяц после 1 процедуры · стр. 6</figcaption></figure><figure class="case"><button type="button" class="zoom" data-t="Жировые грыжи нижних век · AGNES RF" data-n="a" aria-label="Увеличить: Жировые грыжи нижних век, пример 2"><span class="ba"><img src="assets/cases/eyelid-fat-2-before.jpg" width="451" height="215" loading="lazy" alt="До: жировые грыжи нижних век, пример 2 из каталога AGNES Medical" style="max-width:586px"><i>До</i></span><span class="ba"><img src="assets/cases/eyelid-fat-2-after.jpg" width="451" height="215" loading="lazy" alt="После: жировые грыжи нижних век, пример 2 из каталога AGNES Medical" style="max-width:586px"><i>После</i></span></button><figcaption>2 месяца после 2 процедур · стр. 6</figcaption></figure><figure class="case"><button type="button" class="zoom" data-t="Жировые грыжи нижних век · AGNES RF" data-n="a" aria-label="Увеличить: Жировые грыжи нижних век, пример 3"><span class="ba"><img src="assets/cases/eyelid-fat-3-before.jpg" width="451" height="214" loading="lazy" alt="До: жировые грыжи нижних век, пример 3 из каталога AGNES Medical" style="max-width:586px"><i>До</i></span><span class="ba"><img src="assets/cases/eyelid-fat-3-after.jpg" width="451" height="214" loading="lazy" alt="После: жировые грыжи нижних век, пример 3 из каталога AGNES Medical" style="max-width:586px"><i>После</i></span></button><figcaption>3 месяца после 2 процедур · стр. 6</figcaption></figure></div></div><div class="cg" id="cases-periorbital"><h4>Периорбитальное омоложение <span>AGNES RF · 2</span></h4><div class="cgrid"><figure class="case"><button type="button" class="zoom" data-t="Периорбитальное омоложение · AGNES RF" data-n="a" aria-label="Увеличить: Периорбитальное омоложение, пример 1"><span class="ba"><img src="assets/cases/periorbital-1-before.jpg" width="451" height="181" loading="lazy" alt="До: периорбитальное омоложение, пример 1 из каталога AGNES Medical" style="max-width:586px"><i>До</i></span><span class="ba"><img src="assets/cases/periorbital-1-after.jpg" width="451" height="181" loading="lazy" alt="После: периорбитальное омоложение, пример 1 из каталога AGNES Medical" style="max-width:586px"><i>После</i></span></button><figcaption>1 месяц после 1 процедуры · стр. 7</figcaption></figure><figure class="case"><button type="button" class="zoom" data-t="Периорбитальное омоложение · AGNES RF" data-n="a" aria-label="Увеличить: Периорбитальное омоложение, пример 2"><span class="ba"><img src="assets/cases/periorbital-2-before.jpg" width="451" height="181" loading="lazy" alt="До: периорбитальное омоложение, пример 2 из каталога AGNES Medical" style="max-width:586px"><i>До</i></span><span class="ba"><img src="assets/cases/periorbital-2-after.jpg" width="451" height="181" loading="lazy" alt="После: периорбитальное омоложение, пример 2 из каталога AGNES Medical" style="max-width:586px"><i>После</i></span></button><figcaption>6 недель после 1 процедуры · стр. 7</figcaption></figure></div></div><div class="cg" id="cases-acne"><h4>Лечение акне <span>AGNES RF · 1</span></h4><div class="cgrid"><figure class="case"><button type="button" class="zoom" data-t="Лечение акне · AGNES RF" data-n="a" aria-label="Увеличить: Лечение акне, пример 1"><span class="ba"><img src="assets/cases/acne-1-before.jpg" width="302" height="181" loading="lazy" alt="До: лечение акне, пример 1 из каталога AGNES Medical" style="max-width:392px"><i>До</i></span><span class="ba"><img src="assets/cases/acne-1-after.jpg" width="299" height="181" loading="lazy" alt="После: лечение акне, пример 1 из каталога AGNES Medical" style="max-width:388px"><i>После</i></span></button><figcaption>9 месяцев после 3 процедур · стр. 9</figcaption></figure></div></div><div class="cg" id="cases-syringoma"><h4>Удаление сирингом <span>AGNES RF · 1</span></h4><div class="cgrid"><figure class="case"><button type="button" class="zoom" data-t="Удаление сирингом · AGNES RF" data-n="a" aria-label="Увеличить: Удаление сирингом, пример 1"><span class="ba"><img src="assets/cases/syringoma-1-before.jpg" width="451" height="181" loading="lazy" alt="До: удаление сирингом, пример 1 из каталога AGNES Medical" style="max-width:586px"><i>До</i></span><span class="ba"><img src="assets/cases/syringoma-1-after.jpg" width="451" height="181" loading="lazy" alt="После: удаление сирингом, пример 1 из каталога AGNES Medical" style="max-width:586px"><i>После</i></span></button><figcaption>3 месяца после 4 процедур · стр. 8</figcaption></figure></div></div><div class="cg" id="cases-comedones"><h4>Коррекция комедонов <span>AGNES RF · 1</span></h4><div class="cgrid"><figure class="case"><button type="button" class="zoom" data-t="Коррекция комедонов · AGNES RF" data-n="a" aria-label="Увеличить: Коррекция комедонов, пример 1"><span class="ba"><img src="assets/cases/comedones-1-before.jpg" width="451" height="191" loading="lazy" alt="До: коррекция комедонов, пример 1 из каталога AGNES Medical" style="max-width:586px"><i>До</i></span><span class="ba"><img src="assets/cases/comedones-1-after.jpg" width="451" height="191" loading="lazy" alt="После: коррекция комедонов, пример 1 из каталога AGNES Medical" style="max-width:586px"><i>После</i></span></button><figcaption>4 месяца после 3 процедур · стр. 8</figcaption></figure></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- B2B -->
+<section class="sec alt" id="partners" aria-labelledby="h-b2b">
+  <div class="wrap b2b">
+    <div>
+      <p class="eye">05 / B2B</p>
+      <h2 id="h-b2b">Партнёрство с InnoMed</h2>
+      <p class="lead">Сотрудничество с клиниками, врачами и производителями медицинского оборудования.</p>
+    </div>
+    <a class="btn" href="https://wa.me/436608173307?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%20%D0%BF%D0%BE%D0%B2%D0%BE%D0%B4%D1%83%20%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%B0%20%D1%81%20InnoMed." target="_blank" rel="noopener">Связаться с нами</a>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="sec" id="instagram" aria-labelledby="h-ig">
+  <div class="wrap ig">
+    <a class="igt" href="https://www.instagram.com/innomed.ge/" target="_blank" rel="noopener" aria-label="Открыть Instagram @innomed.ge"><img src="assets/brand/what-is-innomed-post.jpg" width="1206" height="1482" alt="Публикация InnoMed в Instagram «What is Innomed?»: направления процедур по кругу на фоне анатомической модели лица" loading="lazy"></a>
+    <div>
+      <p class="eye">06 / Instagram</p>
+      <p class="h" id="h-ig">@innomed.ge</p>
+      <p class="lead">Процедуры, аппараты и работа клиники — в нашем Instagram.</p>
+      <div class="more"><a class="btn" href="https://www.instagram.com/innomed.ge/" target="_blank" rel="noopener">Открыть Instagram ↗</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTS -->
+<section class="sec alt" id="contacts" aria-labelledby="h-ct">
+  <div class="wrap ct">
+    <div>
+      <p class="eye red">07 / Контакты</p>
+      <h2 id="h-ct">Запись на консультацию</h2>
+      <p class="lead">Заполните форму — она соберёт сообщение и откроет WhatsApp. Процедуры выполняются после консультации специалиста.</p>
+      <ul class="cl">
+        <li><span>WhatsApp</span><a href="https://wa.me/436608173307" target="_blank" rel="noopener">+43 660 8173307</a></li>
+        <li><span>Instagram</span><a href="https://www.instagram.com/innomed.ge/" target="_blank" rel="noopener">@innomed.ge</a></li>
+        <li><span>Город</span><b>Батуми, Грузия</b></li>
+      </ul>
+    </div>
+    <form id="bk" novalidate>
+      <div class="f"><label for="f-n">Имя</label><input id="f-n" name="name" autocomplete="name" placeholder="Как к вам обращаться"></div>
+      <div class="f"><label for="f-p">Телефон</label><input id="f-p" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+995 …"></div>
+      <div class="f w"><label for="f-s">Процедура</label><select id="f-s" name="proc"><option>Консультация — помогите выбрать</option><option>DEKA Tetra PRO — CO₂-шлифовка</option><option>DEKA Tetra PRO — CoolPeel</option><option>DEKA Tetra PRO — удаление образований</option><option>AGNES RF — нижняя треть лица / подбородок</option><option>AGNES RF — жировые грыжи нижних век</option><option>AGNES RF — область глаз</option><option>AGNES RF — акне, комедоны, сирингомы</option><option>Leonardo IPL — удаление сосудов</option><option>Leonardo IPL — пигментация</option><option>Leonardo IPL — розацеа</option><option>Leonardo IPL — лифтинг</option><option>Leonardo IPL — акне / постакне</option><option>Focus Dual — SMAS-лифтинг</option><option>Focus Dual — микроигольчатый RF</option><option>Endospheres Evolution — тело</option><option>Endospheres Evolution — лицо</option></select></div>
+      <div class="f w"><label for="f-t">Удобное время</label><input id="f-t" name="time" placeholder="Например: будни после 17:00"></div>
+      <div class="f w"><label for="f-c">Комментарий</label><textarea id="f-c" name="note" placeholder="Что хотели бы уточнить"></textarea></div>
+      <div class="fa w">
+        <a class="btn pri" id="wa" href="https://wa.me/436608173307" target="_blank" rel="noopener">Отправить в WhatsApp</a>
+        <button class="btn" type="button" id="cp">Скопировать текст</button>
+      </div>
+      <p class="st w" id="st" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="#top">InnoMed</a>
+      <p>Батуми · Грузия</p>
+      <a class="tl" href="https://www.instagram.com/innomed.ge/" target="_blank" rel="noopener">Instagram @innomed.ge</a>
+    </div>
+    <div class="dz">
+      <p>Результаты процедур индивидуальны. Информация на сайте носит ознакомительный характер и не заменяет консультацию. Процедуры выполняются после консультации врача; имеются противопоказания.</p>
+      <p>DEKA, Tetra PRO и CoolPeel, AGNES и AGNES Medical, Focus Dual, Eunsung Global и Lynton, Endospheres и Fenix Group, Leonardo — товарные знаки соответствующих правообладателей.</p>
+      <p>© InnoMed</p>
+    </div>
+  </div>
 </footer>
+
+<dialog class="lb" id="lb" aria-labelledby="lbt">
+  <div class="lbh"><b id="lbt">До / После</b><button type="button" id="lbp" aria-label="Предыдущий пример">←</button><button type="button" id="lbn" aria-label="Следующий пример">→</button><button type="button" id="lbc" aria-label="Закрыть">✕</button></div>
+  <div class="lbb" id="lbb"></div>
+  <p class="lbf"><b id="lbcap"></b><span id="lbnote"></span></p>
+</dialog>
 
 <script>
 {
-const body=document.body;
-const setL=l=>{body.dataset.l=l;document.documentElement.lang=l;document.getElementById('l-ru').setAttribute('aria-pressed',l==='ru');document.getElementById('l-en').setAttribute('aria-pressed',l==='en');try{localStorage.setItem('innomed-l',l)}catch(e){}upd()};
-document.getElementById('l-ru').addEventListener('click',()=>setL('ru'));
-document.getElementById('l-en').addEventListener('click',()=>setL('en'));
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
-/* roller picture */
-const s=document.getElementById('roller');
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-let off=0,raf=0;
-const draw=()=>{
- const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
- const cx=W*0.5,cy=H*0.46,rw=Math.min(W*0.86,620),rh=Math.min(H*0.52,260);
- const x0=cx-rw/2,y0=cy-rh/2,cols=Math.max(7,Math.round(rw/62)),rows=5;
- const gx=rw/cols;
- let sp='';
- for(let r=0;r<rows;r++){
-  for(let c=0;c<=cols;c++){
-   const ph=((r/rows)+off)%1; const a=(ph-.5)*Math.PI;
-   const y=cy+Math.sin(a)*rh*0.42, k=Math.cos(a);
-   const x=x0+gx*(c+.5)+(r%2?gx/2:0);
-   if(x<x0+10||x>x0+rw-10)continue;
-   const rad=gx*0.36*(0.55+0.45*k);
-   sp+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${rad.toFixed(1)}" fill="url(#sph)" opacity="${(0.35+0.65*k).toFixed(2)}"/>`;
+  // mobile nav
+  const mb = $('.mb'), nav = $('#nav');
+  const setNav = o => { mb.setAttribute('aria-expanded', o); nav.classList.toggle('open', o); };
+  mb.addEventListener('click', () => setNav(mb.getAttribute('aria-expanded') !== 'true'));
+  nav.addEventListener('click', e => { if (e.target.closest('a')) setNav(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { setNav(false); mb.focus(); } });
+
+  // accordion
+  $$('.ai button').forEach(b => b.addEventListener('click', () => {
+    const open = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', !open);
+    $('#' + b.getAttribute('aria-controls')).hidden = open;
+  }));
+
+  // tabs
+  const tabs = $$('[role=tab]');
+  const pick = (t, focus) => {
+    tabs.forEach(x => {
+      const on = x === t;
+      x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1;
+      $('#' + x.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) t.focus();
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => pick(t));
+    t.addEventListener('keydown', e => {
+      const k = e.key; let n = null;
+      if (k === 'ArrowRight' || k === 'ArrowDown') n = (i + 1) % tabs.length;
+      else if (k === 'ArrowLeft' || k === 'ArrowUp') n = (i - 1 + tabs.length) % tabs.length;
+      else if (k === 'Home') n = 0; else if (k === 'End') n = tabs.length - 1;
+      if (n !== null) { e.preventDefault(); pick(tabs[n], true); }
+    });
+  });
+  $$('a[data-tab]').forEach(a => a.addEventListener('click', () => { const t = $('#tab-' + a.dataset.tab); if (t) pick(t); }));
+
+  // results filter
+  const fb = $$('.flt button'), groups = $$('#results [data-g]');
+  const setF = f => {
+    fb.forEach(b => b.setAttribute('aria-pressed', b.dataset.f === f));
+    groups.forEach(g => { g.hidden = f !== 'all' && g.dataset.g !== f; });
+    $('#own').hidden = f === 'agnes';
+  };
+  fb.forEach(b => b.addEventListener('click', () => setF(b.dataset.f)));
+  $$('a[data-filter]').forEach(a => a.addEventListener('click', () => setF(a.dataset.filter)));
+  $$('a[href^="#cases-"], a[href="#results"]:not([data-filter])').forEach(a => a.addEventListener('click', () => setF('all')));
+
+  // lightbox
+  const NOTES = { a: 'Клинические примеры из каталога AGNES Medical, не работы INNOMED. Результаты индивидуальны.', o: 'Работы INNOMED. Результаты индивидуальны и зависят от исходного состояния кожи.' };
+  const lb = $('#lb'), lbb = $('#lbb'); let list = [], cur = 0, opener = null;
+  const show = i => {
+    cur = (i + list.length) % list.length;
+    const z = list[cur];
+    lbb.innerHTML = '';
+    [...z.children].forEach(s => lbb.appendChild(s.cloneNode(true)));
+    $$('img', lbb).forEach(im => im.removeAttribute('loading'));
+    $('#lbt').textContent = z.dataset.t;
+    $('#lbcap').textContent = z.parentNode.querySelector('figcaption').textContent;
+    $('#lbnote').textContent = NOTES[z.dataset.n];
+  };
+  if (typeof lb.showModal === 'function') {
+    $$('.zoom').forEach(z => z.addEventListener('click', () => {
+      opener = z;
+      const target = z.dataset.ref ? $('#' + z.dataset.ref) : z;
+      list = $$('#results .zoom').filter(x => x === target || !x.closest('[hidden]'));
+      show(list.indexOf(target)); lb.showModal(); $('#lbc').focus();
+    }));
+    $('#lbc').addEventListener('click', () => lb.close());
+    $('#lbp').addEventListener('click', () => show(cur - 1));
+    $('#lbn').addEventListener('click', () => show(cur + 1));
+    lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+    lb.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(cur - 1); else if (e.key === 'ArrowRight') show(cur + 1); });
+    lb.addEventListener('close', () => { if (opener) opener.focus(); });
   }
- }
- const sk=cy+rh*0.5+18;
- s.innerHTML=`<defs>
- <radialGradient id="sph" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#fff4ee"/><stop offset=".45" stop-color="#e9a7a9"/><stop offset="1" stop-color="#8a3b52"/></radialGradient>
- <linearGradient id="cyl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a2038"/><stop offset=".5" stop-color="#2a0c19"/><stop offset="1" stop-color="#1c0711"/></linearGradient>
- <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1cdbf"/><stop offset="1" stop-color="#d9a596"/></linearGradient>
- <linearGradient id="cap" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e3c39a"/><stop offset="1" stop-color="#a7835c"/></linearGradient>
- <clipPath id="cc"><rect x="${x0}" y="${y0}" width="${rw}" height="${rh}" rx="${rh/2}"/></clipPath></defs>
- <path d="M0 ${sk+30} C ${W*.25} ${sk+10}, ${W*.35} ${sk-4}, ${cx} ${sk-6} S ${W*.8} ${sk+14}, ${W} ${sk+34} V ${H} H 0 Z" fill="url(#skin)" opacity=".92"/>
- <path d="M0 ${sk+56} C ${W*.3} ${sk+40}, ${W*.6} ${sk+40}, ${W} ${sk+62} V ${H} H 0 Z" fill="#c98f84" opacity=".55"/>
- ${[1,2,3].map(i=>`<ellipse cx="${cx}" cy="${sk}" rx="${rw*0.3+i*rw*0.12}" ry="${8+i*5}" fill="none" stroke="#fff" stroke-opacity="${(0.32-i*0.08).toFixed(2)}" stroke-width="1.5"/>`).join('')}
- <ellipse cx="${cx}" cy="${sk+4}" rx="${rw*0.44}" ry="12" fill="#1c0711" opacity=".28"/>
- <rect x="${x0}" y="${y0}" width="${rw}" height="${rh}" rx="${rh/2}" fill="url(#cyl)"/>
- <g clip-path="url(#cc)">${sp}<rect x="${x0}" y="${y0}" width="${rw}" height="${rh*0.18}" fill="#fff" opacity=".06"/></g>
- <rect x="${x0}" y="${y0}" width="${rw}" height="${rh}" rx="${rh/2}" fill="none" stroke="#e3c39a" stroke-opacity=".35"/>
- <rect x="${x0-18}" y="${cy-rh*0.36}" width="22" height="${rh*0.72}" rx="10" fill="url(#cap)"/>
- <rect x="${x0+rw-4}" y="${cy-rh*0.36}" width="22" height="${rh*0.72}" rx="10" fill="url(#cap)"/>`;
-};
-const ro=new ResizeObserver(draw);ro.observe(s);
-const tick=()=>{off=(off+0.0025)%1;draw();raf=requestAnimationFrame(tick)};
-if(!reduce)raf=requestAnimationFrame(tick);
-document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(raf)}else if(!reduce){raf=requestAnimationFrame(tick)}});
 
-/* booking form */
-const g=id=>document.getElementById(id);
-const proc={c:['консультация','consultation'],b:['тело: дренаж','body: drainage'],t:['текстура и тонус кожи','skin texture and tone'],a:['AFT: живот','AFT: abdomen'],f:['лицо','face']};
-const text=()=>{const en=body.dataset.l==='en',i=en?1:0,v=x=>g(x).value.trim();
- const L=en?['Hello! I would like to book at Innomed.','Name','Phone','Treatment','Preferred time','Comment']:['Здравствуйте! Хочу записаться в Innomed.','Имя','Телефон','Процедура','Удобное время','Комментарий'];
- return [L[0],v('f-name')&&`${L[1]}: ${v('f-name')}`,v('f-phone')&&`${L[2]}: ${v('f-phone')}`,`${L[3]}: ${proc[g('f-proc').value][i]}`,v('f-time')&&`${L[4]}: ${v('f-time')}`,v('f-note')&&`${L[5]}: ${v('f-note')}`].filter(Boolean).join('\n')};
-const upd=()=>{g('f-wa').href='https://wa.me/436608173307?text='+encodeURIComponent(text())};
-['f-name','f-phone','f-proc','f-time','f-note'].forEach(id=>g(id).addEventListener('input',upd));
-g('f').addEventListener('submit',e=>e.preventDefault());
-g('f-copy').addEventListener('click',()=>{const en=body.dataset.l==='en';
- navigator.clipboard.writeText(text()).then(()=>{g('f-msg').textContent=en?'Copied':'Скопировано'},()=>{g('f-msg').textContent=en?'Copy failed':'Не удалось скопировать'})});
-let saved='ru';try{saved=localStorage.getItem('innomed-l')||'ru'}catch(e){}
-setL(saved==='en'?'en':'ru');
+  // booking → WhatsApp
+  const form = $('#bk'), wa = $('#wa'), st = $('#st');
+  const msg = () => {
+    const v = n => form.elements[n].value.trim();
+    const rows = [['Имя', v('name')], ['Телефон', v('phone')], ['Процедура', v('proc')], ['Удобное время', v('time')], ['Комментарий', v('note')]];
+    return 'Здравствуйте! Хочу записаться в InnoMed.\n' + rows.filter(r => r[1]).map(r => r[0] + ': ' + r[1]).join('\n');
+  };
+  const sync = () => { wa.href = 'https://wa.me/436608173307?text=' + encodeURIComponent(msg()); };
+  form.addEventListener('input', sync); form.addEventListener('change', sync);
+  form.addEventListener('submit', e => e.preventDefault());
+  sync();
+  $('#cp').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(msg()); st.textContent = 'Текст скопирован — вставьте его в WhatsApp или Instagram Direct.'; }
+    catch (err) { st.textContent = 'Не удалось скопировать автоматически. Нажмите «Отправить в WhatsApp» — текст подставится сам.'; }
+  });
 }
 </script>
 </body>
